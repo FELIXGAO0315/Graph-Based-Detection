@@ -196,16 +196,3 @@ Thursday's Meeting,” dated December 1, 2026.
 This is an action summary, not a declaration that every item is complete. In particular, cleaner
 candidate lists and better validation ranking do not by themselves establish broader blind TEST coverage.
 
-## Source index
-
-- [Repository README](README.md): archived feedback passages, version mapping and the team's documented responses.
-- [Submission 1 score archive](results/graph/v1.0/full_dataset/client_score_2026-11.csv).
-- [Submission 2 score archive](output/v1.1/client_score_2026-11.csv).
-- [Submission 3 score and validation-release archive](output/v1.2/client_score_2026-11.csv).
-- [Submission 4 score and clarification archive](results/graph/v2.1/client_feedback_submission4.csv).
-- Submission 4 email and December 1 follow-up: screenshots supplied in the project conversation;
-  full source emails are not stored in the repository.
-
-To turn the earlier sections into a fully email-verified record, the original Submission 1–3 emails
-would need to be checked against these archived summaries. No missing wording or undisclosed typology
-identity has been filled in as fact.
