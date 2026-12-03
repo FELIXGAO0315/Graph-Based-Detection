@@ -1,0 +1,195 @@
+{
+  "scenario": "redundant_cleanup",
+  "code_sha256": "adf475a2b526fe19012491ba07a6af334a32697567456ac79f37c400801debfb",
+  "selected_before_test": true,
+  "validation_inputs_sha256": "2c562e415a08f8c7adf42bb104e1491823de6bb5122a7833e1ee9767bccbc1f9",
+  "validation_labels_sha256": "f0644f8f3b2762dc86d5dce717d8dce5023de1ec3735251e8883d7237327688c",
+  "criterion": "No baseline AP/P@10/P@25/P@50/tag_exact or matched-case regression on starter periods and full validation; highest full-validation AP, then fewer candidates.",
+  "decisions": [
+    {
+      "scenario": "observed_role",
+      "eligible": true,
+      "failures": []
+    },
+    {
+      "scenario": "weak_cleanup",
+      "eligible": true,
+      "failures": []
+    },
+    {
+      "scenario": "redundant_cleanup",
+      "eligible": true,
+      "failures": []
+    }
+  ],
+  "config": {
+    "bundle": "Full Dataset",
+    "labels": null,
+    "snapshot": "2025-06-30",
+    "window": [
+      "2024-07-01",
+      "2025-06-30"
+    ],
+    "window_grown": true,
+    "window_findings": 0.5,
+    "window_finding_weight": 0.5,
+    "window_standing": 0.1,
+    "seed": 0,
+    "scorer": {
+      "measure": "iou",
+      "threshold": 0.5
+    },
+    "features": {
+      "ownership": true,
+      "open_set": true
+    },
+    "detectors": "all",
+    "cases": {
+      "merge_iou": 0.8,
+      "union_iou": 0.5,
+      "max_growth": 1.5,
+      "evidence_union": null,
+      "merge_days": 365,
+      "support_days": 365,
+      "best_match": true,
+      "open_set_grows": false,
+      "typed_first": true,
+      "single_into_pair": true
+    },
+    "ranking": {
+      "max_cases": null,
+      "calibration": "prior",
+      "calibration_file": "artifacts/calibration.json",
+      "folds": 3,
+      "prior": 0.5,
+      "corroboration": 0.5,
+      "count_evidence_once": true,
+      "min_pool": 5,
+      "detector_priors": {
+        "rare_sharing_community": 0.3,
+        "entity_change_point": 0.3,
+        "duplicate_paid": 0.3,
+        "entity_outlier": 0.3,
+        "approver_hub": 0.3,
+        "portfolio_spikes": 0.3
+      },
+      "percentile_pool": "period",
+      "interleave": true,
+      "tag_ratio": 0.8,
+      "tag_fit": 0.75,
+      "decay": 0.95,
+      "dup_penalty": 0.5,
+      "contained": 0.5,
+      "weak_only_detectors": [
+        "approver_hub",
+        "portfolio_spikes"
+      ],
+      "drop_redundant_subsets": true,
+      "drop_duplicates": true,
+      "open_set_min_detectors": 2,
+      "include_policy": false,
+      "policy_list": true,
+      "max_size": 15,
+      "size_power": 1.0,
+      "benign_per_item": 0.5,
+      "benign_floor": 0.15
+    },
+    "params": {
+      "shared_address": {
+        "min_entities": 3,
+        "peer_quantile": 0.95,
+        "min_peers": 5
+      },
+      "sponsor": {
+        "window_days": 60,
+        "min_new": 4,
+        "ratio_quantile": 0.95
+      },
+      "approval": {
+        "min_pair": 5,
+        "min_sponsor_share": 0.5,
+        "min_eligible": 3,
+        "role_dates": "observed_role"
+      },
+      "approver_star": {
+        "min_approvals": 5,
+        "surprise_quantile": 0.95,
+        "max_members": 15,
+        "min_split_records": 3
+      },
+      "public_institution": {
+        "min_experts": 3,
+        "window_days": 90
+      },
+      "dense_cluster": {
+        "min_pair_types": 4,
+        "min_size": 4,
+        "min_cover": 0.8,
+        "min_covered_types": 4
+      },
+      "rapid_onboarding": {
+        "window_days": 14,
+        "min_linked": 4
+      },
+      "sponsor_burst": {
+        "window_days": 14,
+        "min_new": 4,
+        "max_p": 0.001,
+        "min_rate": 0.1
+      },
+      "bridge": {
+        "min_foreign_links": 2,
+        "min_communities": 3,
+        "peer_quantile": 0.9,
+        "min_peers": 5
+      },
+      "geography": {
+        "window_days": 365,
+        "min_new": 4,
+        "ratio_quantile": 0.9
+      },
+      "corridor": {
+        "min_entities": 3
+      },
+      "activity": {
+        "spike_quantile": 0.85,
+        "min_vendors": 3,
+        "post_termination_min_months": 1,
+        "max_p": 0.001
+      },
+      "common_owner": {
+        "min_entities": 2
+      },
+      "layered": {
+        "min_layers": 4,
+        "peer_quantile": 0.95,
+        "min_peers": 5
+      },
+      "ownership_change": {
+        "window_days": 90,
+        "min_signals": 2
+      },
+      "fmv": {
+        "band_map": {}
+      },
+      "compliance": {
+        "grace_days": 30
+      },
+      "open_set": {
+        "resolutions": [
+          3,
+          10,
+          30
+        ],
+        "resolution_unit": 1000,
+        "min_size": 3,
+        "max_size": 15,
+        "min_cover": 0.6,
+        "min_types": 2,
+        "change_window_days": 90,
+        "min_change_kinds": 3,
+        "outlier_top_share": 0.02
+      }
+    }
+  }
+}

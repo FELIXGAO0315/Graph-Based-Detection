@@ -1,0 +1,86 @@
+area,check,status,value,detail
+contract,rows:third_parties,ok,1002,dictionary says 1002
+contract,rows:tp_due_diligence,ok,1002,dictionary says 1002
+contract,rows:tp_address_history,ok,1091,dictionary says 1091
+contract,rows:tp_services,ok,1791,dictionary says 1791
+contract,rows:tp_engagements,ok,2638,dictionary says 2638
+contract,rows:tp_engagement_approvals,ok,4298,dictionary says 4298
+contract,rows:tp_payments_monthly,ok,34467,dictionary says 34467
+contract,rows:tp_institution_links,ok,403,dictionary says 403
+contract,rows:healthcare_institutions,ok,213,dictionary says 213
+contract,rows:employees,ok,1502,dictionary says 1502
+contract,rows:employee_roles,ok,1502,dictionary says 1502
+contract,rows:employee_delegations,ok,0,dictionary says 0
+contract,rows:markets,ok,74,dictionary says 74
+contract,rows:paying_entities,ok,74,dictionary says 74
+contract,rows:service_categories,ok,43,dictionary says 43
+contract,rows:approval_policy_matrix,ok,5,dictionary says 5
+contract,rows:fmv_rate_cards,ok,144,dictionary says 144
+contract,rows:country_risk_context,ok,1120,dictionary says 1120
+contract,rows:business_events,ok,8,dictionary says 8
+contract,null_rate:tp_engagements.sponsor_employee_id,warn,0.065,dictionary implies ~3%
+contract,null_rate:tp_engagement_approvals.approver_employee_id,warn,0.137,dictionary implies ~5%
+contract,null_rate:third_parties.lei,warn,0.673,dictionary implies ~75%
+contract,null_rate:tp_address_history.address_type,warn,0.379,dictionary implies ~40%
+identifiers,pk:third_parties,ok,0,0 duplicate and 0 blank keys on ['record_id']
+identifiers,pk:tp_due_diligence,ok,0,0 duplicate and 0 blank keys on ['record_id']
+identifiers,pk:tp_engagements,ok,0,0 duplicate and 0 blank keys on ['engagement_id']
+identifiers,pk:tp_engagement_approvals,ok,0,0 duplicate and 0 blank keys on ['approval_id']
+identifiers,pk:tp_institution_links,ok,0,0 duplicate and 0 blank keys on ['link_id']
+identifiers,pk:healthcare_institutions,ok,0,0 duplicate and 0 blank keys on ['institution_id']
+identifiers,pk:employees,ok,0,0 duplicate and 0 blank keys on ['employee_id']
+identifiers,pk:markets,ok,0,0 duplicate and 0 blank keys on ['market_id']
+identifiers,pk:paying_entities,ok,0,0 duplicate and 0 blank keys on ['paying_entity_id']
+identifiers,pk:service_categories,ok,0,0 duplicate and 0 blank keys on ['category_code_v2']
+identifiers,pk:approval_policy_matrix,ok,0,0 duplicate and 0 blank keys on ['value_band']
+identifiers,pk:reg_entities,ok,0,0 duplicate and 0 blank keys on ['statement_id']
+identifiers,pk:reg_persons,ok,0,0 duplicate and 0 blank keys on ['statement_id']
+identifiers,pk:tp_payments_monthly,ok,0,"0 duplicate and 0 blank keys on ['engagement_id', 'month', 'expense_classification', 'channel']"
+referential,fk:tp_due_diligence.record_id,ok,0,0 of 1002 record_id values not in record_id
+referential,fk:tp_address_history.record_id,ok,0,0 of 1091 record_id values not in record_id
+referential,fk:tp_services.record_id,ok,0,0 of 1791 record_id values not in record_id
+referential,fk:tp_engagements.record_id,ok,0,0 of 2638 record_id values not in record_id
+referential,fk:tp_payments_monthly.record_id,ok,0,0 of 34467 record_id values not in record_id
+referential,fk:tp_institution_links.record_id,ok,0,0 of 403 record_id values not in record_id
+referential,fk:engagements.sponsor,ok,0,0 of 2466 sponsor_employee_id values not in employee_id
+referential,fk:engagements.market,ok,0,0 of 2638 market values not in market_id
+referential,fk:approvals.engagement_id,ok,0,0 of 4298 engagement_id values not in engagement_id
+referential,fk:approvals.approver,ok,0,0 of 3709 approver_employee_id values not in employee_id
+referential,fk:payments.engagement_id,ok,0,0 of 34467 engagement_id values not in engagement_id
+referential,fk:payments.paying_entity,ok,0,0 of 34467 paying_entity_id values not in paying_entity_id
+referential,fk:links.institution,ok,0,0 of 403 institution_id values not in institution_id
+referential,fk:roles.employee,ok,0,0 of 1502 employee_id values not in employee_id
+referential,fk:third_parties.country,ok,0,0 of 1002 country values not in market_id
+referential,fk:services.category_code,ok,0,0 of 1791 category_code values not in c
+referential,fk:engagements.service_category,ok,0,0 of 2638 service_category values not in c
+referential,fk:registry_R.subject,ok,0,0 of 610 subject_sid values not in s
+referential,fk:registry_R.interested_party,ok,0,0 of 578 party_sid values not in s
+referential,payments.record_id matches engagement,ok,0,
+referential,registry_L.child_lei in third_parties.lei,warn,75,children not in the vendor master
+temporal,from<=to:tp_address_history,ok,0,valid_from <= valid_to
+temporal,from<=to:tp_services,ok,0,valid_from <= valid_to
+temporal,from<=to:tp_engagements,ok,0,start_date <= end_date
+temporal,from<=to:tp_institution_links,ok,0,valid_from <= valid_to
+temporal,from<=to:employee_roles,ok,0,valid_from <= valid_to
+temporal,from<=to:third_parties,warn,1,onboarding_date <= terminated_date
+temporal,from<=to:reg_interests,ok,0,start_date <= end_date
+temporal,from<=to:fmv_rate_cards,ok,0,effective_from <= effective_to
+temporal,observed<=snapshot:tp_address_history,ok,0,
+temporal,observed<=snapshot:tp_engagements,ok,0,
+temporal,observed<=snapshot:tp_engagement_approvals,ok,0,
+temporal,observed<=snapshot:reg_entities,ok,0,
+temporal,observed<=snapshot:reg_persons,ok,0,
+temporal,observed<=snapshot:reg_interests,ok,0,
+temporal,status consistent with terminated_date,ok,0,
+temporal,created_date spike (ERP migration),ok,169,records with created_date = 2022-05-01; use onboarding_date
+temporal,approval long after engagement recorded,ok,0,
+overlap,overlapping addresses per record,ok,0,
+contract,roles per employee,ok,1,max role periods per employee
+contract,v1 codes mapping to several v2 codes,ok,11,11 of 25 v1 codes; 887 v1 engagements affected
+contract,country_risk_context indices,warn,"BO_REGISTER_ACCESS,CPI,SANCTIONS",FSI and FATF expected when loaded
+ownership,"share in [0,100]",ok,0,
+ownership,ownership cycles,ok,0,
+ownership,"registry R publication lag (days, median/max)",ok,40/1080,
+duplicates,tax_id groups with >1 record,ok,11,22 records
+duplicates,email domains shared by >1 record,ok,52,268 records
+policy,financial approvals below required level,ok,73,38 records

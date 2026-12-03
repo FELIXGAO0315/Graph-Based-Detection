@@ -1,0 +1,10 @@
+metric,value,source,scope
+P@10,0.90,Jimmy feedback supplied by team,blind TEST Submission 4
+P@25,0.68,Jimmy feedback supplied by team,blind TEST Submission 4
+P@50,0.50,Jimmy feedback supplied by team,blind TEST Submission 4
+mean_case_iou,0.84,Jimmy feedback supplied by team,matched TEST cases
+mean_member_recall,0.92,Jimmy feedback supplied by team,matched TEST cases
+exact_case_recovery,0.58,Jimmy feedback supplied by team,matched TEST cases
+typology_accuracy,0.87,Jimmy feedback supplied by team,matched TEST cases
+zero_recall_typologies,at least one,Jimmy feedback supplied by team,not identified
+primary_membership,complete answer key,Jimmy clarification supplied by team,applicable split including late members

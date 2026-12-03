@@ -11,9 +11,9 @@ relationship logic. Layer 3 is the graph model that produces the submission.
 
 | layer | notebook | role | status |
 |---|---|---|---|
-| 1 | `layer1_baseline.ipynb` | vendor-level baseline: each vendor's own records only | done, frozen in `results/layer1_frozen/` |
-| 2 | `layer2_relationship_logic.ipynb` | relationship features per typology, new candidate typologies, case queue | done, frozen in `results/layer2_frozen/` |
-| 3 | `layer3_graph_detection.ipynb` | **graph model**: heterogeneous graph, typology detectors, cases, ranking | v1.0–v1.2 submitted and scored; v2.0 is the current notebook |
+| 1 | `layer1_baseline.ipynb` | vendor-level baseline: each vendor's own records only | done, frozen in `results/layer1/frozen/` |
+| 2 | `layer2_relationship_logic.ipynb` | relationship features per typology, new candidate typologies, case queue | done, frozen in `results/layer2/frozen/` |
+| 3 | `layer3_graph_detection.ipynb` | **graph model**: heterogeneous graph, typology detectors, cases, ranking | v1.0–v2.0 submitted and scored; v2.1 feedback revision is the current notebook |
 
 **Layer 3 versions.** The notebook always holds the current version. Earlier versions are kept as a git commit
 (the code), `results/graph/<version>/` (the results) and `output/<version>/` (the deliverable).
@@ -23,7 +23,8 @@ relationship logic. Layer 3 is the graph model that produces the submission.
 | v1.0 | commit `67553b4` | first version | 0.868 / 0.940 / 0.857 | `output/v1.0/submission_TEST.csv` | submitted; client score 2026-11 |
 | v1.1 | commit `9fbf4fc` | oversized cases split, policy findings in their own list, ranking reworked | 0.864 / 0.929 / 0.869 | `output/v1.1/` | submitted; client score 2026-11 (P@10 0.80, tag accuracy 0.74) |
 | v1.2 | commit `1b276d6` | public-institution expert clusters detected, tags that fit the case, weak and duplicate cases left out | 0.864 / 0.929 / 0.856 | `output/v1.2/` | submitted; client score 2026-11 (P@10 0.70, tag accuracy 0.79) |
-| v2.0 | current notebook | developed on the main-data validation labels: period filter (covering findings, standing structures), uncoupled approver groups and chance spike groups ranked low, cross-border corridors, sponsor onboarding bursts, expert-owner benign note, expert cluster removed; main-data validation AP 0.308 → 0.419 | 0.893 / 0.934 / 0.881 | `output/v2.0/` | built 2026-11-18, not submitted |
+| v2.0 | commit `c5f6bb6` | developed on the main-data validation labels; historical trimmed-membership validation AP 0.308 → 0.419; full-membership AP 0.289 → 0.392 | 0.893 / 0.934 / 0.881 | `output/v2.0/` | Submission 4 scored: P@10 0.90, P@25 0.68, P@50 0.50, typology accuracy 0.87 |
+| v2.1 feedback revision | current notebook, branch `v2.1-feedback` | full-member scoring; observed-event role dates; independently corroborated candidates retained during weak-case filtering; reproducible paired experiments | see `results/graph/v2.1/metrics_by_period.csv` | `output/v2.1/` | new local run; no sponsor TEST score yet |
 
 ---
 
@@ -34,7 +35,7 @@ Graph-Based-Detection/
 ├── README.md
 ├── layer1_baseline.ipynb              Layer 1
 ├── layer2_relationship_logic.ipynb    Layer 2
-├── layer3_graph_detection.ipynb       Layer 3, graph model, current version v2.0 (self-contained: all method code is in the notebook)
+├── layer3_graph_detection.ipynb       Layer 3, current version v2.1 (self-contained method code)
 ├── student_bundle/                    starter data: 1,002 vendor records + 33 labelled cases (labelled_cases_TRAINING_SET)
 ├── Full Dataset/                      main data: 21,260 vendor records; validation_student_safe.csv: the 43 labelled
 │                                      VALIDATION cases (released 2026-11); TRAINING and TEST are scored blind by the sponsor
@@ -42,24 +43,79 @@ Graph-Based-Detection/
 │   ├── layer1/layer1_models.py        Layer 1 models
 │   ├── layer2/                        graph_build.py, layer2_features.py, peer_groups.py
 │   └── layer3/                        layer3_cases.py, layer3_detectors.py, layer3_stability.py,
-│                                      compare_versions.py (two versions' submissions side by side, no labels needed)
+│                                      compare_versions.py, run_feedback.py, test_feedback.py
 ├── features/                          Layer 1 feature tables as of each period end
 ├── results/
-│   ├── L1_*.csv, L2_*.csv, *.png      Layer 1 and Layer 2 result tables and figures
-│   ├── layer1_frozen/                 Layer 1 outputs reused by Layers 2 and 3 (periods, scores, config)
-│   ├── layer2_frozen/                 Layer 2 features, relation pairs, risk-score weights
+│   ├── layer1/                        Layer 1 result tables and figures
+│   │   └── frozen/                   reusable features, periods, scores and configuration
+│   ├── layer2/                        Layer 2 result tables and figures
+│   │   └── frozen/                   reusable relationship features, pairs and weights
 │   └── graph/
-│       ├── v1.0/                      Layer 3 v1.0, complete archive (see "Layer 3 v1.0" below)
-│       ├── v1.1/                      Layer 3 v1.1, everything the notebook writes, plus ablation/ (see "Layer 3 v1.1")
-│       ├── v1.2/                      Layer 3 v1.2, everything the notebook writes (see "Layer 3 v1.2")
-│       ├── v2.0/                      Layer 3 v2.0, everything the notebook writes, incl. the validation analysis (see "Layer 3 v2.0")
-│       └── *.csv, graph/, figures/    an earlier v1.0 run, superseded (see the note under "Archive")
+│       ├── v1.0/                      Layer 3 v1.0, retained results and complete case lists
+│       ├── v1.1/                      Layer 3 v1.1, retained results, case lists and ablation/
+│       ├── v1.2/                      Layer 3 v1.2, retained results and case lists
+│       ├── v2.0/                      Layer 3 v2.0, retained results, case lists and validation analysis
+│       └── v2.1/                      feedback revision: full-member evaluation, ablations, coverage and date audits
 └── output/                            the deliverables, one folder per version, with the client's score once it is back
     ├── v1.0/submission_TEST.csv       first submission, scored 2026-11
     ├── v1.1/submission_TEST.csv       second submission, with policy_findings_TEST.csv and client_score_2026-11.csv
     ├── v1.2/submission_TEST.csv       third submission, with policy_findings_TEST.csv and client_score_2026-11.csv
-    └── v2.0/submission_TEST.csv       v2.0 candidate, with policy_findings_TEST.csv
+    ├── v2.0/submission_TEST.csv       Submission 4, with policy_findings_TEST.csv
+    └── v2.1/                        feedback revision: submission, policy findings and run manifest
 ```
+
+## What to keep in results
+
+`results/` contains development evidence and reusable intermediate data. The files to send to the
+client are in `output/<version>/`. Old versions remain useful for the project's development history
+and for the comparisons in the current evaluation; being old does not make a result disposable.
+
+| location | contents and purpose |
+|---|---|
+| `results/layer1/L1_*.csv`, `results/layer1/L1_*.png` | Layer 1 model comparisons, variable selection, ablations, stability, case recovery and diagnostic figures |
+| `results/layer2/L2_*.csv`, `results/layer2/L2_*.png` | Layer 2 relationship analysis, scorecards, feature experiments, missed cases and explanatory figures |
+| `results/layer1/frozen/` | Frozen features, case periods, out-of-fold scores and configurations reused by downstream notebooks; keep these inputs |
+| `results/layer2/frozen/` | Frozen relationship features, entity pairs, variables, weights and scores needed to reproduce Layer 2 |
+| `results/graph/v1.0/` through `v2.0/` | Historical version metrics, complete candidate lists, graph snapshots, client feedback and experiment evidence; the current comparison reads the archived validation lists |
+| `results/graph/v2.1/` | Current metrics, selected configuration, final case details, coverage diagnostics and data checks |
+
+Layer 1 and Layer 2 reports now live in their respective folders; their `frozen/` subdirectories
+hold the reusable inputs. The notebooks write and read these paths directly. The duplicate
+`L1_case_periods.csv` report was removed; its identical canonical table is
+`results/layer1/frozen/case_periods.csv`. Both `L2_add_drop.csv` (17 typologies) and
+`L2_add_drop_21.csv` (21 typologies) are retained because they document different experiments.
+The English and Chinese Layer 2 EDA figures are retained for their respective audiences.
+
+For the current version, start with these files:
+
+| file under `results/graph/v2.1/` | question it answers |
+|---|---|
+| `full_dataset/validation_compare.csv` | How does the new version compare with older versions under the same full-membership scorer? |
+| `ablation_metrics_full_membership.csv` | Which changes helped in the five controlled configurations? |
+| `full_dataset/validation_case_diagnostics.csv` | Which labelled cases are missed, and at what stage? |
+| `full_dataset/validation_recall_by_tag.csv`, `validation_recall_by_difficulty.csv` | Which typologies and difficulty levels remain weak? |
+| `full_dataset/validation_cases.csv`, `test_cases.csv` | What are the final ranked cases, including their diagnostic columns? |
+| `full_dataset/dropped.csv`, `dropped_TEST.csv` | Which candidates were excluded, and why? |
+| `full_dataset/pair_date_audit.csv`, `pair_date_audit_TEST.csv` | What event supports each inferred sponsor/approver date? |
+| `full_dataset/test_stability.csv` | How much did the unlabelled TEST list change? This is not TEST accuracy. |
+| `full_dataset/validation_metrics.csv`, `validation_matches.csv` | What are the primary versus supplemental scores, and the individual case matches? |
+| `metrics_by_period.csv`, `cases/` | Did the starter regression checks hold, and what were the submission-format case lists? |
+| `checks/` | Which source-data checks passed, warned or failed? |
+| `selection.json` | Which configuration was chosen and why? The TEST runner reads this file. |
+| `client_feedback_submission4.csv` | What scores did the client report for Submission 4? |
+| `output_verification.json` | Which output integrity and repeatability checks were completed? |
+
+Cleanup removed 209 files: 112 `top_100` CSVs verified to equal the first 100 rows of retained full
+lists, 18 byte-identical policy-variant copies, 69 intermediate v2.1 experiment exports, and 10
+unversioned files from the superseded early graph run. All remaining result files retain their
+original contents. The frozen inputs, unique historical experiments, final diagnostics, aggregate
+ablation scores, and every file in `output/` were preserved. Empty directories were also removed.
+
+The notebook now exports complete case lists only; top-100 metrics are still calculated in memory.
+Identical policy variants share the `policy_14_<period>.csv` export. The feedback runner saves aggregate
+experiment metrics by default; add `--export-experiments` only when detailed per-scenario case,
+exclusion and policy files are needed. Selected starter lists are retained directly in memory before
+export, so running the method does not depend on the removed `experiments/` directory.
 
 ## Data and evaluation protocol
 
@@ -91,10 +147,19 @@ be scored against the main data.
    period start (see "Layer 3 v2.0").
 4. Rank the remaining cases. That ranked list is the submission.
 
-Labels are never read by detection, case assembly or ranking. They are read only by the scorer.
+The submitted configuration does not read labels during detection, case assembly or ranking. Labels informed
+development, error analysis, parameter choices and variant selection. Experimental calibration modes can use
+labels but are not enabled in the submitted configuration.
 
-**Metrics (Dossier §9.1).** Matching goes down the ranking one-to-one: a submitted case matches the unmatched
-planted case it overlaps most, if their IoU is ≥ 0.5.
+**Sponsor clarification (late November 2026).** `emergence_date` is case-level label metadata and an evaluation
+anchor. Primary evaluation retains every answer-key member of the applicable split, including members who
+joined after emergence or after June 2025. The graph still uses only observations available at its cutoff.
+An as-of-membership score is a separately named supplemental diagnostic. Historical validation numbers in the
+v2.0 narrative below used trimmed membership; the v2.1 comparison rescores archived submissions on full membership.
+
+**Local development metrics.** Matching goes down the ranking one-to-one: a submitted case matches the unmatched
+planted case it overlaps most, if their IoU is ≥ 0.5. This threshold is our local implementation; the sponsor's exact
+overlap threshold has not been disclosed in the supplied materials. Local scores and sponsor scores are distinct.
 - **AP** (headline): average precision over the ranked list.
 - **P@k**: matched cases among the first k.
 - **R@k**: planted cases matched within the first k.
@@ -122,7 +187,7 @@ then scores VALIDATION and TEST. Variables are selected by four penalised models
 
 **What it shows.** A vendor's own records find few cases. The cases it misses (approver routes, ownership
 chains, bridges) are defined by relationships *between* vendors. Full tables are in the notebook and in
-`results/L1_*.csv`.
+`results/layer1/L1_*.csv`.
 
 ## Layer 2: relationship logic
 
@@ -139,7 +204,7 @@ models (RF, GB and a risk score) and a case-level review queue are compared unde
 **What it shows.** Relationship information triples TEST AP over Layer 1. Its ceiling is the two
 approver-route TEST cases (CASE-0006, CASE-0007), which no vendor-level model ranks. Layer 2 also proposes the
 candidate typologies that Layer 3 tests as variants: `FMV_CAP_BREACH`, `REONBOARDED_AFTER_TERMINATION`,
-`PUBLIC_INSTITUTION_EXPERT_CLUSTER` and `PAYMENT_AFTER_TERMINATION`. Results are in `results/L2_*.csv`.
+`PUBLIC_INSTITUTION_EXPERT_CLUSTER` and `PAYMENT_AFTER_TERMINATION`. Results are in `results/layer2/L2_*.csv`.
 
 ---
 
@@ -278,7 +343,7 @@ The method was run unchanged on `Full Dataset/` with variant 14. One variant tak
 
 ### Archive
 
-`results/graph/v1.0/` holds the complete v1.0 output, produced by re-running the committed notebook on the
+`results/graph/v1.0/` holds the retained v1.0 results, produced by re-running the committed notebook on the
 starter data:
 - `metrics_by_period.csv`, `metrics_all.csv`, `ap_by_threshold.csv`, `case_landing.csv`
 - `layer2_variants/metrics.csv`: every variant × period, for all cases and for the first 100
@@ -288,9 +353,10 @@ starter data:
 
 The v1.0 deliverable itself is `output/v1.0/submission_TEST.csv`.
 
-Note: the CSV files directly under `results/graph/` (`metrics_by_period.csv`, `layer2_variants/metrics.csv`,
-…) come from an earlier run that kept only the first 100 cases, so their `n_submitted` and all-33 AP (0.933)
-differ. Use `results/graph/v1.0/`.
+The superseded unversioned files formerly under `results/graph/` have been removed. That earlier run
+kept only the first 100 cases, so its `n_submitted` and all-33 AP (0.933) differed. Use `results/graph/v1.0/`.
+Separate `top_100` exports were also removed: the full lists retain those rows and the metric tables
+retain their evaluation results.
 
 ---
 
@@ -927,7 +993,164 @@ variant on the validation labels), `validation_compare.csv`, `validation_recall_
 
 ---
 
-## Running
+## Layer 3 v2.1: feedback revision
+
+This revision combines the useful role-date idea from `v2.1-role-dates` (`5bfba78`) with the client's
+Submission 4 feedback. It starts from v2.0 (`c5f6bb6`) on branch `v2.1-feedback`; the original branch and
+the v2.0 deliverables remain archived. The v2.0 results and limitations above describe the historical,
+trimmed-membership evaluation unless explicitly identified as full membership. The results below use
+the complete validation answer key.
+
+### Changes and evidence
+
+1. **Complete membership is the primary evaluation.** `emergence_date` assigns a labelled case to a
+   split; it does not authorize removing members added later. All 199 keyed member entries across 43
+   validation cases are retained. The earlier as-of view removed 16 entries across nine cases. That
+   view is now a separately named supplemental diagnostic, including empty cases in its denominator.
+   Detection still uses only operational records available at the snapshot date. Full truth does not
+   authorize putting future operational records into the graph.
+2. **Role dates require an observed event.** The original v2.1 clamped the fifth approval date to the
+   later role start. The new method retains the raw fifth-approval date and, where necessary, derives
+   a separate date from the first subsequent approval occurring during both people's role intervals.
+   It respects role end dates and keeps the raw date if there is no supporting event. For example,
+   VAL-09's raw date is 2020-03-23, the old clamp gives 2024-08-02, and the supported event is
+   2025-06-23. Both revisions move this validation case from rank 513 to 16, but the new date has
+   transaction evidence. Historical approvals are retained, and both dates and the inference basis
+   are exported for review. This is a detection heuristic, not a correction to source records or labels.
+3. **Weak candidates need corroboration.** A case supported only by `approver_hub` and/or
+   `portfolio_spikes` is excluded. Any other detector evidence preserves it for the existing ranking
+   rules. This removes 315 validation candidates without losing a previously matched case.
+4. **Contained cases need additional evidence.** Beyond the existing IoU duplicate rule, a strict
+   subset is suppressed only when it falls within the existing temporal tolerance, has a nonempty
+   evidence-edge set contained in the higher-ranked case's evidence, and adds no submitted tag.
+   This removes four additional validation candidates. New evidence or a separate event remains eligible.
+5. **Reproducible comparisons and coverage diagnostics.** A runner imports the method directly from
+   notebook module cells, reuses identical generated candidates for controlled comparisons, and saves
+   configurations, hashes, exclusion reasons, date audits, and per-case detection-stage diagnostics.
+   Edge IDs preserve the legacy serialization of missing fields across pandas versions. CSV input
+   fallback supports environments where the optional parquet engine cannot load; hashes record the
+   files actually read.
+
+### Local validation results
+
+The local scorer uses greedy one-to-one membership matching at IoU >= 0.5. The client has not confirmed
+that threshold as its official implementation. These are local VALIDATION development results, not
+the client's blind TEST scores. Variant 14 is held fixed; this run compares the five revisions below,
+rather than rerunning the notebook's entire variant search.
+
+| configuration | full-member AP | candidates | matched cases |
+|---|---:|---:|---:|
+| v2.0 baseline, rerun in the same environment | 0.392003 | 1,457 | 31/43 |
+| original v2.1 role-date clamp | 0.414948 | 1,457 | 31/43 |
+| event-supported role date | 0.414948 | 1,457 | 31/43 |
+| plus weak-candidate cleanup | 0.418525 | 1,142 | 31/43 |
+| **plus contained-case cleanup, selected v2.1** | **0.418529** | **1,138** | **31/43** |
+
+The selected configuration preserves every baseline matched case and does not reduce AP, P@10, P@25,
+P@50 or tag accuracy on any starter period or on the full validation split. Eligible configurations
+are ordered by full-validation AP, then by candidate count. Selection is saved before the unlabelled
+TEST run. No case-specific label IDs or membership overrides enter detection.
+
+| full-member VALIDATION metric | v2.0 | new v2.1 |
+|---|---:|---:|
+| P@10 | 90% | 90% |
+| P@25 | 60% | 64% |
+| P@50 | 38% | 40% |
+| P@100 | 20% | 23% |
+| matched-case mean IoU | 90.01% | 90.01% |
+| matched-case member recall | 92.75% | 92.75% |
+| exact case recovery among matches | 61.29% | 61.29% |
+| exact typology match among matches | 74.19% | 74.19% |
+
+Candidate volume falls by 21.9%. Starter AP is unchanged at 0.892685 / 0.934066 / 0.881263 for
+TRAINING / VALIDATION / TEST, with all 16 / 7 / 10 cases still matched. Their candidate counts fall
+from 74 / 65 / 85 to 68 / 62 / 82. The new supplemental as-of validation AP is 0.443796 with 33
+matches; it must not replace the full-membership primary result.
+
+### New TEST output
+
+The new submission contains **1,427 cases**, compared with 1,897 in v2.0: 470 fewer, a 24.8% reduction.
+The first 50 cases have exactly the same member sets and order as v2.0; 98 of the first 100 member
+sets are shared. The separate policy file contains the same 15 findings as v2.0. These are output
+stability measurements, not accuracy estimates: main-data TEST labels are unavailable.
+
+Both same-environment baseline runs reproduce every archived v2.0 submission field, for VALIDATION
+and TEST, which supports attributing the differences to the explicit revisions rather than an
+environment change. File-level verification checks schema, contiguous ranks, finite scores, complete
+fields, observable member IDs, and manifest hashes. The audit is saved in
+`results/graph/v2.1/output_verification.json`.
+
+### Remaining limitations
+
+- **Coverage has not increased.** The same 31 of 43 validation cases match. The 12 misses are VAL-04,
+  VAL-10, VAL-11, VAL-15, VAL-22, VAL-23, VAL-26, VAL-28, VAL-29, VAL-40, VAL-42 and VAL-43.
+  `validation_case_diagnostics.csv` distinguishes absent candidates, partial boundaries, and ranking
+  filters. These are priorities for future detector development, not improvements claimed by this release.
+- Some keyed members are not observable by the validation cutoff. For example, VAL-11 has seven of
+  eleven members available, while VAL-22 has two of five. The diagnostic exports this constraint but
+  retains all keyed members for scoring. Low observability and incomplete candidate boundaries are
+  separate problems.
+- Removing uncorroborated approver/activity cases could suppress a real case on unseen data. The
+  regression gates establish preservation only on the available labels. Small validation AP gains,
+  especially the final subset cleanup, do not demonstrate generalization. No new blind TEST accuracy
+  or resolution of the client's unnamed zero-recall typology is claimed.
+- Role intervals may themselves be incomplete. The event-supported date is auditable, but its business
+  meaning still warrants expert review. It does not prove that pre-role approvals were invalid.
+- Validation labels influenced the rules and configuration selection. The original starter labels
+  are regression checks, not an independent estimate after repeated development.
+
+### Reproduce and inspect
+
+The project uses one shared `requirements.txt` for Layers 1-3 and the notebook kernel. The v2.1 run
+used Python 3.14.2; its manifest records the environment and file hashes at execution time. From the
+repository root, run:
+
+```powershell
+python -m pip install -r requirements.txt
+python -X utf8 scripts/layer3/test_feedback.py
+python -u -X utf8 scripts/layer3/run_feedback.py --stage all
+```
+
+`--stage validate` runs the starter/full-validation comparisons and saves the selected configuration;
+`--stage test` checks the saved method hash, selected configuration, source-data fingerprint and
+validation-label hash before generating TEST. If any differs, rerun validation first. Detection results are cached
+under the local temporary directory; `--cache-dir <new-empty-directory>` forces fresh candidate
+generation. Add `--export-experiments` to retain detailed per-scenario CSVs; aggregate experiment
+metrics are always saved. Only locally generated cache files should be reused. Historical output directories are
+not overwritten. The runner writes:
+
+- `output/v2.1/submission_TEST.csv` and `policy_findings_TEST.csv`: the two submission-format files.
+- `output/v2.1/run_manifest.json`: exact settings, input/output and selection hashes, validation-label
+  hash, environment and graph counts. This is a run record, not a model input or a client submission.
+- `results/graph/v2.1/ablation_metrics_full_membership.csv` and `selection.json`: all five controlled
+  comparisons and the selection gates.
+- `results/graph/v2.1/full_dataset/validation_compare.csv`, `validation_metrics.csv`,
+  `validation_case_diagnostics.csv`, `pair_date_audit*.csv`, `dropped*.csv` and `test_stability.csv`:
+  full-key comparisons, separately named as-of diagnostics, coverage gaps, event evidence, exclusions,
+  and unlabelled TEST output stability.
+- `results/graph/v2.1/checks/`: source-data checks, including warnings and failures for investigation;
+  these are not silently converted to passes. The full-source check records one future interest
+  statement (RS-6EE638D6, dated 2026-12-10). It is excluded by the TEST snapshot filter; zero
+  post-cutoff interest statements survive into the TEST view. Other warnings remain in the audit.
+  These checks are exported on cached runs too.
+- `results/graph/v2.1/client_feedback_submission4.csv`: the supplied client feedback, kept separate
+  from local scores.
+
+Eleven focused regression tests cover full-membership denominators and IoU, observed-event role dates,
+missing/expired roles, independent corroboration, subset evidence and timing, stable edge IDs,
+validation-to-TEST consistency, and data-check exports when candidates are cached.
+
+The final end-to-end replay recomputed full-data validation candidates and reused the local starter
+and TEST candidate caches, rerunning all scoring, selection and exports. All 27 retained result CSVs
+(including both deliverables) were byte-identical to the preceding run. The manifest was refreshed
+against the final notebook, runner, shared requirements and selected configuration; no extra experiment
+directory was generated. The review record is in `output_verification.json`.
+
+The final review retains the validated detection rules. The next model-development priorities are
+better activity-timing coverage and incomplete case boundaries, evaluated with the complete answer
+key and the same starter regression checks. This release does not claim that those gaps are solved.
+
+## Running the complete notebook
 
 The Layer 3 notebook needs only the data folders and pandas, numpy, scipy, scikit-learn, networkx,
 pyarrow, pyyaml and unidecode. Run it top to bottom from the repository root.

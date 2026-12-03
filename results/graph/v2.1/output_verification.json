@@ -1,0 +1,35 @@
+{
+  "utc_verified": "2026-12-03T04:53:58.090553+00:00",
+  "files": {
+    "submission_TEST.csv": {
+      "rows": 1427,
+      "sha256": "a7731ac789cd31c971ddef6626619e3cdd115f2cdce1967b74f9d2e73bbcb0ad"
+    },
+    "policy_findings_TEST.csv": {
+      "rows": 15,
+      "sha256": "b44dc99f3dfa8aaf22699ffef2a4e6cc068a64f14c6c7797adfeaa5b5bc98d4f"
+    }
+  },
+  "checks": [
+    "Submission schema, ranks, complete fields, finite scores, distinct observable members, and manifest hashes passed.",
+    "Same-environment baselines reproduce every archived v2.0 submission field for VALIDATION and TEST.",
+    "TEST top-50 member sets/order and all policy findings equal v2.0.",
+    "Primary validation retains all 43 cases and 199 keyed membership entries.",
+    "The one post-cutoff source interest statement is excluded from the TEST view.",
+    "Repeated TEST run using the saved candidate cache produces byte-identical deliverable CSVs."
+  ],
+  "evaluation_label_hashes": {
+    "Full Dataset/validation_student_safe.csv": "f0644f8f3b2762dc86d5dce717d8dce5023de1ec3735251e8883d7237327688c",
+    "student_bundle/labelled_cases_TRAINING_SET.csv": "95a365749d082da798dd0a7184c10a72bcd213d9ead64a8fda496e10a5d5414b"
+  },
+  "final_review": {
+    "regression_tests_passed": 11,
+    "full_pipeline_completed_utc": "2026-12-03T04:53:37.677184+00:00",
+    "csv_files_identical_to_previous_run": 27,
+    "configuration_and_input_guards": "passed",
+    "current_manifest_source_hashes": "passed",
+    "default_export_layout": "no per-experiment CSVs",
+    "validation_candidates_recomputed": true,
+    "starter_and_test_candidates": "reused local caches; all scoring and exports rerun"
+  }
+}

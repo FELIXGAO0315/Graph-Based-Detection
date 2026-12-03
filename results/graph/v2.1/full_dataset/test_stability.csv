@@ -1,0 +1,11 @@
+reference,k,same_member_sets,same_order,reference_cases,new_cases
+same_environment_baseline,10,10,True,1897,1427
+same_environment_baseline,25,25,True,1897,1427
+same_environment_baseline,50,50,True,1897,1427
+same_environment_baseline,100,98,False,1897,1427
+same_environment_baseline,1427,1093,False,1897,1427
+archived_v2.0,10,10,True,1897,1427
+archived_v2.0,25,25,True,1897,1427
+archived_v2.0,50,50,True,1897,1427
+archived_v2.0,100,98,False,1897,1427
+archived_v2.0,1427,1093,False,1897,1427

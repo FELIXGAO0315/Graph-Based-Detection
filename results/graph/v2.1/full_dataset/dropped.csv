@@ -1,0 +1,657 @@
+member_record_ids,detectors,why,duplicate_of_rank,case_score
+TP-21E9C916|TP-31D69281|TP-3F4EFB06|TP-4A97BB52|TP-536148AE|TP-54FFCD47|TP-57949030|TP-60DCFD9A|TP-727B23FB|TP-73244895|TP-7397F281|TP-79F9D064|TP-8895180F|TP-8EB03D8B|TP-951D55B1|TP-9C9ED2BA|TP-9E343818|TP-A67B3750|TP-B426D9D0|TP-BE45BD11|TP-CEEF3D35|TP-D7DEFB65|TP-D9DD5843|TP-DAB7213F|TP-F3B81500|TP-F4A3D5D6|TP-F73E50DF,rare_sharing_community,open-set evidence from one detector only,,0.1665
+TP-20CC73BA|TP-226C4357|TP-434533F3|TP-4F2F00DB|TP-5D2207E2|TP-CAEFD3E8|TP-CD0B4AD5|TP-DE364E65|TP-F0B3368D,rare_sharing_community,open-set evidence from one detector only,,0.2988
+TP-2657714F|TP-7E90D652|TP-87292E56|TP-89FAA1EE|TP-AD89C89C,rare_sharing_community,open-set evidence from one detector only,,0.1488
+TP-1D254336|TP-54213773|TP-6AE1EDF4|TP-877F4377|TP-94410171|TP-B6E34396|TP-DEFB2F91|TP-F51B85BC|TP-F6544B75,rare_sharing_community,open-set evidence from one detector only,,0.2973
+TP-11529B10|TP-128FAD8B|TP-13393755|TP-1942D6F1|TP-2868EB7B|TP-33933636|TP-38E90792|TP-5C44CA4A|TP-73FA3153|TP-76D8BA52|TP-91DEF9E1|TP-C09E29A6|TP-E15D316C|TP-E2E9B935|TP-EF355307,rare_sharing_community,open-set evidence from one detector only,,0.2961
+TP-459A19BA|TP-4D0C6035|TP-BD0B6FF4,rare_sharing_community,open-set evidence from one detector only,,0.2957
+TP-15BFA747|TP-1EE1C492|TP-35564954|TP-62DCC5F2|TP-7AC6AB46|TP-85FAB742|TP-909A249A|TP-9C4955BD|TP-AD82264E|TP-C3AF3368|TP-C5ED8A0F|TP-C7856C72|TP-D051E43C|TP-DFD9387C|TP-EE66D517|TP-FB538DCF,rare_sharing_community,open-set evidence from one detector only,,0.2769
+TP-9BC76420|TP-A461295B|TP-DA8FB638|TP-E79CF96B,rare_sharing_community,open-set evidence from one detector only,,0.2942
+TP-288E400B,entity_change_point,open-set evidence from one detector only,,0.294
+TP-9EDBD45A,entity_change_point,open-set evidence from one detector only,,0.294
+TP-B5F65B0D,entity_change_point,open-set evidence from one detector only,,0.294
+TP-C12CAC56,entity_change_point,open-set evidence from one detector only,,0.294
+TP-C9388A91,entity_change_point,open-set evidence from one detector only,,0.294
+TP-CEC164F2,entity_change_point,open-set evidence from one detector only,,0.294
+TP-18F092FF|TP-2091498C|TP-22B3294C|TP-23B07518|TP-342989F1|TP-352BD4AA|TP-3B4C63C1|TP-7320FBE8|TP-799A0BB6|TP-7AC675A6|TP-8CC54100|TP-A797E86A|TP-C6EAEA52|TP-CA114484|TP-CCA21A3E|TP-E2426857|TP-EA022184|TP-F9BE3983,rare_sharing_community,open-set evidence from one detector only,,0.2445
+TP-18A72127|TP-3036DF29|TP-3C6FFCD6|TP-42973C00|TP-58D75016|TP-77E36058|TP-8F14EBFF|TP-95FFD152|TP-B98DCF69|TP-BA9CB36A,rare_sharing_community,open-set evidence from one detector only,,0.2926
+TP-3CD1A1BD|TP-6C5806F8|TP-70B57791|TP-AF955178|TP-D6F6B937,rare_sharing_community,open-set evidence from one detector only,,0.1461
+TP-67C00FC8|TP-9513A2B5|TP-C176EDD6,rare_sharing_community,open-set evidence from one detector only,,0.2918
+TP-19818324|TP-35C625E4|TP-4D5513AD|TP-64BC8AC6|TP-73346603|TP-8688A6DF|TP-8A3D03D9|TP-8FEE71B6|TP-9194462C|TP-A333932E|TP-AB92ED8F|TP-D11E6517,rare_sharing_community,open-set evidence from one detector only,,0.1457
+TP-1130B6ED|TP-16C7E339|TP-3AE79773|TP-3D3D8328|TP-3DB1E80A|TP-3E6B6524|TP-954DF100|TP-A25A95C3|TP-A56FF58F|TP-D9C67892|TP-DB0C7094|TP-E5369466,rare_sharing_community,open-set evidence from one detector only,,0.1449
+TP-18FDF947|TP-415405B1|TP-56D9E17B|TP-580A278D|TP-8A025C08|TP-8F6F0B5E|TP-A91CC1C8|TP-E49E7228|TP-E900ED91,rare_sharing_community,open-set evidence from one detector only,,0.2895
+TP-1475A3E7|TP-1DB83124|TP-26C5B178|TP-2FAB63D8|TP-399A183F|TP-59D1FC0A|TP-5D17EE83|TP-6BA206B5|TP-8077CA16|TP-82FE72F8|TP-EFDCEA9D|TP-F0177EF9,rare_sharing_community,open-set evidence from one detector only,,0.1444
+TP-2ECD1840|TP-47683AFA|TP-56CB2DAE|TP-5D45D41D|TP-637B698C|TP-6FFD7154|TP-740AF23B|TP-7FBFB8AF|TP-BA3DE506|TP-C0FC9D88|TP-C11A10BB|TP-D3603E48|TP-ED69EA92,rare_sharing_community,open-set evidence from one detector only,,0.1442
+TP-2219D3B7|TP-264AEB7C|TP-7C4AF37A|TP-91E6ACFA|TP-B189E519|TP-C1DB8CEA,rare_sharing_community,open-set evidence from one detector only,,0.1434
+TP-13168C22|TP-2BFC7B0C|TP-5AA1EEA7|TP-A9A22831|TP-F29B9E2D,rare_sharing_community,open-set evidence from one detector only,,0.286
+TP-24D58048|TP-2D406F97|TP-5CBD713F|TP-9C04A677|TP-BE0B1A72|TP-C8FB73B2|TP-EA9F786E|TP-FB4225C8,rare_sharing_community,open-set evidence from one detector only,,0.2856
+TP-1A1EB128|TP-2227A6BB|TP-2B9EE9DC|TP-34737DCC|TP-48FA94B6|TP-53D911D5|TP-67B0B22D|TP-68764B59|TP-844D981B|TP-88DE04E4|TP-B2B2D147|TP-BAF508F3|TP-EAF102C7|TP-F27F4463|TP-FB1E7AF8,rare_sharing_community,open-set evidence from one detector only,,0.1426
+TP-1E709F79|TP-50093ED2|TP-51A74A25|TP-5E9BC085|TP-6BA54DB4|TP-829E92D6|TP-8AD7B9EA|TP-9123D1F6|TP-A1C076B2|TP-BDCA2E9C|TP-C2357E57|TP-CC5383FB|TP-D6083D40|TP-E015CEC6|TP-F67E335F,rare_sharing_community,open-set evidence from one detector only,,0.142
+TP-1FFD664E|TP-2029C0DD|TP-20507B8D|TP-33AD4CC9|TP-49801B41|TP-4C9DBBC0|TP-554A0ED7|TP-5B9D964B|TP-5CEB9C4B|TP-78B5AA0A|TP-794E9886|TP-B98EE40F|TP-D59A44C3|TP-D984A016|TP-E3F318B5,rare_sharing_community,open-set evidence from one detector only,,0.1418
+TP-1F3CA40E|TP-2A1022ED|TP-69D0D26C|TP-902186DB|TP-92B395D6|TP-9E3C1D3A|TP-A641487A,rare_sharing_community,open-set evidence from one detector only,,0.2832
+TP-125CBD1B|TP-220C6918|TP-2591BB2E|TP-2C8751BF|TP-30195106|TP-4DD2762A|TP-61D0DDD0|TP-62768F73|TP-8653A983|TP-AAE16786|TP-CED9BCB1|TP-CF1246C5|TP-D17D1781|TP-FB04DFE3,rare_sharing_community,open-set evidence from one detector only,,0.1414
+TP-14DAAF13|TP-554FD791|TP-918C85E8|TP-CA696111|TP-CC20E8C0,rare_sharing_community,open-set evidence from one detector only,,0.2825
+TP-2BAD770E|TP-5D328313|TP-6BB365ED|TP-70BD84E0|TP-72E43440|TP-7A67A378|TP-9474B55D|TP-98F71692|TP-B0FA01CF|TP-B40A8C22|TP-D4BF9286|TP-D9B17B31|TP-E4EA756B|TP-F4C08FC9,rare_sharing_community,open-set evidence from one detector only,,0.141
+TP-10F604D2|TP-1284BCF5|TP-20A3D961|TP-3F0C8F35|TP-693C9FAA|TP-6D5A92CC|TP-6E1DB12A|TP-97189EA5|TP-9E36F6DA|TP-B5188A52|TP-B848D3E4|TP-E6FC0611|TP-E8DD80A1|TP-FCDC0A90,rare_sharing_community,open-set evidence from one detector only,,0.1408
+TP-381C1ACB|TP-438F5D79|TP-51C45E58|TP-6286ABF9|TP-6F042F10|TP-90258AA6,rare_sharing_community,open-set evidence from one detector only,,0.1406
+TP-10B0EBC3|TP-14CE39DF|TP-33AFB17F|TP-3EDE11A3|TP-50CD232C|TP-5AB300DC|TP-5DB04848|TP-919EB6CB|TP-A28D42B9|TP-A5B2F2B9|TP-AB38B62E|TP-F0CE1E48|TP-F6F01837,rare_sharing_community,open-set evidence from one detector only,,0.1403
+TP-12B45781|TP-15E68FEC|TP-40F1C494|TP-51B0364D|TP-622055F4|TP-A4966966|TP-ACC6E015|TP-B68F8F0F|TP-C8E4BC46|TP-C9781E7D|TP-CEE8F883|TP-EA0171B2|TP-F8076903,rare_sharing_community,open-set evidence from one detector only,,0.1401
+TP-1B62017C|TP-1CB78AEE|TP-217E2593|TP-5B3EED11|TP-5C8F282E|TP-79C1F28B|TP-7F12ABCC|TP-9437D0AD|TP-9CE369E8|TP-A688EEA1|TP-AA7FD905|TP-AC578451|TP-E77D6D7F|TP-ED3F6FFD|TP-F515261B|TP-F6FB952B,rare_sharing_community,open-set evidence from one detector only,,0.2619
+TP-19818324|TP-4D5513AD|TP-8688A6DF|TP-8A3D03D9|TP-8FEE71B6|TP-9194462C|TP-A333932E|TP-AB92ED8F|TP-D11E6517,rare_sharing_community,open-set evidence from one detector only,,0.1393
+TP-1674092B|TP-87A0ECFB|TP-9180A3D6|TP-B0EB8DBB|TP-C36BE732|TP-CC82FF68|TP-DD0714B0,rare_sharing_community,open-set evidence from one detector only,,0.2778
+TP-27E272C9|TP-2CBD7D2F|TP-610F9491|TP-795B40F5|TP-BEECB307|TP-CFEFAD2F,rare_sharing_community,open-set evidence from one detector only,,0.277
+TP-3A8E8918|TP-3BFC600A|TP-597D4465|TP-6B0BB582|TP-ABFF2E0F,rare_sharing_community,open-set evidence from one detector only,,0.2766
+TP-60114067|TP-6ACF7F6A|TP-77C696C6|TP-9D75CFB1|TP-B362CC52|TP-B36717D8|TP-BCEDCCD3|TP-EAFD2B59,rare_sharing_community,open-set evidence from one detector only,,0.2755
+TP-116A2739|TP-2ED15AEB|TP-5B89BA7B|TP-7674994F|TP-768282BD|TP-98B89D29|TP-D595FC81|TP-DDBF5B96|TP-E5BA3B0F|TP-F6596555,rare_sharing_community,open-set evidence from one detector only,,0.2747
+TP-47683AFA|TP-5D45D41D|TP-637B698C|TP-740AF23B|TP-7FBFB8AF|TP-C11A10BB|TP-ED69EA92,rare_sharing_community,open-set evidence from one detector only,,0.1369
+TP-1BCBC46C|TP-5A696562|TP-79D16834|TP-A74A0722|TP-AA35EAF6|TP-D5911C76,rare_sharing_community,open-set evidence from one detector only,,0.2731
+TP-10212FD8|TP-23F0021A|TP-309AC54B|TP-32DCE28B|TP-9926E026|TP-A6D56CBB|TP-C6085836|TP-C6D337EC|TP-C86EA0BA|TP-C88D8C2D|TP-CF089CD1|TP-CF35AC1B|TP-DEDB62E9|TP-E01E70A4,rare_sharing_community,open-set evidence from one detector only,,0.136
+TP-13AD51E2|TP-15C72AFD|TP-1E83AB34|TP-1F3D7443|TP-44FB0936|TP-4C0B68DC|TP-5B812F12|TP-6823CA20|TP-89242879|TP-A609AF1E|TP-C30C9F3B|TP-D25E8139|TP-F0B9B9E1,rare_sharing_community,open-set evidence from one detector only,,0.1358
+TP-BA4A78B0|TP-BC25813F|TP-BC426180|TP-C9DA6E9F|TP-FEA75630,rare_sharing_community,open-set evidence from one detector only,,0.1356
+TP-1B199E68|TP-20A6DE96|TP-2618E85D|TP-445096A6|TP-4B9D8776|TP-6100FAF7|TP-6CD8A3D2|TP-765268E5|TP-78D9DEB8|TP-9C6A88BD|TP-A5B0CB84|TP-B1FEEB3A|TP-B61F32AD|TP-FC8F5651,rare_sharing_community,open-set evidence from one detector only,,0.1354
+TP-1E94611D|TP-20364EB8|TP-29858FA2|TP-3152C024|TP-5AB014BA|TP-79D8EA0A|TP-82FFE6BB|TP-9B1D18F5|TP-9C198A80|TP-C599DFE6|TP-E7C6BE52|TP-FA2479F8,rare_sharing_community,open-set evidence from one detector only,,0.1352
+TP-194FB2B3|TP-26EA5DA5|TP-72B4B281|TP-EF28B3E7,rare_sharing_community,open-set evidence from one detector only,,0.27
+TP-1F2CEA86|TP-645340EC|TP-72965A96|TP-75A0CE49|TP-8DD6626A|TP-BAB5E5BA|TP-D67D7CB3,rare_sharing_community,open-set evidence from one detector only,,0.2696
+TP-A917108E|TP-DF6EA5F2|TP-F4F98578,rare_sharing_community,open-set evidence from one detector only,,0.2692
+TP-4AB5798D|TP-504F3C11|TP-6EE9F4A7|TP-7EE358BE|TP-94B016AF|TP-A65DD4A9|TP-C078606A|TP-C43BA413|TP-D92EAF70|TP-DFA4BD57,rare_sharing_community,open-set evidence from one detector only,,0.1332
+TP-1E94611D|TP-20364EB8|TP-3152C024|TP-5AB014BA|TP-82FFE6BB|TP-9C198A80|TP-E7C6BE52|TP-FA2479F8,rare_sharing_community,open-set evidence from one detector only,,0.1331
+TP-32F2D07B|TP-454A76CA|TP-664BE288|TP-764908EC|TP-8375A75F|TP-9471EAB6|TP-A4A5A064|TP-C66328F8|TP-DD44195D|TP-F97E301A|TP-FD7A666A,rare_sharing_community,open-set evidence from one detector only,,0.1329
+TP-206E3C21|TP-2DA98909|TP-3F170B2F|TP-4C36D96D|TP-67D20C80|TP-6D033800|TP-7CF2F3F1|TP-93292F4F|TP-A856E37A|TP-C425DA66|TP-F0164128,rare_sharing_community,open-set evidence from one detector only,,0.1325
+TP-1B6993CA|TP-253C2BC4|TP-458AC12E|TP-DCC16428|TP-E3C75437,rare_sharing_community,open-set evidence from one detector only,,0.2642
+TP-1B6993CA|TP-253C2BC4|TP-355E4DE1|TP-36301DAE|TP-458AC12E|TP-6A559FFF|TP-89616F7D|TP-93BE962F|TP-9FD78B83|TP-C710D232|TP-DCC16428|TP-E3C75437|TP-F2BF9BCE,rare_sharing_community,open-set evidence from one detector only,,0.1317
+TP-1758772A|TP-266E7D9E|TP-2EC172D6|TP-646207DA|TP-7A5AAEC0|TP-8E26B1C0|TP-90642556|TP-93FFCBF7|TP-B021ED4E|TP-B3AFEF00|TP-BCFE8D50|TP-EB697371,rare_sharing_community,open-set evidence from one detector only,,0.1315
+TP-3D4872B9|TP-47FB6367|TP-8316F61D|TP-BF91D098|TP-DCF83EA2,rare_sharing_community,open-set evidence from one detector only,,0.2626
+TP-79DC9D84|TP-7FAA76D6|TP-914E3FD5,rare_sharing_community,open-set evidence from one detector only,,0.2622
+TP-5B3A94F0|TP-65A68BDA|TP-6FEEB49A|TP-7C0B972E|TP-8219934A|TP-8E912438|TP-9CB8B494|TP-A9F0431F|TP-B5415929|TP-EEA9E159,rare_sharing_community,open-set evidence from one detector only,,0.1309
+TP-1DF9977B|TP-3F2E9834|TP-647FD41C|TP-7198917F|TP-8CCBC566|TP-B13BD5EB|TP-E7047868,rare_sharing_community,open-set evidence from one detector only,,0.2614
+TP-20071417|TP-630ECA00|TP-6B0EFC22|TP-6CEAE2EE|TP-8C12BD96|TP-8F5144B0|TP-9FF19C83|TP-CE11DE14|TP-F0AFBA61|TP-F7CDF9DF,rare_sharing_community,open-set evidence from one detector only,,0.1299
+TP-1773AE86|TP-63D83C39|TP-A9EBA2D0|TP-B997C395|TP-BB10E444|TP-BB4116C9|TP-BBFE995C|TP-E01BBF15|TP-E538E483|TP-E62F69EE,rare_sharing_community,open-set evidence from one detector only,,0.1295
+TP-2EF59F36|TP-48747C89|TP-54B9A0F5|TP-A16F6837|TP-E2BB71D5,rare_sharing_community,open-set evidence from one detector only,,0.2583
+TP-2ED15AEB|TP-5B89BA7B|TP-98B89D29|TP-D595FC81|TP-E5BA3B0F|TP-F6596555,rare_sharing_community,open-set evidence from one detector only,,0.2579
+TP-56D9E17B|TP-8F6F0B5E|TP-A91CC1C8|TP-E900ED91,rare_sharing_community,open-set evidence from one detector only,,0.2575
+TP-12B45781|TP-15E68FEC|TP-40F1C494|TP-622055F4|TP-A4966966|TP-C8E4BC46|TP-C9781E7D|TP-CEE8F883|TP-EA0171B2|TP-F8076903,rare_sharing_community,open-set evidence from one detector only,,0.1286
+TP-29925A98|TP-3AFC8039|TP-43F2B423|TP-5C32411E|TP-5D1BE353|TP-7CD477C9|TP-8716BA2C|TP-C587A14C|TP-E9EE1C95|TP-F7BE9B8E,rare_sharing_community,open-set evidence from one detector only,,0.1284
+TP-65A8EEF0|TP-7E30E12A|TP-C2054864|TP-F49C635B,rare_sharing_community,open-set evidence from one detector only,,0.128
+TP-6BBDDF32|TP-A4A425A5|TP-B425E0D1,rare_sharing_community,open-set evidence from one detector only,,0.2556
+TP-13833122|TP-163A0578|TP-3EDA11BD|TP-3EE6C434|TP-5C4B257E|TP-C9504787|TP-D4D8C432|TP-EED56FF1,rare_sharing_community,open-set evidence from one detector only,,0.2552
+TP-67819F58|TP-7E2A7BC1|TP-DCC809DC,rare_sharing_community,open-set evidence from one detector only,,0.2548
+TP-33A3A4A7|TP-428BE384|TP-541017DF|TP-64DBC4E9|TP-B6B5FC04|TP-C133B76C|TP-CA4BC4E2|TP-E17AAABF|TP-EABB57B8|TP-F0827A49|TP-F4DAE8C3,rare_sharing_community,open-set evidence from one detector only,,0.1272
+TP-353AD854|TP-3A31DFAA|TP-42AE492A|TP-A5FE9ECD|TP-C349C3B8|TP-CC0477D3|TP-F36DC60F,rare_sharing_community,open-set evidence from one detector only,,0.254
+TP-4B27E084|TP-4EC2EE57|TP-50483FC7|TP-7CD982AF|TP-9C87018F|TP-CC9880A0|TP-DB65D53E|TP-FAEEFB7B,rare_sharing_community,open-set evidence from one detector only,,0.1264
+TP-165A26D6|TP-213D19E0|TP-69CA9657|TP-7159ED0D|TP-90DF827B|TP-9B8BAD1C|TP-ACA94139|TP-CE2C62B3|TP-D8AB94F3|TP-DD7CBE4D,rare_sharing_community,open-set evidence from one detector only,,0.126
+TP-1511B448|TP-1D9B4589|TP-22BE7C93|TP-23BC369B|TP-362CF2C2|TP-41698162|TP-4471C3C6|TP-A7268B99|TP-E8143FAE|TP-FEA32240,rare_sharing_community,open-set evidence from one detector only,,0.1258
+TP-2B9B6175|TP-319B284D|TP-36F34EF5|TP-8EDDEF26|TP-97B7F88A|TP-9F8F5B5D|TP-A6A44FAC|TP-DB1F7CE9,rare_sharing_community,open-set evidence from one detector only,,0.1255
+TP-19241347|TP-4D582CE9|TP-53A022AB|TP-7344BA31|TP-7DC48C48|TP-9EEF80B3|TP-CBD32BA2|TP-E82B050B,rare_sharing_community,open-set evidence from one detector only,,0.1253
+TP-14C59957|TP-1F20BC3F|TP-38EE70E9|TP-3AEC8F5D|TP-42883278|TP-8AF00602|TP-A174618A|TP-E6940A8C|TP-F22DD3A9|TP-F264CB18,rare_sharing_community,open-set evidence from one detector only,,0.1251
+TP-114AD5CE,entity_change_point,open-set evidence from one detector only,,0.246
+TP-2A6975AD,entity_change_point,open-set evidence from one detector only,,0.246
+TP-31CFDF57,entity_change_point,open-set evidence from one detector only,,0.246
+TP-3DC60763,entity_change_point,open-set evidence from one detector only,,0.246
+TP-3FEA6516,entity_change_point,open-set evidence from one detector only,,0.246
+TP-4A0F55D6,entity_change_point,open-set evidence from one detector only,,0.246
+TP-83ACA6BF,entity_change_point,open-set evidence from one detector only,,0.246
+TP-9741A679,entity_change_point,open-set evidence from one detector only,,0.246
+TP-A1B1BFE9,entity_change_point,open-set evidence from one detector only,,0.246
+TP-AFA9D5D5,entity_change_point,open-set evidence from one detector only,,0.246
+TP-B1CECDC1,entity_change_point,open-set evidence from one detector only,,0.246
+TP-B95F13D5,entity_change_point,open-set evidence from one detector only,,0.246
+TP-B9E0E7B5,entity_change_point,open-set evidence from one detector only,,0.246
+TP-BF347BDA,entity_change_point,open-set evidence from one detector only,,0.246
+TP-D1CE2D9D,entity_change_point,open-set evidence from one detector only,,0.246
+TP-D849A5F8,entity_change_point,open-set evidence from one detector only,,0.246
+TP-4FB67508|TP-559FB44C|TP-709DB942|TP-EBEE7DC9,rare_sharing_community,open-set evidence from one detector only,,0.1249
+TP-1795A1F2|TP-1FE78CCC|TP-32F05B87|TP-4FBF48E7|TP-537D7217|TP-6C8E5264|TP-82936576|TP-C28E3931|TP-C7D42234|TP-EBEEB1CF,rare_sharing_community,open-set evidence from one detector only,,0.1237
+TP-2EF25517|TP-330F462B|TP-8E951F45|TP-91FABFB1|TP-C9D5BF47,rare_sharing_community,open-set evidence from one detector only,,0.2466
+TP-3628363F|TP-42C8ADC9|TP-5FFCFBAD|TP-B1074213|TP-DD63AC75,rare_sharing_community,open-set evidence from one detector only,,0.2462
+TP-15D347C9|TP-60E9E979|TP-9F0A5718|TP-9F79124B|TP-C51BBE2D|TP-DD717E70|TP-E03F7F02|TP-F7BEA3CC|TP-F8E65D5A,rare_sharing_community,open-set evidence from one detector only,,0.1229
+TP-33F25490|TP-3967F83D|TP-4A0F5DC1|TP-5BDB66C9|TP-9308025B|TP-9C8DF3FA|TP-A6A91591|TP-B09CEFFE|TP-B7562AAE|TP-BABBE539|TP-F2ABD605,rare_sharing_community,open-set evidence from one detector only,,0.1225
+TP-27FA7077|TP-2B8F71B0|TP-34BCC55D|TP-376186E4|TP-40A6DDA6|TP-7C2960D9|TP-9EBE119D|TP-CB9ADE69|TP-D14E650C,rare_sharing_community,open-set evidence from one detector only,,0.1223
+TP-1B17F55D|TP-1D61341E|TP-3950E9C2|TP-4CCB835D|TP-71F8E46F|TP-97144D53|TP-9F7B3E8C,rare_sharing_community,open-set evidence from one detector only,,0.2439
+TP-2391F64B|TP-260C621F|TP-3156CFF4|TP-697176CC|TP-D9F2CD04,rare_sharing_community,open-set evidence from one detector only,,0.2435
+TP-28434BB1|TP-2990A3AD|TP-47F1867C|TP-73461906|TP-826461B0|TP-87A8EEE4|TP-C049F78A|TP-DA11B822,rare_sharing_community,open-set evidence from one detector only,,0.2431
+TP-311C1F25|TP-36D3B16E|TP-85D912BC|TP-97466A21|TP-AC39BA4A|TP-CE8CF4F3|TP-F32085AC,rare_sharing_community,open-set evidence from one detector only,,0.1214
+TP-37E0606F|TP-39AF0550|TP-3B5F7F15|TP-7D56641E|TP-DC0A78F2|TP-FAE721F1,rare_sharing_community,open-set evidence from one detector only,,0.2419
+TP-2C45785C|TP-31C935FD|TP-3AE6CC59|TP-5099ECFF|TP-56EFAAD2|TP-5EFD0D5E|TP-75B7394C|TP-79689FF7|TP-D473CDEE|TP-FBF3A75C,rare_sharing_community,open-set evidence from one detector only,,0.1208
+TP-3BA39FA4|TP-516B8FF3|TP-A72F68A9|TP-BAC0DBF9|TP-C7D4312C|TP-ED55FBC7|TP-FC9FA47E,rare_sharing_community,open-set evidence from one detector only,,0.1206
+TP-5A7907AB|TP-6AD2B67F|TP-7A7FE680|TP-7C5509F8|TP-982AD266|TP-F81F6C63|TP-FA9F0448|TP-FBCF4101,rare_sharing_community,open-set evidence from one detector only,,0.1202
+TP-31E603D3|TP-40F4A590|TP-C79EC100|TP-CEE34E8A|TP-D1C0A731|TP-E2B13640|TP-F00DF4E2|TP-FA983474,rare_sharing_community,open-set evidence from one detector only,,0.12
+TP-6DEFA7CF|TP-79B02545|TP-ADD58CAC|TP-C0E386AF|TP-C589B075|TP-E38BD71E|TP-E9AD8ADA|TP-F55537F5,rare_sharing_community,open-set evidence from one detector only,,0.1196
+TP-1B62017C|TP-9437D0AD|TP-9ACE95DF|TP-E77D6D7F,rare_sharing_community,open-set evidence from one detector only,,0.2381
+TP-66CAE055|TP-7B77A910|TP-824ACB71,rare_sharing_community,open-set evidence from one detector only,,0.2373
+TP-28A14821|TP-6FBD456C|TP-7E37AD8D|TP-886D1CB1|TP-91DC6184|TP-9C36FDFD|TP-A99C9630|TP-FDBFF427,rare_sharing_community,open-set evidence from one detector only,,0.1184
+TP-4FD2F21D|TP-95B157C8|TP-C6584633|TP-DF483CBD,rare_sharing_community,open-set evidence from one detector only,,0.2365
+TP-24D0713A|TP-36499E0E|TP-673979A8|TP-71ABD544|TP-D76E26FC|TP-EF2439AC|TP-F79F2A8D,rare_sharing_community,open-set evidence from one detector only,,0.1181
+TP-9CC6B052|TP-A0D39D98|TP-A89D1DC8|TP-C073FDE7|TP-D52027AC|TP-FC0484DB,rare_sharing_community,open-set evidence from one detector only,,0.2345
+TP-36F4B856|TP-6DEFA7CF|TP-79B02545|TP-8CC10C83|TP-ABEDAE24|TP-ADD58CAC|TP-C589B075|TP-E38BD71E|TP-FA63CFF1,rare_sharing_community,open-set evidence from one detector only,,0.1165
+TP-2C57A69A|TP-56D37100|TP-613716E6|TP-6208BF20|TP-670703FF|TP-E3C68FF1,rare_sharing_community,open-set evidence from one detector only,,0.2322
+TP-2AB97076|TP-31110575|TP-86ACB569|TP-8CDE1A65|TP-98A928C4|TP-DB025EB2|TP-F0932764,rare_sharing_community,open-set evidence from one detector only,,0.1157
+TP-111486D7|TP-3EE5DE05|TP-44853968|TP-4E2BBFF3|TP-6CA0D184|TP-87E81AE3|TP-A673FAD0|TP-C425DA66,rare_sharing_community,open-set evidence from one detector only,,0.1155
+TP-134D47E4|TP-3CC73C70|TP-72C2FD33|TP-A8305DDB|TP-F35FCCD4,rare_sharing_community,open-set evidence from one detector only,,0.1147
+TP-1D056750|TP-27B6318B|TP-36C5CB08|TP-490E8C78|TP-65FDA0A8|TP-70B5E868|TP-77CF2052|TP-A09E1251|TP-AB13010C|TP-CE60D30B|TP-ED0F8EA6,rare_sharing_community,open-set evidence from one detector only,,0.1136
+TP-11ED0794|TP-1D2F0920|TP-306319BC|TP-4B01372A|TP-549FD161|TP-B25F0387|TP-F720FA1B,rare_sharing_community,open-set evidence from one detector only,,0.1134
+TP-28D2711F|TP-2961182E|TP-455B05A8|TP-682A77E8|TP-99A673B2|TP-B6D40DA7|TP-F53C850C,rare_sharing_community,open-set evidence from one detector only,,0.1132
+TP-18C1DDE8|TP-2617F27C|TP-4BF23403|TP-79759C5B|TP-A27A7642|TP-C047E1A2|TP-EAAD4B95|TP-F472E92E,rare_sharing_community,open-set evidence from one detector only,,0.113
+TP-25301F06|TP-3061A281|TP-A6E67D0A|TP-E4AF7A4E|TP-EAA9A3D5,rare_sharing_community,open-set evidence from one detector only,,0.2256
+TP-118223BA|TP-22698491|TP-451331E3|TP-5BF2DB97|TP-85145478|TP-AA0F6D20|TP-F0395960|TP-F51CDDBE,rare_sharing_community,open-set evidence from one detector only,,0.1126
+TP-1870B044|TP-831C0888|TP-C491AED0,rare_sharing_community,open-set evidence from one detector only,,0.2248
+TP-1F7A8FF8|TP-4C29F060|TP-565B046D|TP-65A7BCA2|TP-A671DEEC|TP-ABAF560C,rare_sharing_community,open-set evidence from one detector only,,0.1122
+TP-41125C61|TP-592112FB|TP-802A1395|TP-9804EDB3|TP-BA1D384F|TP-C210F51D|TP-CB157B31,rare_sharing_community,open-set evidence from one detector only,,0.112
+TP-2D0D94F6|TP-363FD80A|TP-78A247B5|TP-9BD0AFDA|TP-CC6DD92E|TP-CE6124EF|TP-EF543771,rare_sharing_community,open-set evidence from one detector only,,0.1118
+TP-2ABDEDC5|TP-5C37BB96|TP-DBB0DEEB,rare_sharing_community,open-set evidence from one detector only,,0.2232
+TP-18B54291|TP-6C4B61D2|TP-7B66D007|TP-A44E9B92|TP-C5D7F729|TP-EDA03B06|TP-FDE3D975,rare_sharing_community,open-set evidence from one detector only,,0.1108
+TP-139F0D00|TP-18952628|TP-2C6329D6|TP-5B023C64|TP-B3EFBD6B|TP-DED52085|TP-F7044182,rare_sharing_community,open-set evidence from one detector only,,0.1106
+TP-13F906D8|TP-9B5525FE|TP-9FF19C83|TP-B660DAC8|TP-BEF2D2DB|TP-C56DDB9A,rare_sharing_community,open-set evidence from one detector only,,0.2209
+TP-163772F9|TP-4DFFD94E|TP-56EC311E|TP-9DD24AB7|TP-A3E328E9|TP-B7FF74D3|TP-E8440954|TP-EA7183E8,rare_sharing_community,open-set evidence from one detector only,,0.1101
+TP-4CF30F72|TP-D9DDA56D|TP-EAB0F2F0,rare_sharing_community,open-set evidence from one detector only,,0.1091
+TP-421D621E|TP-5279ED82|TP-6BE99153|TP-D1BDBFFF|TP-DF2EA545|TP-EC6C1778|TP-ED09A50B,rare_sharing_community,open-set evidence from one detector only,,0.1085
+TP-6C803DF5|TP-82A87385|TP-9B6ED39D|TP-A684C29F|TP-C46921ED,rare_sharing_community,open-set evidence from one detector only,,0.1083
+TP-436F1611|TP-5BE44EAD|TP-68325A8E|TP-BC967713|TP-F4962A47|TP-FBE353AF,rare_sharing_community,open-set evidence from one detector only,,0.1081
+TP-3C13EDFC|TP-514CA281|TP-C411098A|TP-CE15EB6B|TP-F5FA6AAB,rare_sharing_community,open-set evidence from one detector only,,0.1077
+TP-2D4FA5E5|TP-4C2870D4|TP-90EB7485|TP-A8FE383A|TP-D92D03EF|TP-F44F56FB,rare_sharing_community,open-set evidence from one detector only,,0.1073
+TP-3BC610D1|TP-4165B530|TP-53D41AAB|TP-9CCCD710|TP-B90C37D5|TP-C342A826,rare_sharing_community,open-set evidence from one detector only,,0.1071
+TP-4B3E28E2|TP-73C30E30|TP-770EE532|TP-7A10FFB7|TP-BF81F063|TP-F4A82E9B,rare_sharing_community,open-set evidence from one detector only,,0.1066
+TP-10C69050|TP-25B7B278|TP-380C1405|TP-3ADEF1D2|TP-55B5E25D|TP-CCD08B74,rare_sharing_community,open-set evidence from one detector only,,0.1064
+TP-17B23EE4|TP-78239890|TP-9E5AE92E|TP-BC81D87E|TP-F27E0806,rare_sharing_community,open-set evidence from one detector only,,0.2123
+TP-22DDF56F|TP-50C23331|TP-780CDCEB|TP-B4DEAB32|TP-C2023240|TP-FFABBB60,rare_sharing_community,open-set evidence from one detector only,,0.106
+TP-111486D7|TP-44853968|TP-4E2BBFF3|TP-6CA0D184|TP-87E81AE3|TP-A673FAD0,rare_sharing_community,open-set evidence from one detector only,,0.1058
+TP-3F230AE6|TP-3FF44D21|TP-42967B65|TP-49BC840D|TP-5FE9432B,rare_sharing_community,open-set evidence from one detector only,,0.1056
+TP-260518D9|TP-461C832F|TP-72CF57D1|TP-809E0FC9|TP-C2102FA3|TP-CA09C7FF,rare_sharing_community,open-set evidence from one detector only,,0.1052
+TP-411B532D|TP-6AD42435,duplicate_paid,open-set evidence from one detector only,,0.2674
+TP-134CA85D|TP-5915A989|TP-9379A6DD|TP-95E61B9F|TP-ABF3E9B1|TP-B9DE3C67,rare_sharing_community,open-set evidence from one detector only,,0.105
+TP-1274EDC6|TP-579DE8E3|TP-9E22E2E7|TP-A8882240|TP-D0613F4A|TP-FA91927F,rare_sharing_community,open-set evidence from one detector only,,0.1046
+TP-2F18880D|TP-3A628E76|TP-479C680D|TP-6A2D9C76|TP-B9DEE783,rare_sharing_community,open-set evidence from one detector only,,0.2088
+TP-2D840295|TP-67CEBE3C|TP-77FB8223|TP-78E84141|TP-8F50AD37,rare_sharing_community,open-set evidence from one detector only,,0.2084
+TP-330BE9E4|TP-5DD8887A|TP-75753013|TP-E20CAC67|TP-FCB9DE77,rare_sharing_community,open-set evidence from one detector only,,0.1038
+TP-1737B05F|TP-2D01AC9C|TP-5CBB2666|TP-BA691D10|TP-D62CB93A|TP-EF2D7245,rare_sharing_community,open-set evidence from one detector only,,0.1036
+TP-6B79369C|TP-739A38D7|TP-8E72456B|TP-F4D2877F,rare_sharing_community,open-set evidence from one detector only,,0.2057
+TP-6018E217|TP-62D9D745|TP-74AA0919|TP-80C3483D|TP-C26FC8CC|TP-E3CCE806,rare_sharing_community,open-set evidence from one detector only,,0.1027
+TP-8718E0AF|TP-8B9E753E|TP-8F07B115|TP-BBC7DF6D|TP-C902CAB6|TP-E1613513,rare_sharing_community,open-set evidence from one detector only,,0.1025
+TP-1C6C4C82|TP-202F1646|TP-5DC43C62|TP-AA786CD2|TP-B2283D7B,rare_sharing_community,open-set evidence from one detector only,,0.1023
+TP-379D5284|TP-612B7B46|TP-95D5D895|TP-B7A23416|TP-DC6014BC,rare_sharing_community,open-set evidence from one detector only,,0.1021
+TP-685ED4E0|TP-6AE6E267|TP-6DE0D5F8|TP-9DA0ACC7|TP-C7001C9D,rare_sharing_community,open-set evidence from one detector only,,0.1015
+TP-59153152|TP-6A7B21DF|TP-6CD8A3D2|TP-788F5109|TP-E0C9DD5E,rare_sharing_community,open-set evidence from one detector only,,0.1013
+TP-7AC6AB46|TP-909A249A|TP-AD82264E,duplicate_paid,open-set evidence from one detector only,,0.2543
+TP-602B80ED|TP-640FF5F2|TP-7246C321|TP-A72EC369|TP-EB1D9ED6|TP-F05D0F8D,rare_sharing_community,open-set evidence from one detector only,,0.1011
+TP-178FC8F8|TP-702E6DEC|TP-770F1A4E|TP-ACAE4262|TP-D9BB9021,rare_sharing_community,open-set evidence from one detector only,,0.1009
+TP-36D49FCC|TP-5FD1D311|TP-9C083702|TP-C4C0922C|TP-EAA97DFF,rare_sharing_community,open-set evidence from one detector only,,0.1005
+TP-29CACC28|TP-490C5600|TP-4D7B21D2|TP-B99A208A|TP-D6CBA6D2,rare_sharing_community,open-set evidence from one detector only,,0.1003
+TP-26ADAFF3|TP-529D6C31|TP-673D38FC|TP-A476B012|TP-CAABDD94,rare_sharing_community,open-set evidence from one detector only,,0.1001
+TP-2C11D917|TP-4E69F940|TP-6673893D|TP-8ADC084F|TP-EDAE5143,rare_sharing_community,open-set evidence from one detector only,,0.0997
+TP-2ECD1840|TP-93D0E3DB|TP-9D7E9404|TP-C0FC9D88|TP-C689499B,rare_sharing_community,open-set evidence from one detector only,,0.0995
+TP-23916328|TP-63DD550B|TP-7C2DBD92|TP-933529B4|TP-B29D264E,rare_sharing_community,open-set evidence from one detector only,,0.0992
+TP-1D3263BC|TP-61D2F2EE|TP-9CD80A62|TP-A46E2EB6|TP-B61072FF,rare_sharing_community,open-set evidence from one detector only,,0.1979
+TP-3A29608C|TP-937964AE|TP-B96EB8CC|TP-CC07B483|TP-CFC95A99,rare_sharing_community,open-set evidence from one detector only,,0.1975
+TP-3F0710F6|TP-A79479E5|TP-F7679AA5|TP-FEE8F61F,rare_sharing_community,open-set evidence from one detector only,,0.0986
+TP-BEC8A882|TP-C605E4AA|TP-DDAD03A8|TP-DED84375|TP-EAC1F762,rare_sharing_community,open-set evidence from one detector only,,0.0982
+TP-33A2440E|TP-5574A006|TP-A346A2A8,rare_sharing_community,open-set evidence from one detector only,,0.196
+TP-30B8903A|TP-862E8A3F|TP-D5EB7085|TP-EAEDC08C|TP-FB51962C,rare_sharing_community,open-set evidence from one detector only,,0.0978
+TP-577225CB|TP-63F39FA7|TP-971057E8|TP-9769BA8C|TP-D3BDB4DF,rare_sharing_community,open-set evidence from one detector only,,0.1952
+TP-1AB355E4|TP-466CC719,duplicate_paid,open-set evidence from one detector only,,0.2413
+TP-95B782C4|TP-9CF04C89,duplicate_paid,open-set evidence from one detector only,,0.2413
+TP-373B8606|TP-AC519BE4|TP-DF7818E7,rare_sharing_community,open-set evidence from one detector only,,0.1948
+TP-160F9269|TP-EF735048|TP-F95BD739,rare_sharing_community,open-set evidence from one detector only,,0.1944
+TP-51721836|TP-98E969B5|TP-A25914A0|TP-AE31003C|TP-B848D3E4,rare_sharing_community,open-set evidence from one detector only,,0.097
+TP-39EF39AF|TP-4D89D161|TP-DF2D51AE|TP-FC3EB7D5|TP-FDDD1A5D,rare_sharing_community,open-set evidence from one detector only,,0.0968
+TP-9861DFBB|TP-D0FDBA5C|TP-D29BDBBB|TP-F9E8EE9C|TP-FEE46881,rare_sharing_community,open-set evidence from one detector only,,0.0964
+TP-8F74C817|TP-AC1D217A|TP-B6C6086B|TP-D0C3D4A5|TP-DC74420A,rare_sharing_community,open-set evidence from one detector only,,0.0962
+TP-1B199E68|TP-6100FAF7|TP-765268E5|TP-B1FEEB3A,rare_sharing_community,open-set evidence from one detector only,,0.096
+TP-22E1BEF0|TP-3023C754|TP-9A3C3234|TP-C27EC6AC|TP-F78AC1AE,rare_sharing_community,open-set evidence from one detector only,,0.0958
+TP-49FA1FE7|TP-5CB11D7E|TP-6F7EEB9A|TP-8D9B62E5|TP-F43E3017,rare_sharing_community,open-set evidence from one detector only,,0.0956
+TP-121A0238|TP-5B651910|TP-6B460B7E|TP-BAA56B63|TP-F6D5080F,rare_sharing_community,open-set evidence from one detector only,,0.0955
+TP-2B9D68EB|TP-526E9BC1|TP-6A4C32B3|TP-87F4BAA6|TP-BE2708DC,rare_sharing_community,open-set evidence from one detector only,,0.0953
+TP-17E213A0|TP-4348EF0E|TP-7CCFDBD7|TP-8295A61E|TP-CA795094,rare_sharing_community,open-set evidence from one detector only,,0.0951
+TP-1BEB9D93|TP-2773989E|TP-307B3512|TP-7E55BF2B|TP-D5CC5D41,rare_sharing_community,open-set evidence from one detector only,,0.0949
+TP-66E1A830|TP-6EC427CE|TP-7BD67A6C|TP-9D7EB23B|TP-EB7B5F3F,rare_sharing_community,open-set evidence from one detector only,,0.0947
+TP-26998F0B|TP-397BEA11|TP-705DE72F|TP-BE407DB3|TP-D3FF8999,rare_sharing_community,open-set evidence from one detector only,,0.0943
+TP-14749D23|TP-22B03559|TP-42F4E91F|TP-5BED6326,rare_sharing_community,open-set evidence from one detector only,,0.0941
+TP-402EBB57|TP-41153EB0|TP-6169FC85|TP-808458AE|TP-B9D57270,rare_sharing_community,open-set evidence from one detector only,,0.0939
+TP-7AF00F7F|TP-90EEB808|TP-CBBF583B,duplicate_paid,open-set evidence from one detector only,,0.2283
+TP-DF2EA545|TP-ED09A50B,duplicate_paid,open-set evidence from one detector only,,0.2283
+TP-187F1D68|TP-50B8FECB|TP-64453C71|TP-FA2AF182|TP-FEC0C8C7,rare_sharing_community,open-set evidence from one detector only,,0.0935
+TP-1E132B02|TP-209D3A09|TP-91921404,rare_sharing_community,open-set evidence from one detector only,,0.0933
+TP-379D5284|TP-95D5D895|TP-AB363AF6|TP-B7A23416|TP-DC6014BC,rare_sharing_community,open-set evidence from one detector only,,0.0931
+TP-5A22A291|TP-8F7391AA|TP-9C1F9782|TP-AC7B1397,rare_sharing_community,open-set evidence from one detector only,,0.0929
+TP-36F63AB7|TP-626DBCA0|TP-7E203230|TP-B2211526|TP-C300374E,rare_sharing_community,open-set evidence from one detector only,,0.0927
+TP-454F3510|TP-48BC78F6|TP-71AFCC31|TP-AA6E1E0D|TP-BE3E641D,rare_sharing_community,open-set evidence from one detector only,,0.0925
+TP-1CB1F412|TP-6CFA8632|TP-7110FE93|TP-D8C37C92|TP-FE4A3826,rare_sharing_community,open-set evidence from one detector only,,0.0923
+TP-17185111|TP-63A23C17|TP-72EB9FE7|TP-A97BD902,rare_sharing_community,open-set evidence from one detector only,,0.0921
+TP-70388A89|TP-C062B459|TP-D739256E|TP-F4F24837,rare_sharing_community,open-set evidence from one detector only,,0.0919
+TP-62BACAF2|TP-812A5E90|TP-91A69D5C|TP-EEE204C6,rare_sharing_community,open-set evidence from one detector only,,0.0916
+TP-49FDE8E5|TP-71994191|TP-744C8500|TP-782308EC,rare_sharing_community,open-set evidence from one detector only,,0.0914
+TP-4268BD3F|TP-463B02D6|TP-6D96AFA9|TP-F9E90837,rare_sharing_community,open-set evidence from one detector only,,0.0912
+TP-219DA114|TP-8AF0B406|TP-94AA1563|TP-BE5FF5E6|TP-E47CEAA6,rare_sharing_community,open-set evidence from one detector only,,0.091
+TP-23F4D813|TP-93B0E46B|TP-94876612|TP-DFBECA57,rare_sharing_community,open-set evidence from one detector only,,0.0906
+TP-36B082CC|TP-405A5060|TP-CC33711E|TP-E12B9473,rare_sharing_community,open-set evidence from one detector only,,0.0904
+TP-4A227BD4|TP-ACDF6468|TP-AE87B686|TP-B55FDCB3|TP-CB97E38C,rare_sharing_community,open-set evidence from one detector only,,0.0902
+TP-1BB6B5F1|TP-20E26F3B|TP-8C9ADA90|TP-FCCD2F82,rare_sharing_community,open-set evidence from one detector only,,0.09
+TP-28D08788|TP-67E3E4C4|TP-DCA1B903,rare_sharing_community,open-set evidence from one detector only,,0.0898
+TP-28D08788|TP-7D34945F|TP-DCA1B903,rare_sharing_community,open-set evidence from one detector only,,0.1792
+TP-4CD97BEC|TP-67AC3755|TP-8F3C954D|TP-B0F35A9B|TP-BD69D00F,rare_sharing_community,open-set evidence from one detector only,,0.0894
+TP-15E526C8|TP-92FAB9AA|TP-A431EB19|TP-CCAD5FCD,rare_sharing_community,open-set evidence from one detector only,,0.089
+TP-1808EC83|TP-4F64871A|TP-5AC8A7AE|TP-5F1E3991|TP-73CD559A,rare_sharing_community,open-set evidence from one detector only,,0.0888
+TP-24F8EBE9|TP-821CAE1E|TP-DBBB4B31|TP-EDD2C330,rare_sharing_community,open-set evidence from one detector only,,0.0884
+TP-43E8BFDB|TP-56E7B407|TP-5FDBDACC|TP-8B58DAEB,rare_sharing_community,open-set evidence from one detector only,,0.0884
+TP-14F35C4A|TP-2D518DAF|TP-3601A83B|TP-43B4AC91|TP-BBB320F9,rare_sharing_community,open-set evidence from one detector only,,0.0881
+TP-73F6AA9D|TP-7F8BD06F|TP-A83908AC|TP-F65B5E8C,rare_sharing_community,open-set evidence from one detector only,,0.0879
+TP-4E2B9F66|TP-88FF2C5A|TP-B15E3B3D,rare_sharing_community,open-set evidence from one detector only,,0.0877
+TP-31AE1E8E|TP-4CC590C4|TP-63B29139|TP-DB50DEFA,rare_sharing_community,open-set evidence from one detector only,,0.0873
+TP-1F636CB9|TP-9DB0542E|TP-A07EAF92|TP-F0402B29,rare_sharing_community,open-set evidence from one detector only,,0.0869
+TP-79677982|TP-7E71CAA4|TP-DD2C0C62|TP-EC80218F,rare_sharing_community,open-set evidence from one detector only,,0.1734
+TP-156BE3E8|TP-33801428|TP-5AD61143|TP-BA4085FE,rare_sharing_community,open-set evidence from one detector only,,0.0865
+TP-3BC610D1|TP-4165B530|TP-53D41AAB|TP-B90C37D5,rare_sharing_community,open-set evidence from one detector only,,0.0863
+TP-10874EEB|TP-6411030B,duplicate_paid,open-set evidence from one detector only,,0.2022
+TP-645340EC|TP-75A0CE49,duplicate_paid,open-set evidence from one detector only,,0.2022
+TP-6153D24D|TP-85F9C68E|TP-DB8E14AD|TP-F98640D7,rare_sharing_community,open-set evidence from one detector only,,0.0859
+TP-3F170B2F|TP-4C36D96D|TP-67D20C80|TP-A856E37A,rare_sharing_community,open-set evidence from one detector only,,0.0857
+TP-42CCBB31|TP-7B8F937E|TP-A05E3D65,rare_sharing_community,open-set evidence from one detector only,,0.1706
+TP-65A91515|TP-67673700|TP-CEA9B9CE|TP-F2D0748D,rare_sharing_community,open-set evidence from one detector only,,0.0851
+TP-418CF6AD|TP-43D86F78|TP-46338034|TP-7171F179,rare_sharing_community,open-set evidence from one detector only,,0.1699
+TP-2AF78DE9|TP-78BA9879|TP-E9E8ABC3,rare_sharing_community,open-set evidence from one detector only,,0.1695
+TP-2F396A2B|TP-730098F6|TP-984CE35D|TP-C4AD8122,rare_sharing_community,open-set evidence from one detector only,,0.0845
+TP-1DB83124|TP-26C5B178|TP-2BCADD94|TP-38953B7A,rare_sharing_community,open-set evidence from one detector only,,0.0844
+TP-18FDF947|TP-BF37C408|TP-D3719405|TP-FAE3C4E0,rare_sharing_community,open-set evidence from one detector only,,0.0842
+TP-12B566BD|TP-562B7870|TP-B9E3A43F|TP-D4DCEA5C,rare_sharing_community,open-set evidence from one detector only,,0.0838
+TP-23AB0E8B|TP-3EB64FAB|TP-7EF1B674,rare_sharing_community,open-set evidence from one detector only,,0.0834
+TP-18EF8252|TP-37B7294B|TP-A1B4200C,rare_sharing_community,open-set evidence from one detector only,,0.0832
+TP-31A9A1A4|TP-802EF4D1|TP-A0D5100E|TP-B3851FD9,rare_sharing_community,open-set evidence from one detector only,,0.083
+TP-3AA7E47C|TP-4173055F|TP-C3CB1474,rare_sharing_community,open-set evidence from one detector only,,0.0828
+TP-547DF2BA|TP-634CBBC3|TP-BA458AC1|TP-C80B28F6|TP-E1000D2C,rare_sharing_community,open-set evidence from one detector only,,0.0826
+TP-36B79DA8|TP-E6F460A7|TP-E769DA50,rare_sharing_community,open-set evidence from one detector only,,0.0822
+TP-23F0021A|TP-CF089CD1,duplicate_paid,open-set evidence from one detector only,,0.1891
+TP-72AEC274|TP-B41F8DE0,duplicate_paid,open-set evidence from one detector only,,0.1891
+TP-1F07D7A9|TP-BDC5B052|TP-D57FA242,rare_sharing_community,open-set evidence from one detector only,,0.082
+TP-62340FF7|TP-8F829F14|TP-9B8DCA45|TP-E19FD786,rare_sharing_community,open-set evidence from one detector only,,0.0818
+TP-11F6A313|TP-66200099|TP-D559623B,rare_sharing_community,open-set evidence from one detector only,,0.0816
+TP-2EDF6C20|TP-7089B4CB|TP-912D8D4F|TP-DB69ED1F,rare_sharing_community,open-set evidence from one detector only,,0.0814
+TP-8D888DA6|TP-AE24CECC|TP-D4D84A22,rare_sharing_community,open-set evidence from one detector only,,0.0812
+TP-8869C5EB|TP-8EB03D8B|TP-D7DEFB65|TP-E3D53BEA|TP-F4A3D5D6,rare_sharing_community,open-set evidence from one detector only,,0.081
+TP-31299881|TP-880EA70A|TP-EA7C2C76,rare_sharing_community,open-set evidence from one detector only,,0.0808
+TP-15B529DE|TP-9590189B|TP-9A2603B6,rare_sharing_community,open-set evidence from one detector only,,0.0806
+TP-128EE3E6|TP-4328B606|TP-B7C10000,rare_sharing_community,open-set evidence from one detector only,,0.0805
+TP-C8A1B1E0|TP-C91DC769|TP-DD156574,rare_sharing_community,open-set evidence from one detector only,,0.0805
+TP-21F869A6|TP-77896DD9|TP-CF3A47BB,rare_sharing_community,open-set evidence from one detector only,,0.0801
+TP-80606A63|TP-95B03AC8|TP-B1885BF8,rare_sharing_community,open-set evidence from one detector only,,0.0799
+TP-15E70F74|TP-B946B839|TP-FDC8CABE,rare_sharing_community,open-set evidence from one detector only,,0.0797
+TP-606756ED|TP-C9AFC540|TP-DAD43195,rare_sharing_community,open-set evidence from one detector only,,0.0795
+TP-3A96CB2C|TP-546CAA25|TP-F82A502D,rare_sharing_community,open-set evidence from one detector only,,0.0793
+TP-390E405E|TP-461E30BA|TP-E0226BC4,rare_sharing_community,open-set evidence from one detector only,,0.0791
+TP-3DCA2813|TP-742FB8C4|TP-81A6E419,rare_sharing_community,open-set evidence from one detector only,,0.0789
+TP-518C22FC|TP-9B3EAC3E|TP-9F774633|TP-A1FE07AD,rare_sharing_community,open-set evidence from one detector only,,0.0787
+TP-66F47618|TP-90D0E7F2|TP-FE3ABFAD,rare_sharing_community,open-set evidence from one detector only,,0.0785
+TP-252C799E|TP-4235BAD8|TP-52DC3AC2|TP-7FA3F51B,rare_sharing_community,open-set evidence from one detector only,,0.0783
+TP-57E29B0F|TP-89E5DE07|TP-A4A84DA8,rare_sharing_community,open-set evidence from one detector only,,0.0781
+TP-502D1FE9|TP-78F43F0C|TP-EB8E0E41,rare_sharing_community,open-set evidence from one detector only,,0.0779
+TP-5517838A|TP-EDC28E7F|TP-F9285191,rare_sharing_community,open-set evidence from one detector only,,0.0777
+TP-1A4D049E|TP-22E2DAB1|TP-59A45BA6,rare_sharing_community,open-set evidence from one detector only,,0.0775
+TP-D2475A23|TP-E1D1C0DC|TP-F05CDE43,rare_sharing_community,open-set evidence from one detector only,,0.0773
+TP-1CB1F412|TP-D8C37C92|TP-FE4A3826,rare_sharing_community,open-set evidence from one detector only,,0.0771
+TP-75E59DFB|TP-85CBBBA4|TP-92DF69D6,rare_sharing_community,open-set evidence from one detector only,,0.0769
+TP-502E961A|TP-731EBC43|TP-9B1617D4,rare_sharing_community,open-set evidence from one detector only,,0.0768
+TP-A04B5C76|TP-B0AB2E38|TP-CAE7F840,rare_sharing_community,open-set evidence from one detector only,,0.0766
+TP-109F8BAC|TP-53AF2851|TP-AE6D2E8E,rare_sharing_community,open-set evidence from one detector only,,0.0764
+TP-38EB906B|TP-8561B0DD|TP-BCFF956F|TP-D20DE4FC,rare_sharing_community,open-set evidence from one detector only,,0.0762
+TP-1673DB45|TP-3F4F0C43|TP-5C7035CE,rare_sharing_community,open-set evidence from one detector only,,0.076
+TP-7C7A27E9|TP-B64E48CB|TP-F216A91D,rare_sharing_community,open-set evidence from one detector only,,0.0758
+TP-2DAAA7D0|TP-70CED87D|TP-B32C6EB7,rare_sharing_community,open-set evidence from one detector only,,0.0756
+TP-369D4B54|TP-73B8E6C4|TP-B4438AC9,rare_sharing_community,open-set evidence from one detector only,,0.0754
+TP-1BF746E5|TP-3A96F98E|TP-D2F32835,rare_sharing_community,open-set evidence from one detector only,,0.0752
+TP-1CE7C338,entity_outlier,open-set evidence from one detector only,,0.292
+TP-4AF1164B,entity_outlier,open-set evidence from one detector only,,0.268
+TP-5C60A29A,entity_outlier,open-set evidence from one detector only,,0.266
+TP-1146F76F,entity_outlier,open-set evidence from one detector only,,0.258
+TP-B951F797,entity_outlier,open-set evidence from one detector only,,0.25
+TP-148EC5DD,entity_outlier,open-set evidence from one detector only,,0.238
+TP-158C05C6,entity_outlier,open-set evidence from one detector only,,0.236
+TP-DCD6233D,entity_outlier,open-set evidence from one detector only,,0.234
+TP-1240CB0C,entity_outlier,open-set evidence from one detector only,,0.232
+TP-3B52637F,entity_outlier,open-set evidence from one detector only,,0.23
+TP-18952628,entity_outlier,open-set evidence from one detector only,,0.202
+TP-C1C123EC,entity_outlier,open-set evidence from one detector only,,0.198
+TP-F36DE054,entity_outlier,open-set evidence from one detector only,,0.196
+TP-26E4B3F5,entity_outlier,open-set evidence from one detector only,,0.186
+TP-5A904B81,entity_outlier,open-set evidence from one detector only,,0.184
+TP-BD0B6FF4,entity_outlier,open-set evidence from one detector only,,0.182
+TP-1509CF3A,entity_outlier,open-set evidence from one detector only,,0.18
+TP-BCCFCA1E,entity_outlier,open-set evidence from one detector only,,0.178
+TP-91C6CC23,entity_outlier,open-set evidence from one detector only,,0.176
+TP-77B49175,entity_outlier,open-set evidence from one detector only,,0.172
+TP-C06C4264,entity_outlier,open-set evidence from one detector only,,0.17
+TP-960DF861,entity_outlier,open-set evidence from one detector only,,0.168
+TP-139F0D00,entity_outlier,open-set evidence from one detector only,,0.166
+TP-55B5E25D,entity_outlier,open-set evidence from one detector only,,0.164
+TP-C047E1A2,entity_outlier,open-set evidence from one detector only,,0.162
+TP-AD7CD3E3,entity_outlier,open-set evidence from one detector only,,0.156
+TP-1F681E80,entity_outlier,open-set evidence from one detector only,,0.152
+TP-1843008F|TP-73244895|TP-76807BDC|TP-7D56641E|TP-9E226D21|TP-AE6D2E8E,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.15
+TP-120C539C|TP-B0DC03D7|TP-D2F81944|TP-DA596AE0,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.3
+TP-2B9C0950|TP-52420992|TP-AD2E5EAF|TP-AE71CD4D|TP-CE295216|TP-E8E4A5FD,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1494
+TP-1835F6A7|TP-1C1CCB9D|TP-49B65DEB|TP-681576C7|TP-690E247B|TP-9C38BB94|TP-AB17D973|TP-B19F4B98|TP-B3E83A73|TP-C2ADE39B,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1487
+TP-43747E1F|TP-4E7F0F1C|TP-5FCAB517|TP-681576C7|TP-B55D4619|TP-E6958029|TP-E8460482,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1481
+TP-40C46C6E|TP-453A86B7|TP-4A7F5F4C|TP-606D3CD6|TP-E6958029,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1474
+TP-12E7D31A|TP-13A78D21|TP-19FEE898|TP-1AD9B09D|TP-1ED08B09|TP-2B1326D7|TP-334F5A0A|TP-34CB21EE|TP-4103D3E4|TP-416DB68B|TP-4CA11D46|TP-5EDF6316|TP-6E9A354A|TP-A31FAF35|TP-AAC1B405|TP-BB7C3A39|TP-C7D42234|TP-DA53581D|TP-F0417739|TP-F440F15B,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1118
+TP-4103D3E4|TP-ECAA67E9|TP-F05CDE43,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1491
+TP-1835F6A7|TP-1C1CCB9D|TP-2B9C0950|TP-52420992|TP-AB17D973|TP-AD2E5EAF|TP-AE71CD4D|TP-B19F4B98|TP-B3E83A73|TP-CE295216,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1468
+TP-1F535474|TP-40B63548|TP-67E36373|TP-814C8B4A|TP-9B0AA43D|TP-AB35BDAB|TP-BF7A05E7|TP-C13CECCC|TP-D469A9C0|TP-DA79D209|TP-E2C9432F|TP-E9C7EDE9,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1461
+TP-213A73AF|TP-286F9E70|TP-2B7AB7CC|TP-34EE87EA|TP-3C0DF68E|TP-48C69FC5|TP-4DAC57A5|TP-75CB99E1|TP-81CEA721|TP-8AA0BDE0|TP-E18E6068,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2969
+TP-34EE87EA|TP-36950AE7|TP-83AA530C|TP-AC1D217A,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2969
+TP-34EE87EA|TP-4FFDC5F7|TP-7AA9A10F|TP-9843A56F|TP-C3D7CC6D,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2969
+TP-36950AE7|TP-39EF39AF|TP-4573B2F6|TP-AB77CA4E|TP-C2102FA3|TP-CB580C00,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2969
+TP-39EF39AF|TP-75CB99E1|TP-C6680D92|TP-EF520638,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2969
+TP-4573B2F6|TP-6EC427CE|TP-84BF624F|TP-ECAAB2D5,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2969
+TP-461C832F|TP-8BC233D2|TP-9412DE33|TP-C2102FA3|TP-C3D7CC6D,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2969
+TP-48C69FC5|TP-4D09DF2E|TP-5E851ABE|TP-696E5839|TP-7AA9A10F|TP-7D5965FE|TP-84BF624F|TP-AC1D217A|TP-C3D7CC6D|TP-DB0D0B53|TP-E5B7B0DD,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2969
+TP-58FFF61E|TP-649ED695|TP-783D9073,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2969
+TP-7BD67A6C|TP-8F01C76B|TP-EB7B5F3F,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2969
+TP-2E544FCB|TP-36F63AB7|TP-3F84CBC8|TP-43747E1F|TP-5012CB0C|TP-6620CEE2|TP-C3C2361B|TP-D6ED38AD|TP-D8B6E780|TP-F5F83CE4,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1455
+TP-A9DF415A|TP-DE601327|TP-FA983474,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1448
+TP-2A73F60F|TP-36B8EEFF|TP-43747E1F|TP-606D3CD6,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1442
+TP-49B65DEB|TP-61284CA0|TP-C72B2E4A|TP-D0534A72,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1435
+TP-32049222|TP-6C3AA778|TP-9ADBF719,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.2858
+TP-6A04853A|TP-6BB088B5|TP-6C5806F8|TP-77694B4E|TP-9987D4DB|TP-A63B419D|TP-AB8DDEDA,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0145
+TP-252C799E|TP-6C80E29E|TP-7FA3F51B|TP-9EE5A8F6|TP-BB7C3A39|TP-EB7DB39C|TP-FB5B5AAA,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1422
+TP-2E544FCB|TP-6620CEE2|TP-731EBC43|TP-7869C7E5|TP-9C87018F|TP-C3C2361B|TP-D6ED38AD|TP-DB65D53E|TP-FAEEFB7B,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1409
+TP-3BAB2B77|TP-632807EC|TP-85B8E192|TP-AE71CD4D|TP-C81A8BB0,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1403
+TP-F28C1A46|TP-F4BDD75E|TP-F5F83CE4,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1397
+TP-4086D91B|TP-8A042FC7|TP-9460B0D2|TP-F6E7ADA7,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0139
+TP-20A7E5B7|TP-B3E83A73|TP-C571376E|TP-C695382A|TP-CBDE9BB5|TP-EAE49242,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1384
+TP-1DBC7C92|TP-3D7085DB|TP-43B4AC91|TP-76681CA9|TP-8E951F45|TP-AD09AFC9,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1377
+TP-1D5E4577|TP-791CC248|TP-92EE2580|TP-99E5A31D,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2865
+TP-3C74AF1B|TP-49096F1A|TP-67DFE58E|TP-791CC248|TP-B0DE51AF|TP-B44F7A41|TP-B95F13D5|TP-C70E6FC8|TP-CE5D7E3D|TP-E9B9D436|TP-F90D7FAF|TP-FB1E7B75,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2865
+TP-3C74AF1B|TP-B2EE87E6|TP-BAD05FB9|TP-CF3EA946|TP-D5AC0DE5|TP-F90D7FAF,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2865
+TP-4870F85E|TP-5C602285|TP-B44F7A41,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2865
+TP-4D0C6035|TP-67B92783|TP-93CFFDB0,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2865
+TP-77B0D3FA|TP-91C101E9|TP-B1212206|TP-E9B9D436|TP-F8C54111,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2865
+TP-93CFFDB0|TP-9E065498|TP-C0DB5529|TP-C51668CD,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2865
+TP-110521C3|TP-1A562DE0|TP-4A76A2BF|TP-65014C41|TP-C96D5B70,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1371
+TP-1FFA93BF|TP-33D1F4BA|TP-8B9F93E7|TP-BCDAE74C|TP-CA795094|TP-CB5FE191|TP-CBC6A894|TP-CE2BB7BC|TP-D265FAA4|TP-D383681E,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1408
+TP-1FFA93BF|TP-62973A1C|TP-6F6FA7C8|TP-8F14353D|TP-CB5FE191,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1408
+TP-4348EF0E|TP-486E0CFF|TP-65468079|TP-CA795094,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1408
+TP-49481BE1|TP-62973A1C|TP-6F6FA7C8|TP-ABB58394,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1408
+TP-19C13308|TP-31AE1E8E|TP-D9C9C1E3,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.2728
+TP-22E85403|TP-47EF9763|TP-589F24B1|TP-912D8D4F|TP-9F270F5D|TP-E1000D2C|TP-F4A82E9B|TP-FD89A7E9,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1392
+TP-22E85403|TP-B2B1557E|TP-E97CD5ED,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1392
+TP-2EDF6C20|TP-47EF9763|TP-4FBF48E7|TP-9BF85D85,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1392
+TP-3CE14EE2|TP-66EF6873|TP-6FBC17C1|TP-9CCFDF26|TP-F4A82E9B|TP-FEC0C8C7,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1392
+TP-3FF44D21|TP-49BC840D|TP-4F0B59CE|TP-50B8FECB|TP-64453C71|TP-84B89941|TP-889243E3|TP-A3C6B167|TP-D33C9AE2|TP-D3CBDED1|TP-E1000D2C|TP-E97CD5ED,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1392
+TP-4F0B59CE|TP-7E8F46F5|TP-8335CE5A|TP-D33C9AE2,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1392
+TP-589F24B1|TP-886D1CB1|TP-8BE63457|TP-9C876F76,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1392
+TP-77896DD9|TP-8E951F45|TP-ECC0EA56,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1358
+TP-754BAFFC|TP-91B8AE3A|TP-A4EF93A4|TP-E97B297C,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.2703
+TP-3F1D6E4B|TP-731EBC43|TP-7869C7E5|TP-7F1BA634|TP-B0A0D3B3,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1345
+TP-10CB9EC2|TP-1ED08B09|TP-32F05B87|TP-8D2BEC58|TP-B5E6B423,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1368
+TP-5FCAB517|TP-B55D4619|TP-E40E1AF0|TP-E6958029,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1332
+TP-10F42FA9|TP-691E4BCF|TP-70C6FAEA|TP-852DDED8|TP-AC00C9DF|TP-F1BA4351|TP-F4F98578|TP-F8364976,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2711
+TP-15EC7A2F|TP-48AE9D5A|TP-691E4BCF|TP-F1BA4351,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2711
+TP-2BBFA375|TP-AC00C9DF|TP-BABBE539,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2711
+TP-48AE9D5A|TP-AC00C9DF|TP-C010D9AA,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2711
+TP-66AA1E62|TP-691E4BCF|TP-BABBE539|TP-D4A8E71A,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2711
+TP-691E4BCF|TP-852DDED8|TP-C010D9AA|TP-C41D7232,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2711
+TP-70C6FAEA|TP-DF6EA5F2|TP-F1BA4351,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2711
+TP-1299E346|TP-23FBF854|TP-6C78DB86,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2668
+TP-13F18082|TP-4125E9DC|TP-44019AB1|TP-51A224BF|TP-5E3ECDA0|TP-A37AA63C|TP-DDCF8592,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0267
+TP-1DA10013|TP-4125E9DC|TP-432AE52C|TP-48236A7B|TP-68FBD88E|TP-73C94388|TP-7869C7E5|TP-8F9C66A7|TP-9146C4B2|TP-9A6EFAB7|TP-BB2E86CD|TP-E6CDC7E5|TP-FD60F1FC,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2668
+TP-27997CC2|TP-2D518DAF|TP-4125E9DC|TP-4A291D23|TP-682A436E|TP-75121231|TP-86A8BE66|TP-8C2881FD|TP-8D3D9C08|TP-C18006E7|TP-D901CF7F,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0267
+TP-28B40CE9|TP-44019AB1|TP-4AA2EEFC|TP-8A550EC0|TP-93DCB37D|TP-D6BB596C|TP-FC2D6CDD,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2668
+TP-39A3718C|TP-54213773|TP-545A0B02|TP-58C58B40|TP-CEEF3D35,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2668
+TP-4E3063CC|TP-B795C4F2|TP-C67BECA9,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2668
+TP-52EAA930|TP-8F9DE04F|TP-CB30A73D|TP-FCEC1681,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2668
+TP-89AD051F|TP-C6845B4E|TP-EACD8688|TP-F0F5DCAA|TP-F9A56210,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2668
+TP-3BAB2B77|TP-58EA4EF1|TP-AE71CD4D|TP-CF9AC669,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1319
+TP-2AFFC871|TP-3526CF85|TP-E1C8F3B1,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1312
+TP-16B87E7C|TP-82ABC317|TP-BBEB84B8,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1306
+TP-502D1FE9|TP-56DFBA27|TP-FAAC3724,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.13
+TP-8E43CBE6|TP-A05E3D65|TP-D79E5EB1|TP-EB27763E|TP-FE94461B,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1293
+TP-16B87E7C|TP-453A86B7|TP-C36BE732|TP-E9A8E80A|TP-EF3AC754,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.128
+TP-1B2D846D|TP-79B02545|TP-8CC10C83|TP-F55537F5,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2607
+TP-2535ABF9|TP-25CE731D|TP-2B7B2B01|TP-3D8202F5|TP-40F4BA19|TP-546A641E|TP-89D602E0|TP-8BB30B2C|TP-99CAF62F|TP-9F6480FB|TP-A98375B2|TP-CFE2F8C3|TP-F55537F5,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2607
+TP-12B566BD|TP-138D761C|TP-4F64871A|TP-51B0364D|TP-73CD559A|TP-ACC6E015,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2594
+TP-12B566BD|TP-B9E3A43F|TP-E32FEC3C,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2594
+TP-1C887609|TP-397A5247|TP-54CE688F|TP-94F1333F|TP-D8DF0E09|TP-FFE7222E,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0259
+TP-2B6D8668|TP-4CAD1CA3|TP-55EDA842|TP-83D06183|TP-ACC6E015|TP-D6CBA6D2,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2594
+TP-2B6D8668|TP-5F1E3991|TP-BA14D4C6,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2594
+TP-15E719E0|TP-23AEBCB3|TP-2B6D8668|TP-E889B29A|TP-F6015C66,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1267
+TP-2ABDEDC5|TP-408145E7|TP-7DC48C48|TP-8FFB1D39|TP-EAD95C6D,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2564
+TP-315B1330|TP-AB0BC19A|TP-E0EFDCC3|TP-FE94461B,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1254
+TP-118C6BD1|TP-74DBF39E|TP-AA2AF915|TP-B3090100|TP-E9FC4CB3,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2557
+TP-12B79F3C|TP-4A72D27E|TP-87C2DDFB|TP-9A8DB420,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2557
+TP-1674281E|TP-1835F6A7|TP-28319EEC|TP-2E122D87|TP-3DEA2B57|TP-3F01F69B|TP-4086D91B|TP-4414C420|TP-5359171C|TP-5530030C|TP-729A3B0F|TP-7929A604|TP-846CBA58|TP-8E016C8B|TP-9731C4E1|TP-9C508A51|TP-B15CC4E5|TP-C00F593A|TP-D027B2C7|TP-DDBFC36E,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1918
+TP-3E52F029|TP-9B0AA43D|TP-CAFBCCFE,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2557
+TP-4FB5AD4F|TP-7928380E|TP-E47EF908,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2557
+TP-60E5F9B8|TP-77B2E8AD|TP-B2829936,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2557
+TP-7723221A|TP-A7B6079F|TP-BB6956C6,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2557
+TP-79E4194C|TP-95E9F757|TP-E35DB6C7,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2557
+TP-6DEFA7CF|TP-CEA9B9CE|TP-CFE2F8C3|TP-F55537F5,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1248
+TP-79D1E4B9|TP-95E37F26|TP-B6348CB4|TP-CC07B483,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1241
+TP-1502B012|TP-25A4948D|TP-2F8AD665|TP-E15961F4,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1235
+TP-1A562DE0|TP-3D8EFF37|TP-43D86F78|TP-54E6D836|TP-C6ACB369,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1228
+TP-3903D91B|TP-40C46C6E|TP-8FD976C8,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1222
+TP-4B1890D2|TP-732606DF|TP-741CBF43|TP-B9B74AD4|TP-FADA1167,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2508
+TP-6A537F47|TP-8C2090D3|TP-8CC55D0B,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2508
+TP-144DC24C|TP-5465EAD7|TP-61968CFF|TP-72405443|TP-E69E3744|TP-FA528BF8,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2496
+TP-1D32102C|TP-75121231|TP-90EDEE50|TP-9146C4B2|TP-C2532560|TP-E11AA97E,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2496
+TP-1F0C476D|TP-A310F53A|TP-EE3A9077,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2496
+TP-251E0B0F|TP-39988C38|TP-43E37997|TP-63D99E99|TP-6A8395BA|TP-75D39FB2|TP-89EC1825|TP-ADE48D33|TP-FB03D2CC,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2496
+TP-2B7432B8|TP-742FB8C4|TP-825459CC|TP-C97A9021,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2496
+TP-3519AAA9|TP-40BBA75F|TP-4270DCD3|TP-6D46C22A|TP-D932DEE1|TP-E15961F4,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.025
+TP-3F9B08C0|TP-5D6E5D5D|TP-83B0A434|TP-979AEE3E|TP-9B7C9895|TP-9FCB4898|TP-A310F53A|TP-ABA1F4EE|TP-EE3A9077|TP-F8A4346A,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2496
+TP-5FC2DB79|TP-6E100061|TP-ABC20D9E|TP-B7FDC20F|TP-D825B540|TP-EE631682,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2496
+TP-971057E8|TP-A9D8B253|TP-E365C6A9,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2496
+TP-1DBC7C92|TP-43B4AC91|TP-BD09BE79|TP-ECC0EA56,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1209
+TP-1C1CCB9D|TP-52F0A456|TP-9B2E673D,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1203
+TP-186ABADD|TP-C2825BE1|TP-E07C102C,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1196
+TP-1B331188|TP-A4812774|TP-BBEB84B8,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2428
+TP-20B333FD|TP-709DB942|TP-B6E50600|TP-C776FB78,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2428
+TP-21E9C916|TP-31D69281|TP-5012CB0C|TP-5FA150C2|TP-5FC2DB79|TP-60DCFD9A|TP-6AE1EDF4|TP-727B23FB|TP-8CC6E361|TP-917F8647|TP-94410171|TP-951D55B1|TP-9C9ED2BA|TP-A9FED24F|TP-B365A7FB|TP-BE45BD11|TP-D0F46705|TP-DAB7213F|TP-DDCF8592|TP-F51B85BC,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1821
+TP-34F20A07|TP-61D52A0E|TP-E51E3569,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2428
+TP-3519AAA9|TP-BA7D7F99|TP-DCF40020|TP-F0F5DCAA,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2428
+TP-364848E8|TP-6723A648|TP-6952BA77|TP-873B1EBE|TP-9D021D22|TP-CB30A73D|TP-F8A4346A,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2428
+TP-4A97BB52|TP-8B755D3B|TP-E60D387D,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2428
+TP-5465EAD7|TP-787771AB|TP-87A0ECFB|TP-A64A5177,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2428
+TP-5D538085|TP-60A03F31|TP-B973D8AD,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2428
+TP-2ED21BB4|TP-85B8E192|TP-AF313C62,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.119
+TP-8FD976C8|TP-C81A8BB0|TP-D495D33B,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1183
+TP-7CF042AD|TP-C3F86CBF|TP-E6940A8C|TP-FCB032AB,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.117
+TP-1835F6A7|TP-6AFB6B95|TP-F1468088,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1164
+TP-27299A9A|TP-6C80E29E|TP-9EE5A8F6|TP-EFB19BD1,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.2315
+TP-11D7E1FB|TP-C77C1BDB|TP-FBFCA5BE,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2355
+TP-14A942A7|TP-209D3A09|TP-3E52F029|TP-4808146F|TP-49C16FE5|TP-70ADFAE5|TP-7C468038|TP-9C38BB94|TP-9CC4CACD|TP-A41569C1|TP-CB35DE1A|TP-D7498DDD|TP-E034EFA9|TP-E349B84F|TP-E90C8C35|TP-F5DBB9AC,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2207
+TP-1979AD43|TP-34AB3252|TP-5DF91B7D|TP-9B8E64DA|TP-CE3DD439,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2355
+TP-1A33BEF5|TP-606D3CD6|TP-95B19F25|TP-D672559E|TP-DF738978,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2355
+TP-1DCC76F1|TP-87F8ADD1|TP-FBFCA5BE,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2355
+TP-2512A993|TP-43D86F78|TP-600F3C17|TP-606D3CD6|TP-AEB2C917|TP-CD3D7B7F|TP-DB4DDCC9,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2355
+TP-292086EB|TP-452B4FD7|TP-61694CA0,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2355
+TP-3B36194F|TP-BE8727E9|TP-EDDE26E2,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2355
+TP-3B786133|TP-8B7330DF|TP-A4AE4D87|TP-B519B829|TP-FD115E2F,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2355
+TP-81487BC8|TP-9B0AA43D|TP-D469A9C0|TP-F2D508B0,approver_hub|portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.123
+TP-2C1CDDA3|TP-5FCAB517|TP-908945EB,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.2302
+TP-17D0F837|TP-2ED21BB4|TP-474C138F|TP-77222971,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1144
+TP-11B2BF6A|TP-7C2DBD92|TP-9CA1DA81|TP-DED8B43D,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.2276
+TP-10694914|TP-1135C207|TP-1674281E|TP-17A63BBB|TP-191B61A6|TP-192B377D|TP-20479B7A|TP-2645F998|TP-2CA1ECEF|TP-2EF5BF04|TP-30A6B68B|TP-32AD662A|TP-356446EA|TP-38697C19|TP-440CCBC4|TP-476AD587|TP-4A72D27E|TP-56F82490|TP-580A2D20|TP-58CC7A06|TP-5A3B42E0|TP-5CE81402|TP-5D3A3EB2|TP-5F767777|TP-5F7B23A7|TP-61694CA0|TP-690D61F4|TP-6B8E79C7|TP-6C555D98|TP-72606CE0|TP-79657CFA|TP-7C468038|TP-85862A36|TP-9093428A|TP-90CDFDB2|TP-98EF7DAB|TP-9CC4CACD|TP-A449F195|TP-A62F68B8|TP-A9232CC7|TP-B1665FD2|TP-B5C39F91|TP-BE253173|TP-C42FD30D|TP-C513EEAB|TP-C8828F33|TP-CBF40AE0|TP-CC4ACCC6|TP-D28E8C55|TP-D9546C7D|TP-D95F8DB2|TP-DDE3D6CF|TP-E25E4266|TP-E585818F|TP-EB39C0BC|TP-ED78ABF2|TP-EF7F647C|TP-F32E95D4|TP-FC4F2096,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0583
+TP-12B79F3C|TP-1AB38D13|TP-C96D5B70|TP-F9A55DF0|TP-FC4F2096,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2293
+TP-143EBFC4|TP-18B1541F|TP-28E3D09B|TP-2C617C4F|TP-4A72D27E|TP-56C28AB9|TP-588FAF20|TP-5B3C612C|TP-63C56A52|TP-6477112B|TP-6826E15B|TP-7210C665|TP-8BE89119|TP-9585D3F8|TP-96499125|TP-97239835|TP-9F0C8E92|TP-A7B1805A|TP-C6ACB369|TP-C8EE1F19|TP-CEA1409C|TP-E056D023|TP-E7800C4D|TP-EDDE26E2|TP-F64041B3|TP-FBE9A32F|TP-FD6783D9|TP-FDC4319E,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1228
+TP-175C0B0C|TP-3730F961|TP-3D9FB724|TP-4C873D0E|TP-51FFD818|TP-C3CD7F5F|TP-E317566D,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2293
+TP-1F105E01|TP-401296EB|TP-4FB5AD4F,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2293
+TP-1F8548C8|TP-6DC83C44|TP-C72B2E4A,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2293
+TP-20F8DA90|TP-38D76EB1|TP-62144D8A|TP-E28E6676,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2293
+TP-2E8BA90A|TP-3028E24C|TP-40026083|TP-CE319A66,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2293
+TP-44C47D20|TP-563C0266|TP-58CC7A06|TP-7B80F88A|TP-CEA1409C,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2293
+TP-47F91C94|TP-75E92111|TP-95B19F25,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2293
+TP-10EFB3A6|TP-1F535474|TP-81487BC8|TP-A15098D0,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1131
+TP-20A7E5B7|TP-3C65499E|TP-B6348CB4|TP-DDB43893,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1125
+TP-D2ABBD79|TP-EDFC8AAC|TP-F7BE9B8E,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1119
+TP-862E8A3F|TP-86E8D882|TP-95B19F25,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1112
+TP-5A5B0BAC|TP-690272B0|TP-EB8E0E41|TP-F2C33EDA,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1106
+TP-AB0BC19A|TP-F9CEC6AA|TP-FE94461B,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1099
+TP-1F535474|TP-2AF01210|TP-57042CC1|TP-65014C41,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1093
+TP-2622ED9D|TP-35D3A3B6|TP-56B3ADC9|TP-7E528E9C,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1086
+TP-1C1CCB9D|TP-20A7E5B7|TP-3C65499E|TP-B829060A,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.108
+TP-14246C83|TP-3124E018|TP-4B4C9948|TP-51A224BF|TP-672BFB7A|TP-909DAD50,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2232
+TP-144DC24C|TP-30F8023E|TP-9F6926CE|TP-B1B202E5|TP-BB90B7E7,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2232
+TP-158A2DDB|TP-2A06D04F|TP-4DA3A9F2|TP-9D6B2D5C|TP-C54D2E8F|TP-D9127464|TP-E15961F4,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2232
+TP-1A50CE20|TP-4125E9DC|TP-4A97BB52|TP-52EAA930|TP-A883D738,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2232
+TP-1A732B7E|TP-21D84119|TP-251E0B0F|TP-3124E018|TP-4A97BB52|TP-63D99E99|TP-68AC258D|TP-72405443|TP-7CC7DA5B|TP-826546C6|TP-89EC1825|TP-91B00825|TP-C4C2AD99|TP-C96E373C|TP-D25B1649|TP-E402F4FC,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2092
+TP-251E0B0F|TP-4B4C9948|TP-873B1EBE|TP-93B5692D|TP-B1B202E5,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2232
+TP-2D518DAF|TP-90E6AA92|TP-ABA1F4EE,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2232
+TP-42A95E3A|TP-6C8F059A|TP-C1FC8C31|TP-C3513915|TP-F983FA57,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2232
+TP-47D3FC04|TP-8F9DE04F|TP-F1CE055B,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2232
+TP-48E67989|TP-CDB52A7A|TP-FB03D2CC,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2232
+TP-39371958|TP-8C784CF4|TP-91ACC41E|TP-F1BC43E6,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1073
+TP-334F5A0A|TP-6E9A354A|TP-7E4B5ED7,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1067
+TP-106BFB19|TP-79D1E4B9|TP-CC07B483,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1047
+TP-25D7316D|TP-358EF6B3|TP-CCD1E1FB,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1041
+TP-2BBFA375|TP-45C405C7|TP-DEDFEDA2,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0103
+TP-1ED08B09|TP-BB7C3A39|TP-BF248BF1,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1028
+TP-116E0E9A|TP-5EFD0D5E|TP-E8C17C6D|TP-F925998E,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2145
+TP-14CE5CC9|TP-223C0DCD|TP-2650725F|TP-712049DE|TP-92C0DE36|TP-A12B4011|TP-D0FDBA5C|TP-D9C67892,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0215
+TP-1822FCBF|TP-2CE612E2|TP-35075105|TP-37FC849A|TP-92C65353|TP-9524BDFA|TP-AB80AB58|TP-B6348CB4|TP-E17E3A35,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2145
+TP-24FA4875|TP-541017DF|TP-6018E217|TP-7D9FB802|TP-A4A425A5,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2145
+TP-29C02106|TP-AAF74A08|TP-C7A63A9F,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2145
+TP-37FC849A|TP-7D695C89|TP-9524BDFA|TP-9A163D38|TP-BFF432C0|TP-D0FDBA5C,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2145
+TP-3AE79773|TP-7A0E50F1|TP-7D695C89|TP-B4AC3F37|TP-C80EB4FE,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2145
+TP-3C65499E|TP-4121103D|TP-5C482D83|TP-6F272AFF|TP-BC30B2E8|TP-C80EB4FE|TP-D80C6487|TP-FCF38A76,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2145
+TP-3D3D8328|TP-92B395D6|TP-BC619AEE|TP-C3F86CBF|TP-DB0C7094,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2145
+TP-4121103D|TP-47EDFBF7|TP-4F1ED708|TP-5157C12B|TP-5404D1CF|TP-92C65353|TP-934335D9|TP-A12B4011|TP-B829060A|TP-D301DD2D|TP-E1C8F3B1|TP-FF954F8A,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2145
+TP-5404D1CF|TP-6B52F0F4|TP-8A161DBA|TP-EF812777,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2145
+TP-69A08743|TP-98729C40|TP-C1307A7B,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2145
+TP-8B827F54|TP-8E0A7152|TP-BDEE7D1B|TP-BEDDAB8A|TP-C0B80423|TP-D4030012|TP-F6FB952B,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0215
+TP-1C1CCB9D|TP-72965A96|TP-9B2E673D|TP-D1A51B68,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1022
+TP-15FB02CC|TP-6F229C12|TP-C571376E|TP-CBDE9BB5,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1015
+TP-203F3061|TP-95E37F26|TP-EAE49242,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1009
+TP-10E97F96|TP-33D1C711|TP-47FC831F|TP-7A3CE5F6|TP-924D2209|TP-AB354DC4|TP-C13CECCC|TP-CDABC236|TP-F90C49B9,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0207
+TP-81A6E419|TP-95509322|TP-96EC899A|TP-CC07B483,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2066
+TP-1F9C20DB|TP-2BBFA375|TP-45C405C7|TP-F4962A47,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1002
+TP-4A7F5F4C|TP-5012CB0C|TP-AF313C62,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0996
+TP-106BFB19|TP-14D6C0EA|TP-457629C3|TP-65A8EEF0|TP-833A9E86|TP-95E37F26|TP-9C5DC699|TP-A07C8751|TP-A12A7598|TP-DAC802F3|TP-E1C8F3B1,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2053
+TP-11D837FF|TP-146D3FB5|TP-2009B68B|TP-253C2BC4|TP-3EC4FC55|TP-41BAFDE3|TP-483B188E|TP-5099ECFF|TP-7728F4BE|TP-7D5FFBB2|TP-87B16B36|TP-912DBC33|TP-98729C40|TP-A19DDB3C|TP-AA95774F|TP-B1E59E7F|TP-BDFC1F37|TP-BF40766D|TP-D5EB8E0A|TP-F763ABD5,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.154
+TP-13F14951|TP-457629C3|TP-62D9D745|TP-8171D4D3|TP-CF86C0B4|TP-D80C6487,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0205
+TP-14D53DBA|TP-670ACFF0|TP-6F7C6D3A|TP-7D695C89|TP-7F825FE1|TP-8D35A835|TP-995C2CD5|TP-9AB77BEB|TP-B5516227|TP-DCC16428|TP-E1A28AF2|TP-E88BA0D8|TP-EA8AA1AB,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0205
+TP-15FB02CC|TP-1EEAFFE4|TP-2E1AF8F1|TP-3EC4FC55|TP-51BF5CF1|TP-9A163D38|TP-A8668511|TP-CA4BC4E2,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0205
+TP-1AA456B8|TP-1AB8441D|TP-95E37F26|TP-BC83D4AE|TP-FDC14CB4,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2053
+TP-1C2D7B1F|TP-21BDDAFF|TP-328F3381|TP-92448792|TP-B801AAD0,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2053
+TP-1C2D7B1F|TP-3D3D8328|TP-8171D4D3|TP-BF4D03FD|TP-DAC802F3|TP-DB0C7094,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2053
+TP-1F8CFAAC|TP-5B369EA6|TP-95E37F26,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2053
+TP-217E2593|TP-44EFBC40|TP-ABCD7702|TP-DB88D66F|TP-ED3F6FFD,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2053
+TP-418A270F|TP-457629C3|TP-6F229C12|TP-DA607DA1|TP-E1914D13|TP-F5DC3FBB,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2053
+TP-6018E217|TP-80448F4F|TP-8849D5ED|TP-A3005E54|TP-BE4E3669|TP-C1307A7B|TP-E2079536,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2053
+TP-6F229C12|TP-74AA0919|TP-79168318|TP-85306772|TP-855DCA8F|TP-89B9D9A0|TP-8C784CF4|TP-8E2FD884|TP-9AB77BEB|TP-AE0ECB9D|TP-F1BC43E6|TP-F925998E,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2053
+TP-7D695C89|TP-A4A425A5|TP-E5F47267,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2053
+TP-8ADC084F|TP-C7DFB3F1|TP-D80C6487,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.2053
+TP-3B643A6B|TP-906D63B3|TP-D6326CE1,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0989
+TP-22E85403|TP-6A5A804D|TP-8107DFE1,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0976
+TP-69A03955|TP-B752F2BF|TP-C3513915,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.097
+TP-1C9CF9F5|TP-32049222|TP-E9E117AB,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1927
+TP-2B9CF479|TP-381E611C|TP-65922F50|TP-B22BC282|TP-EBB675B1,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1949
+TP-352A1936|TP-5342AEE4|TP-83CEF35D,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1949
+TP-9096F2CE|TP-CBC6A894|TP-D265FAA4,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1914
+TP-19C13308|TP-6169FC85|TP-DB8D5390,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.095
+TP-1072635A|TP-1D17894D|TP-26A81B12|TP-3B719284|TP-8BCB0595,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0968
+TP-1EF06F7A|TP-4F504FD0|TP-8BCB0595,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0968
+TP-26A81B12|TP-5423E2F4|TP-DD761B1F,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0968
+TP-95B19F25|TP-C96D5B70|TP-D672559E,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0944
+TP-5012CB0C|TP-5E3ECDA0|TP-8CD8A88B,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1862
+TP-5071AE82|TP-BEF2D2DB|TP-EFB19BD1,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1849
+TP-52C3E422|TP-5B6E0419|TP-89624A8D,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1836
+TP-300D7B38|TP-35A7E271|TP-376BC338|TP-5FD1D311|TP-648469FE|TP-9D3FB9BB|TP-A54BE658|TP-D62C4F56|TP-D7CD40BC|TP-F2A6EFDC,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0959
+TP-5359171C|TP-9B0AA43D|TP-DA79D209,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0912
+TP-69648BD1|TP-B5415929|TP-EB27763E,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0905
+TP-13841C3F|TP-E9A8E80A|TP-EE3A9077,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0899
+TP-1D3080B6|TP-45EC3B45|TP-9C6E8E08,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1912
+TP-3184CFF9|TP-45EC3B45|TP-62ED974D|TP-9440DA4E|TP-E7010E61,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1912
+TP-524C7E61|TP-9C8DF3FA|TP-B7562AAE,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1912
+TP-7674994F|TP-87A1FE5F|TP-AC0CEB84,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1912
+TP-2302984B|TP-57F46C24|TP-6DEFA7CF|TP-7198917F|TP-8AD23887|TP-A57566B3|TP-B13BD5EB|TP-BE407DB3|TP-C46A1BF5|TP-D34F2A6C|TP-D930780C|TP-E9ECEA86,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1887
+TP-297B7392|TP-7795BF7B|TP-87CFC77E|TP-A57566B3|TP-B13BD5EB|TP-BEBBF519|TP-D930780C,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0189
+TP-1C1CCB9D|TP-2B11D70F|TP-3A990FB3|TP-7C6EAA3C|TP-B2FB7424,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1875
+TP-4A76A2BF|TP-653AA0BA|TP-9B394450,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1875
+TP-5312DB75|TP-AF9CAAF1|TP-C350420B|TP-D9C6A4FD,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1875
+TP-54E6D836|TP-924D2209|TP-D577799E,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1875
+TP-582C75C1|TP-C4C6CDCA|TP-F0398762|TP-F907FB6D,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1875
+TP-42948F69|TP-8A249286|TP-B83B0906,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0886
+TP-5A62DF9C|TP-9843A56F|TP-E0A99289|TP-F33E95EB,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1759
+TP-7F15AC90|TP-8A4F8F4A|TP-9CA1DA81,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0873
+TP-A62F775E|TP-CA8EC4A7|TP-DF7818E7,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1733
+TP-10012E7E|TP-141BBC00|TP-1F08882E|TP-48E14F31|TP-49245B31|TP-53AF2851|TP-8BDC2FB7|TP-9F3926CD|TP-AE6D4A22|TP-CB99C363|TP-D783ED30|TP-D8E3C807|TP-E37F3D54|TP-E461E9A6|TP-F4FD5FFC,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1838
+TP-10F604D2|TP-1284BCF5|TP-20A3D961|TP-E6FC0611|TP-FCDC0A90,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1832
+TP-15E719E0|TP-D64ACF22|TP-E889B29A,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.086
+TP-239632E3|TP-2C8C937D|TP-3DF8C6A4|TP-7C4F20C8|TP-7D019540|TP-F4986CF5,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1826
+TP-459A19BA|TP-62ED974D|TP-6827BFF6|TP-793AA6AA|TP-87A1FE5F|TP-87E45045|TP-9308025B|TP-9440DA4E|TP-DE8B05A5|TP-E97CB9A3|TP-EDAF6AE8,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0183
+TP-6208BF20|TP-9460B0D2|TP-9AD0EBB4|TP-E3C68FF1,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0853
+TP-118C6BD1|TP-77862582|TP-8EBB97FF|TP-FFCE2C70,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1814
+TP-11D1E1B4|TP-7DA54755|TP-9C109129|TP-A0694197|TP-A6A1C46F,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1814
+TP-1B9703E0|TP-558CD9BD|TP-7FC00DD5|TP-84303947|TP-C4B9A744|TP-E034EFA9,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1814
+TP-1D194FA2|TP-38BFCD71|TP-6233E51D|TP-9B9018D6,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1814
+TP-1D913292|TP-394DE29A|TP-40026083|TP-416C74E9|TP-5B04BB1E|TP-AAA06DCD|TP-C96D5B70,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0181
+TP-1E66BE48|TP-6233E51D|TP-7C0F40C8|TP-A9C93815,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1814
+TP-285DCAC4|TP-3730F961|TP-3B09D089|TP-40B63548|TP-47F91C94|TP-76B4C9D9|TP-85DAACBD|TP-8970C36C|TP-8A042FC7|TP-8EB9056E|TP-935D88A4|TP-BF5AE0AB|TP-C1E00FC5|TP-C4B9A744|TP-C7049B91|TP-DCF4A7D1|TP-EC862A99|TP-EDB8AA54|TP-F32E95D4,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0143
+TP-5B04BB1E|TP-6F9D9E29|TP-A61326E9,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1814
+TP-647FC3B1|TP-66DB5A01|TP-BA85E75E,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1814
+TP-75114C74|TP-A61326E9|TP-ABC20BC6|TP-CF9AC669,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1814
+TP-811F23B0|TP-D3E0F8BC|TP-E842F5C6|TP-F1BCDA42|TP-F233E45B,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1814
+TP-26226490|TP-D672559E|TP-F86D41F7,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0847
+TP-182D9C32|TP-2D44B2E3|TP-61252AFA|TP-8B70FED1|TP-B4ED662F,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0873
+TP-162E2076|TP-A6D609E0|TP-BDAC3267,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.174
+TP-2622ED9D|TP-7F06523A|TP-ADB40C60,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.174
+TP-670703FF|TP-80750458|TP-E70BE07F|TP-EC287F1B,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.174
+TP-36CE7F3B|TP-88FF75AF|TP-F581B4CD,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1721
+TP-3FFD9753|TP-59BF30AA|TP-E015C557,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1721
+TP-18FDF947|TP-1934A171|TP-3B256065|TP-503EA40E|TP-59829304|TP-5AA1EEA7|TP-63B29139|TP-8A025C08|TP-93148390|TP-D4B693B0|TP-F29B9E2D|TP-FF5AA7CA,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1709
+TP-1AD72DFA|TP-1FD6EF35|TP-682346A0|TP-A6A91591,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.017
+TP-73F46A6C|TP-8B82D518|TP-C89F0037,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1703
+TP-1322E593|TP-1EE1C492|TP-2C8751BF|TP-30195106|TP-46F47361|TP-5B14F6E1|TP-5CA1279E|TP-9402FE25|TP-B7EBA048|TP-FB39C0EE,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1691
+TP-7A285B37|TP-91CD1C1A|TP-AA2AF915,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0828
+TP-6C2D99E4|TP-720F7859|TP-8113059A|TP-B4476C89|TP-E8D7E06E|TP-FA50BAF9,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0168
+TP-3F27D1A5|TP-862859C5|TP-A72F68A9|TP-A9E2994F|TP-BAC0DBF9|TP-C7D4312C,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0839
+TP-44363C4C|TP-87E45045|TP-C5B37A2B|TP-D8536C56,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1672
+TP-395B7C5B|TP-924D2209|TP-EDB232EF,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1666
+TP-3A990FB3|TP-41C343B0|TP-42F3FA32|TP-9460B0D2|TP-9CE51468|TP-DCF46436|TP-E9C7EDE9|TP-F9E8EE9C,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0167
+TP-40B63548|TP-79038F98|TP-BF7A05E7,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.1642
+TP-13A8272C|TP-891087D0|TP-A1F22927,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1654
+TP-1475A46D|TP-506FD8FC|TP-9B2E673D,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1654
+TP-16325F95|TP-492B8172|TP-4E08DB68|TP-55C45044|TP-9459F032|TP-BF7A05E7|TP-CDFC0ABB|TP-D38C6B6D|TP-E95D712C,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0165
+TP-23DBCC4D|TP-394DE29A|TP-BF695858|TP-CA68932D|TP-CF9AC669|TP-E41CF8EE,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1654
+TP-39740883|TP-63086976|TP-B996CA07,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1654
+TP-4C873D0E|TP-84736A24|TP-87C2DDFB|TP-930BFA86|TP-C2882B49|TP-D4C460C5,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1654
+TP-4E08DB68|TP-6DA54EF4|TP-7B1AFA1C|TP-7DC21268|TP-A317F031,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1654
+TP-5BDDDC8F|TP-91C3427D|TP-A317F031|TP-C6EE73B2|TP-EE64D38B,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1654
+TP-604E6996|TP-AB652E89|TP-EDEB059E,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1654
+TP-91C3427D|TP-B87AD1DF|TP-EFC541B8,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1654
+TP-A3E111A9|TP-C96D5B70|TP-D46D90A8|TP-E21AC7D3,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1654
+TP-7931F8B7|TP-B55D4619|TP-D0534A72,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0815
+TP-7BEB3E57|TP-C645B5B5|TP-E582573C,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0808
+TP-29B61E83|TP-578884DA|TP-C53B9B33|TP-E5AE5792|TP-FD9B66DA,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0802
+TP-267AC879|TP-76681CA9|TP-AD09AFC9,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0795
+TP-333F0EF7|TP-9BF3F64A|TP-D5C4706A,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0789
+TP-22E85403|TP-782C5A75|TP-DB0D0B53,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0776
+TP-22B56F08|TP-45F8FE8E|TP-B1A1D125|TP-B244E9F7,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1586
+TP-1C0FF21E|TP-1F9C20DB|TP-F4962A47,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0769
+TP-2FF7FDDB|TP-8FC98B39|TP-9A2456C7,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1568
+TP-36AF9B80|TP-4571AD55|TP-6634254E|TP-7E04F17C|TP-81D791CD|TP-C652DCF7|TP-CA4ECCA5|TP-D5EDF9ED,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1568
+TP-7E04F17C|TP-CA997CB7|TP-CD279129,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1568
+TP-39A27590|TP-7C219108|TP-850AB6BF|TP-894CADF6|TP-908560E9|TP-988AC109|TP-A1750409|TP-A4F66381|TP-A9E7C44B|TP-C4073718|TP-CFB42D2B|TP-DAF1CD53|TP-DB6BD0A1|TP-EB8E0E41,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1549
+TP-14C59957|TP-9E1F4B54|TP-AACEBD82|TP-CFACA63A|TP-D7CD40BC|TP-D8DF0E09,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1543
+TP-1F3AE48E|TP-1FF0345C|TP-2F1A6496|TP-3D6B8DDB|TP-8E23CE17|TP-FD5C65BC,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.0154
+TP-1C8A01AC|TP-926AC93E|TP-F08185DF,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0763
+TP-222A8DCE|TP-4FB4A183|TP-52420992|TP-722177F6|TP-C257EF41|TP-F1CA540D,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1531
+TP-452B4FD7|TP-558CD9BD|TP-5FCAB517|TP-7A285B37|TP-84303947|TP-E40E1AF0|TP-FA50E61C,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1531
+TP-292086EB|TP-40B63548|TP-B14832BC,portfolio_spikes,uncorroborated approver hub or chance-explained activity only,,0.0756
+TP-530AF655|TP-6ECBE121|TP-8164AEE6|TP-9965AEBD,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1518
+TP-4B4C9B35|TP-5C9EA1A8|TP-A6B5514E|TP-FCAADEB7,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1512
+TP-1394A211|TP-6E0A9F19|TP-84F32D4B|TP-85145478|TP-AD866753|TP-AEE6763B|TP-C2825BE1|TP-C53CF69F|TP-DD8FA618|TP-E84B110A|TP-EB697371,approver_hub,uncorroborated approver hub or chance-explained activity only,,0.1506
+TP-11EC345A|TP-2184AC1C|TP-3B96ADC0|TP-C6D67F5B|TP-E1613513|TP-F2D0748D,sponsor_concentration,near-duplicate of a higher case (member IoU >= 0.5),1.0,0.1635
+TP-176C0265|TP-52420992|TP-8BE89119,common_owner|ownership_overlap,near-duplicate of a higher case (member IoU >= 0.5),14.0,0.2763
+TP-1868072E|TP-66B0A7A6|TP-7728F4BE|TP-862E8A3F|TP-ADB287EC|TP-B1DAD4C7|TP-B8AD3E01|TP-D5EB7085|TP-DF7BB08D|TP-E1977C17|TP-EAEDC08C|TP-FB51962C,rare_sharing_community|sponsor_approver_pair,near-duplicate of a higher case (member IoU >= 0.5),20.0,0.1282
+TP-1E921019|TP-25971C11|TP-406B0B45|TP-6A86D17B|TP-7A354342|TP-A406EE52|TP-DE774E53|TP-DFEB5CFA,dense_cluster|rare_sharing_community,near-duplicate of a higher case (member IoU >= 0.5),31.0,0.2981
+TP-40B977FA|TP-45DF1932|TP-4BD2F278|TP-6FC91065|TP-CEE1E811,common_owner|ownership_overlap|rare_sharing_community,near-duplicate of a higher case (member IoU >= 0.5),34.0,0.2766
+TP-41EA9218|TP-93262393|TP-BDFC1F37|TP-D5EB8E0A,approver_hub|entity_change_point,near-duplicate of a higher case (member IoU >= 0.5),35.0,0.3504
+TP-10C95E27|TP-25D3C57F|TP-561B7688|TP-670A31F1|TP-854DB30C|TP-C0DB5529|TP-C93154CF|TP-E5D208A2|TP-EA81E283|TP-FA983474,approver_star|sponsor_approver_pair,near-duplicate of a higher case (member IoU >= 0.5),71.0,0.323
+TP-1240CB0C|TP-1ED08B09|TP-9A3C3234|TP-E1000D2C,entity_outlier|portfolio_spikes,near-duplicate of a higher case (member IoU >= 0.5),100.0,0.1274
+TP-39C5D661|TP-730762C5|TP-86A967CE|TP-E0EFDCC3|TP-E19C8ECA,entity_change_point|entity_outlier|portfolio_spikes,near-duplicate of a higher case (member IoU >= 0.5),121.0,0.1325
+TP-1AD9B09D|TP-7835BD55|TP-B1F26FC8,approver_star,contained case with no additional tags or evidence,165.0,0.1577
+TP-138D761C|TP-222A8DCE|TP-284AA4BE|TP-329CE917|TP-40EB0113|TP-4284AE0A|TP-56F52B75|TP-5F1465C0|TP-722177F6|TP-83ACA6BF|TP-855A92BD|TP-966DF631|TP-9BB44A80|TP-A168F7EA|TP-A94155B5|TP-AF718D56|TP-D82B974D|TP-DC22EE32|TP-EC5A6AE2|TP-F29EF568,common_owner|ownership_overlap,near-duplicate of a higher case (member IoU >= 0.5),173.0,0.2331
+TP-114AD5CE|TP-1904A714|TP-21F91912|TP-4154841F|TP-988286DB,entity_change_point|rare_sharing_community,near-duplicate of a higher case (member IoU >= 0.5),176.0,0.0937
+TP-28A14821|TP-50B8FECB|TP-886D1CB1|TP-FDBFF427|TP-FEC0C8C7,approver_star,contained case with no additional tags or evidence,180.0,0.1875
+TP-10CB9EC2|TP-6FBD456C|TP-7E37AD8D|TP-82936576|TP-9C36FDFD|TP-C58759D1,approver_star,contained case with no additional tags or evidence,180.0,0.1756
+TP-1240CB0C|TP-1B63E068|TP-22E1BEF0|TP-3023C754|TP-537D7217|TP-B5E6B423|TP-C27EC6AC|TP-F78AC1AE,approver_star|entity_outlier,contained case with no additional tags or evidence,191.0,0.1756
+TP-114110C0|TP-1232E8FF|TP-16EB7CA0|TP-18B41725|TP-1AE6ECFD|TP-21A972C0|TP-276E734D|TP-2807DD3C|TP-372B57FD|TP-3E7B4AF1|TP-730449FC|TP-73B81089|TP-75290981|TP-A0C7468C|TP-A3F40A91|TP-A76841C1|TP-ABEBD4E1|TP-AC1A0F0B|TP-AF749DD3|TP-B951F797|TP-BF86415A|TP-C891D3D2|TP-CF4B51BE|TP-D306A36E|TP-DD0523CA|TP-DEDFEDA2|TP-DF79FC38|TP-E2BF644C|TP-E3E88EBC|TP-F36DE054,common_owner|entity_outlier|opaque_routing|ownership_overlap,near-duplicate of a higher case (member IoU >= 0.5),250.0,0.1534
+TP-44898B8B|TP-657A2B2B,common_owner|ownership_overlap,near-duplicate of a higher case (member IoU >= 0.5),560.0,0.0317
+TP-322B2A6A|TP-659A48ED|TP-73561E23|TP-91160755|TP-B8B150E3|TP-CF326A7E|TP-DF441D81,ownership_overlap,near-duplicate of a higher case (member IoU >= 0.5),697.0,0.0241
