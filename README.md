@@ -9,6 +9,10 @@ typologies it shows, a score and a reason. The sponsor scores the list blind aga
 The work is in three layers. Layers 1 and 2 are the preparation: a vendor-level baseline and the
 relationship logic. Layer 3 is the graph model that produces the submission.
 
+Jimmy's feedback on v1.0–v2.0, the scoring clarification, documentation requests and resulting action
+list are consolidated in [Feedback on Models](<feedback on models.md>). The document distinguishes
+direct email screenshots from older email-derived archives and separates client feedback from team design choices.
+
 | layer | notebook | role | status |
 |---|---|---|---|
 | 1 | `layer1_baseline.ipynb` | vendor-level baseline: each vendor's own records only | done, frozen in `results/layer1/frozen/` |
@@ -760,7 +764,8 @@ The effects overlap, so they do not add up. All eight together:
   9, and activity timing at 2 of 5. 10 cases are still missed (see Limitations).
 - **On TEST:** the first 10 share 9 cases with v1.2's list and the first 50 share 38. The list is longer because of
   change 1: 930 of its cases enter through a covering finding or as standing structures, all of them after rank 100.
-  How v2.0 scores on TEST will be known only from the client's score.
+  The later Submission 4 feedback reports v2.0 TEST P@10 / P@25 / P@50 of 0.90 / 0.68 / 0.50;
+  see [Feedback on Models](<feedback on models.md>) for the full client assessment and requested next steps.
 
 ### The client's score of v1.2, and the validation labels
 
