@@ -17,13 +17,33 @@ direct email screenshots from older email-derived archives and separates client 
 |---|---|---|---|
 | 1 | `layer1_baseline.ipynb` | vendor-level baseline: each vendor's own records only | done, frozen in `results/layer1/frozen/` |
 | 2 | `layer2_relationship_logic.ipynb` | relationship features per typology, new candidate typologies, case queue | done, frozen in `results/layer2/frozen/` |
-| 3 | [v2.3 notebook](layer3_v2_3.ipynb) and [release runner](scripts/layer3/run_v23.py) | Heterogeneous graph, detection, ranking, case boundaries and typologies | **v2.3** prepared for blind scoring |
+| 3 | [layer3_graph_detection.ipynb](layer3_graph_detection.ipynb) | Heterogeneous graph, detection, ranking, case boundaries and typologies | **v2.3** prepared for blind scoring |
 
-**Current release · [Layer 3 v2.3](#layer-3-v23)** ranks the v2.2 cases using distinct
-relationship evidence and payments on the contracts behind each finding. On the 43 development
-cases, the top 25 contains 25 matches, the top 50 contains 38 and the top 100 contains 41.
-Blind TEST precision is unknown. Download the [1,443 TEST cases](output/v2.3/submission_TEST.csv)
-and the [15 separate policy findings](output/v2.3/policy_findings_TEST.csv).
+### What changed in v2.2 and v2.3?
+
+**v2.2 found more cases and refined who belonged in each one.** The first pass used events in the
+review period to identify active relationships. The second checked registry and financial links
+to refine membership and assign typology tags. Among the same 41 matches, this second pass raised
+[exact member matches from 23 to 31 and exact tag matches from 29 to 37](results/graph/case_refinement/validation/metrics.csv).
+
+**v2.3 moved more of those cases to the front of the review queue.** It grouped signals from the
+same workflow to avoid double counting, looked for independent support and gave more weight to qualifying contracts
+with recurring payments. Only scores and ranks changed. Reviewers examining 50 cases would find
+eight more matches than in v2.2. All 41 matches appeared within the first 74 reviews.
+
+| Full Dataset validation | Matches in first 25 | First 50 | First 100 | Full queue | Average precision |
+|---|---:|---:|---:|---:|---:|
+| [v2.1 baseline](#layer-3-v21-feedback-revision) | 16 | 20 | 23 | 31/43 | 0.419 |
+| [v2.2 detection and case refinement](#layer-3-v22) | 19 | 30 | 36 | 41/43 | 0.685 |
+| [v2.3 review priority](#layer-3-v23) | 25 | 38 | 41 | 41/43 | 0.896 |
+
+The [v2.2](results/graph/v2.2/validation_compare.csv) and [v2.3](results/graph/v2.3/validation_compare.csv)
+comparisons use the same 43 development cases and a full-membership IoU threshold of 0.5.
+These labels guided model selection. **Blind TEST precision remains unknown.** The current v2.3
+deliverables contain [1,443 TEST cases](output/v2.3/submission_TEST.csv) and
+[15 separate policy findings](output/v2.3/policy_findings_TEST.csv).
+
+### Release history
 
 | version | code | what changed | starter AP (TRAINING / VALIDATION / TEST) | deliverable | status |
 |---|---|---|---|---|---|
@@ -44,9 +64,7 @@ Graph-Based-Detection/
 ├── README.md
 ├── layer1_baseline.ipynb              Layer 1
 ├── layer2_relationship_logic.ipynb    Layer 2
-├── layer3_graph_detection.ipynb       Layer 3 v2.1 and shared graph modules
-├── layer3_v2_2.ipynb                  Layer 3 v2.2 release and verification
-├── layer3_v2_3.ipynb                  Layer 3 v2.3 release and verification
+├── layer3_graph_detection.ipynb       Layer 3 v2.2 and v2.3 review, shared graph and earlier experiments
 ├── student_bundle/                    starter data: 1,002 vendor records + 33 labelled cases (labelled_cases_TRAINING_SET)
 ├── Full Dataset/                      main data: 21,260 vendor records; validation_student_safe.csv: the 43 labelled
 │                                      VALIDATION cases (released 2026-11); TRAINING and TEST are scored blind by the sponsor
@@ -739,7 +757,7 @@ case 3 under one sponsor).
 
 ## Layer 3 v2.0: the main-data validation labels
 
-Notebook: `layer3_graph_detection.ipynb` (current). Method hash: `80e0a80a439a`. Variant: **14**, chosen on the main-data
+Notebook: `layer3_graph_detection.ipynb` at commit `c5f6bb6`. Method hash: `80e0a80a439a`. Variant: **14**, chosen on the main-data
 VALIDATION labels (section 8). v2.0 is the first version developed on labelled main data: the sponsor's validation set
 changes how the method is built and chosen, hence a new major version. Each change is marked `v2.0`
 in the code or in section 0.1 of the notebook; section 9 of the notebook holds the validation analysis. Built
@@ -1223,7 +1241,7 @@ The first command verifies inputs, graph provenance, the scored validation queue
 re-export. The last command recomputes both passes and replaces only their local results and the
 v2.2 release artifacts. With no flags the runner packages previously verified passes. The
 [release manifest](output/v2.2/run_manifest.json) records input, method and file hashes.
-The [v2.2 notebook](layer3_v2_2.ipynb) provides the same entry point and result tables.
+The [Layer 3 notebook](layer3_graph_detection.ipynb) includes the v2.2 checks and case refinement tables.
 
 ## Layer 3 v2.3
 
@@ -1280,7 +1298,7 @@ through June 2026. The first ten rows are identical to v2.2. The first 25, 50 an
 retain 21, 41 and 88 of the previous groups. We inspected TEST candidate composition
 during development. Only the sponsor can measure blind precision.
 
-Use the [v2.3 notebook](layer3_v2_3.ipynb) or run these commands from the project root.
+Use the [Layer 3 notebook](layer3_graph_detection.ipynb) or run these commands from the project root.
 
 ```powershell
 python -B scripts/layer3/run_v23.py --check
@@ -1294,16 +1312,26 @@ Add `--rebuild` to recompute both studies from the as-of graphs before export. T
 keeps the archived v2.2 release intact. Use only the two CSVs under [output/v2.3/](output/v2.3/)
 for blind review. Study files include extra columns for auditing.
 
-## Running the v2.1 notebook
+## Running the Layer 3 notebook
 
-The Layer 3 notebook needs only the data folders and pandas, numpy, scipy, scikit-learn, networkx,
-pyarrow, pyyaml and unidecode. Run it top to bottom from the repository root.
+Open [layer3_graph_detection.ipynb](layer3_graph_detection.ipynb) from the repository root with
+the [shared requirements](requirements.txt) installed. Run the first code cell to verify both
+releases, then run the comparison, case refinement, ranking and TEST review cells. Stop at
+**Shared graph and earlier experiments** for a read-only review.
+
+To regenerate outputs, set `REBUILD_V22` or `REBUILD_V23` to `True` in the first code cell.
+Both default to `False`. Enabling both rebuilds v2.2 first, then reranks its cases for v2.3.
+
+### Earlier v2.1 experiments
+
+Start at **Shared graph and earlier experiments** to rerun the earlier analyses. These cells
+write to the v2.1 results and output directories.
+
 - Sections 1–7 use the starter data, in about 5 minutes. Results go to `results/graph/<VERSION>/`.
 - Section 8 runs the four variants on `Full Dataset/` (about 60 minutes), chooses the variant on
   `Full Dataset/validation_student_safe.csv` when it is there, and writes the deliverable to `output/<VERSION>/`:
   `submission_TEST.csv` and `policy_findings_TEST.csv`.
 - Section 9 analyses the main-data validation labels (about 5 minutes).
 
-**A new version:** set `VERSION` and the settings in section 0.1, mark each change with the version, run the
-notebook, and add a section to this README with its scores against the previous version. Commit the notebook so
-that the version can be recovered.
+Keep future Layer 3 changes in `layer3_graph_detection.ipynb`. Record each release's changes and
+comparison with its predecessor in this README. Git history preserves the earlier notebook versions.
