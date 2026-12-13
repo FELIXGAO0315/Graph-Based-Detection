@@ -1,0 +1,1355 @@
+[
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 1,
+    "original_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "Overlapping owner and shared-address groups are connected by financial approver EMP-E21AB227 across 4 of 6 entities."
+    ],
+    "references": [
+      "AP-3010C9C0",
+      "AP-4F860BC0",
+      "AP-751A95C8",
+      "AP-88E183C1",
+      "AP-AE5234A2",
+      "E03cf8eaca83e1fd2",
+      "E1cde65d47f5b8c20",
+      "E3b1a37b3c5ceeee1",
+      "E3f6543531573fef4",
+      "E47afd93fc7e0989c",
+      "E5b54d74d004a3aa1",
+      "E74638cbc978ea00e",
+      "E9438a0400f0e905e",
+      "EN-5C975E01",
+      "EN-7942FF60",
+      "EN-7F938075",
+      "EN-C8BB5A29",
+      "EN-D9721365",
+      "Eac4850ab76a203c7",
+      "Ecab63ac70ea54d08",
+      "Ed97d7c865d775ecc",
+      "Ee05e8cbd9ee91a4b",
+      "Ef8ccb0408ebdbca3",
+      "Efa9fa027a73935c8",
+      "Efcff3caae32ddf3c"
+    ],
+    "removed": [],
+    "revised_tags": [
+      "DENSE_MULTI_RELATION_CLUSTER"
+    ],
+    "rules": [
+      "owner_address_approval"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 3,
+    "original_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "vendor in ZA links to institutions in EG,ZA (4 foreign links, 100% public sector). The same vendor has 4 ownership layers. 2 entities owned by Thomas Sellers PhD also share sponsor (overlap since 2024-09-08)"
+    ],
+    "references": [
+      "E03a448019f6401fe",
+      "E06f499c336e4dea1",
+      "E0dce6c3c3ba3b4e5",
+      "E1c6864dd6429c37d",
+      "E27c5256588124a0a",
+      "E297b07d828a8f027",
+      "E2bde3cbb10ea4fce",
+      "E3ec9294189dd395b",
+      "E4183bcc175158636",
+      "E4f857ed07c7d2bd2",
+      "E54ffc0842edd7b23",
+      "E661936930d41b12b",
+      "E7055eb3a1b383dbe",
+      "E77083374db9de110",
+      "E8fd96a8ef024f731",
+      "E99d3efe5c8d274c9",
+      "Eb99a7bb443efa399",
+      "Ec48c274ec11c95d1",
+      "Ee0966823d81c9e02",
+      "Eeffd6823b62f9bf5"
+    ],
+    "removed": [],
+    "revised_tags": [
+      "BRIDGE_ENTITY",
+      "LAYERED_COMPLEX_OWNERSHIP",
+      "OWNERSHIP_OPERATIONAL_OVERLAP"
+    ],
+    "rules": [
+      "layered_bridge"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 4,
+    "original_tags": [
+      "OPAQUE_JURISDICTION_ROUTING"
+    ],
+    "reasons": [
+      "Ownership change on 2024-09-15 and opaque routing on 4 record(s). 3 new entities share sponsor EMP-C42D2530 and financial approver EMP-A7B568C2 shortly afterward. Registry paths indicate a common owner across the group."
+    ],
+    "references": [
+      "AP-2B8B76A0",
+      "AP-42FE7083",
+      "AP-46309F7A",
+      "E178f1c7491128305",
+      "E267bd775214b155e",
+      "E367f9e825be43b51",
+      "E40d08755b8624885",
+      "E45c4f6c753408db7",
+      "E45c95cbea893a24f",
+      "E5bd155b08cb83433",
+      "E70bae2512854d010",
+      "E767303eeac45cbf6",
+      "EN-1D3BCE01",
+      "EN-3244CB23",
+      "EN-86383C1A",
+      "Ea266131fe419edd8"
+    ],
+    "removed": [],
+    "revised_tags": [
+      "OWNERSHIP_CHANGE_STRUCTURAL_SHIFT",
+      "OPAQUE_JURISDICTION_ROUTING",
+      "SPONSOR_APPROVER_COUPLING",
+      "RAPID_ONBOARDING_LINKED",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "rules": [
+      "ownership_event_path"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 5,
+    "original_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "3 entities remain linked to 屈英 after excluding 1 weaker name matches to registrations already identified by stronger evidence."
+    ],
+    "references": [
+      "E1b3af84d9d8ccc10",
+      "E4a3df0dc7a39f5c8",
+      "E5d4dfeb02631a649",
+      "E70c4092a369a9157",
+      "E7d232dd1473b212c",
+      "E84c6dea9b993c2fc",
+      "E92970cf28dfe18da",
+      "Eabd6f832eec23456",
+      "Eea5d4f8f57bf570c",
+      "Eff4636ee63122df7",
+      "RS-40D7CF60",
+      "RS-45F6B2CA",
+      "RS-6AEDDAD7"
+    ],
+    "removed": [
+      "TP-BE3439A2"
+    ],
+    "revised_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "rules": [
+      "registry_conflict"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 7,
+    "original_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "3 entities remain linked to XIE MING after excluding 2 weaker name matches to registrations already identified by stronger evidence.",
+      "acquired by Wu Capital S.a r.l. [CN] on 2025-02-15 (registry lag 16d); within 90 days: address, service_expansion, related_vendors; 2 related vendor(s) onboarded"
+    ],
+    "references": [
+      "E2a9ce50446bb0e0e",
+      "E35e0ae3ca26575b1",
+      "E3dff2d1477cfe2bc",
+      "E4404bc26e456d96f",
+      "E8229d74119c11739",
+      "Eb421b6543cef0368",
+      "Ec06e15bb67d57e36",
+      "Edb2875bedd8fac93",
+      "Edc0eed1adbf3f735",
+      "RS-12354137",
+      "RS-1384908D",
+      "RS-EF0EB77A"
+    ],
+    "removed": [
+      "TP-44CA3BC3",
+      "TP-70D46F4A"
+    ],
+    "revised_tags": [
+      "OWNERSHIP_CHANGE_STRUCTURAL_SHIFT"
+    ],
+    "rules": [
+      "registry_conflict",
+      "ownership_event"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 8,
+    "original_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "3 entities remain linked to Ha Hai Vu (branch) after excluding 1 weaker name matches to registrations already identified by stronger evidence."
+    ],
+    "references": [
+      "E1ec869d1ffad67f7",
+      "E450e12f120147ab0",
+      "E6c10dd8884dcd300",
+      "E96620fc4bca54b71",
+      "E99dba1b1b6e05f10",
+      "E9eb73f0a88f15573",
+      "E9f77b5f094e23791",
+      "Eada3cd57e26c9ea0",
+      "Eb53e936bbfa8668a",
+      "Eb94ecad85901d4b9",
+      "RS-3AC2D4CF",
+      "RS-4A1BDE18",
+      "RS-4FCEBC21"
+    ],
+    "removed": [
+      "TP-343DB155"
+    ],
+    "revised_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "rules": [
+      "registry_conflict"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 13,
+    "original_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "4 commonly owned entities onboarded in 26 days ending 2025-01-28, with shared operational links."
+    ],
+    "references": [
+      "E17a878c94fc001fa",
+      "E23b0a983544d0af9",
+      "E4411665e91b1ad4d",
+      "E6cd7dde571238dbb",
+      "Eb7dfa08a14acb7e1",
+      "Eb9a19d18faa8a090",
+      "Ec02cd6fdb83a1150",
+      "Ecb9c6c895ebe8bfa",
+      "Ecc3948d68da53e41",
+      "Ed03bfc23ee8cd449",
+      "Ef4beb47e2c6e088c",
+      "Ef4dd3d9e9ec7a538"
+    ],
+    "removed": [],
+    "revised_tags": [
+      "RAPID_ONBOARDING_LINKED"
+    ],
+    "rules": [
+      "owner_onboarding"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 14,
+    "original_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "3 entities remain linked to James Davis after excluding 2 weaker name matches to registrations already identified by stronger evidence."
+    ],
+    "references": [
+      "E0b229bc2f6110c54",
+      "E339e04c72a85799c",
+      "Ea1e89f39f2c35cb5",
+      "Ebb272af6ba6876d2",
+      "Ee7dd570c93abba3f",
+      "Ef202de84d27fe465",
+      "RS-BD3F9283"
+    ],
+    "removed": [
+      "TP-176C0265",
+      "TP-8BE89119"
+    ],
+    "revised_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "rules": [
+      "registry_conflict"
+    ]
+  },
+  {
+    "added": [
+      "TP-85671D15",
+      "TP-C8F23656"
+    ],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 27,
+    "original_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "2 additional EVT vendors connect to the owner group through sponsor EMP-CAE56AE0 and financial approver EMP-A53685C9 in BR. Ownership is unconfirmed for these additions."
+    ],
+    "references": [
+      "AP-25D53A2F",
+      "AP-3920FA95",
+      "AP-45681BEB",
+      "AP-60C7134F",
+      "AP-66783AB0",
+      "AP-EEC43C14",
+      "E013e9dde94049c65",
+      "E0854f889c99adc6b",
+      "E2e1401890b7d913e",
+      "E5c60fca1f58c9e36",
+      "E96abb202f2fef85b",
+      "E9c2aa6a34fcf8b4f",
+      "EN-1FA1384B",
+      "EN-31FE6802",
+      "EN-375A53FA",
+      "EN-6579B71A",
+      "EN-7B7A64B0",
+      "EN-E20280CB",
+      "Ec2f9e0ff7e8c5c66",
+      "Effbc661c915754a9"
+    ],
+    "removed": [],
+    "revised_tags": [
+      "DENSE_MULTI_RELATION_CLUSTER"
+    ],
+    "rules": [
+      "owner_approval_path"
+    ]
+  },
+  {
+    "added": [
+      "TP-1FE825C2"
+    ],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 28,
+    "original_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "One possible registration in the owner group also shares US EVT approval by EMP-CDAF977F and onboarding within 30 days of two entities. Registry identity remains uncertain.",
+      "Overlapping owner and shared-address groups are connected by financial approver EMP-CDAF977F across 5 of 6 entities."
+    ],
+    "references": [
+      "AP-36B6D657",
+      "AP-854889E9",
+      "AP-92547A4C",
+      "AP-B64FC628",
+      "AP-F2606AF5",
+      "AP-F44BF383",
+      "AP-F68B879E",
+      "E0494ee6ad50be6e1",
+      "E0899b1fedbcddcfa",
+      "E5b2b9e87ef029429",
+      "E5cd3a7cb5598993f",
+      "E603a84473884d21d",
+      "E6bd0c06cac8b4308",
+      "E7ae99e10f3ab97b8",
+      "E9c603f661b738cbc",
+      "EN-209BA53C",
+      "EN-55432493",
+      "EN-6332E594",
+      "EN-9691B04F",
+      "EN-CBBE9027",
+      "EN-D67C9152",
+      "EN-E336A51E",
+      "Ea99756cbde640faa",
+      "Eab2858f44237d78c",
+      "Ec9e9cb22d7224946",
+      "Ef013cf44fb5b624a",
+      "RS-2DC1AD13",
+      "RS-57D147E3",
+      "RS-5812D2F7",
+      "RS-7717E4F7",
+      "RS-B7F72171",
+      "RS-DC608EE3"
+    ],
+    "removed": [],
+    "revised_tags": [
+      "DENSE_MULTI_RELATION_CLUSTER"
+    ],
+    "rules": [
+      "registry_option",
+      "owner_address_approval"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 31,
+    "original_tags": [
+      "OPAQUE_JURISDICTION_ROUTING",
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "Overlapping owner and shared-address groups are connected by financial approver EMP-7FC53F74 across 5 of 5 entities."
+    ],
+    "references": [
+      "AP-17E5CC11",
+      "AP-1BB55FF3",
+      "AP-1D084873",
+      "AP-1DF18D30",
+      "AP-4CE16CD3",
+      "AP-5CEDC319",
+      "AP-7279AB8A",
+      "AP-83098AD7",
+      "AP-BEE653F2",
+      "AP-C3639E5E",
+      "AP-EA67145E",
+      "E1631ae0b7af04d06",
+      "E1e45e1652b7d01c8",
+      "E28080ea7395e3cda",
+      "E541ce419e5c2ba5e",
+      "E602e4dc0b1bdb879",
+      "E720b5407562287c1",
+      "E7d531fac28924ed2",
+      "E7f2a999f71391f02",
+      "E864204bbc91d8885",
+      "E9cd41995a3ad9510",
+      "EN-17B7A090",
+      "EN-39FE25A3",
+      "EN-78C89B82",
+      "EN-8F1A1F2B",
+      "EN-A42427EF",
+      "EN-ADD1B4D7",
+      "EN-CA6E6F27",
+      "EN-DE64BB10",
+      "EN-E56B3827",
+      "EN-EFADB2EC",
+      "EN-FC97A931",
+      "Ea6a0644b550a79f2",
+      "Eb690f79f67c5a73d",
+      "Eea2e44c4b2aa8204",
+      "Ef521f76c899800c6"
+    ],
+    "removed": [],
+    "revised_tags": [
+      "DENSE_MULTI_RELATION_CLUSTER"
+    ],
+    "rules": [
+      "owner_address_approval"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 33,
+    "original_tags": [
+      "DENSE_MULTI_RELATION_CLUSTER"
+    ],
+    "reasons": [
+      "Ownership change on 2025-02-15 and opaque routing on 1 record(s). 3 new entities share sponsor EMP-20EFC83A and financial approver EMP-9E642D47 shortly afterward. A subset also shares a rare contact."
+    ],
+    "references": [
+      "AP-504DCCA2",
+      "AP-90755AA5",
+      "AP-92A99C6D",
+      "AP-D7BC6B2E",
+      "E057910846f7d6791",
+      "E1a1f325e7dec1dfb",
+      "E2610a0c43b8be6ee",
+      "E27b0141aacd08031",
+      "E31298c02ad950f7c",
+      "E41456aa459593d94",
+      "E5fee0297a5e00a66",
+      "E611fb5abf0449a56",
+      "E66aa67afd6bb730d",
+      "E67092804a4b1b5df",
+      "E6e3260e47bcf96c1",
+      "E753af67b4477a651",
+      "E7a6d599714f4c587",
+      "E7b413b3428abb104",
+      "E877fd5d170711a4d",
+      "E95bfd8d8b7b56d60",
+      "EN-1C0CCA94",
+      "EN-62E6189A",
+      "EN-BAAECF68",
+      "EN-D25AFEF5",
+      "Eb4107188728868fe",
+      "Eb4e695e6a343d361",
+      "Eddcd63a31281dbe9",
+      "Eebc1fb47b9879f84",
+      "Efca554138820cb31"
+    ],
+    "removed": [],
+    "revised_tags": [
+      "OWNERSHIP_CHANGE_STRUCTURAL_SHIFT",
+      "OPAQUE_JURISDICTION_ROUTING",
+      "SPONSOR_APPROVER_COUPLING",
+      "RAPID_ONBOARDING_LINKED",
+      "DENSE_MULTI_RELATION_CLUSTER"
+    ],
+    "rules": [
+      "ownership_event_path"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 36,
+    "original_tags": [
+      "RAPID_ONBOARDING_LINKED"
+    ],
+    "reasons": [
+      "4 vendors in the onboarding burst of sponsor EMP-26B1A579 are connected through shared financial approvers. Excluded separately approved arrivals."
+    ],
+    "references": [
+      "AP-3A3EFA60",
+      "AP-4DC8EBC0",
+      "AP-65212EDD",
+      "AP-6E1DAE67",
+      "AP-9954E381",
+      "AP-A63FE134",
+      "AP-C4600743",
+      "E2e8106914dc7b1f0",
+      "E3e2971353127ae13",
+      "E5ed2c75f73babd2d",
+      "E9f6f3bdee33a01be",
+      "EN-2289416C",
+      "EN-A7152273",
+      "EN-B9DD0C62",
+      "EN-C6473765",
+      "EN-D160505C",
+      "EN-DDC47795",
+      "EN-F85CDA2E",
+      "Ea66b9ccaec2ca509",
+      "Eb800e4455bb90ba7",
+      "Ebe6c6afb09801646",
+      "Ebebca9bc2cdfcc7a",
+      "Ec831979f7f2f5dfd",
+      "Edbc9735181d3c7d2"
+    ],
+    "removed": [
+      "TP-EAD95C6D"
+    ],
+    "revised_tags": [
+      "RAPID_ONBOARDING_LINKED"
+    ],
+    "rules": [
+      "burst_core"
+    ]
+  },
+  {
+    "added": [
+      "TP-4D8F2F89",
+      "TP-CC88EA19"
+    ],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 55,
+    "original_tags": [
+      "SPONSOR_CONCENTRATION"
+    ],
+    "reasons": [
+      "Sponsor EMP-382A4CEF took on 7 entities in 81 days. 2 outside the original window share a financial approver with the core."
+    ],
+    "references": [
+      "AP-159F4C4C",
+      "AP-3440D90B",
+      "AP-367EE3EC",
+      "AP-66FE9567",
+      "AP-78807930",
+      "AP-A6635961",
+      "AP-D62474F5",
+      "E1681befda592fa78",
+      "E1756cfc235cab939",
+      "E297680343ab44961",
+      "E461748f0b429affb",
+      "E54f14c83588be744",
+      "E5de6845a40106eb5",
+      "E6e9bd9915bde6c89",
+      "E80df8870a6c3422d",
+      "EN-387CA869",
+      "EN-66A4DDCC",
+      "EN-775A35E1",
+      "EN-7B4441AE",
+      "EN-8DF8F0D0",
+      "EN-BF7B8E54",
+      "EN-EFD99BF3",
+      "Eaa67bdff9f26498e",
+      "Eeaf8917d5c1e2ca2"
+    ],
+    "removed": [],
+    "revised_tags": [
+      "SPONSOR_CONCENTRATION"
+    ],
+    "rules": [
+      "sponsor_window"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 63,
+    "original_tags": [
+      "SPONSOR_APPROVER_COUPLING"
+    ],
+    "reasons": [
+      "Approver EMP-9E642D47 handled 3 entities for one sponsor, including 1 approval(s) below the required level during the observed role. Missing approvals remain unattributed."
+    ],
+    "references": [
+      "AP-2D43FA3F",
+      "AP-2E7E6A1F",
+      "AP-8D6948C3",
+      "E11a526be4ae42bf2",
+      "E1d5ccec703a7d41a",
+      "E31cb49ed55ef1e33",
+      "E39d9c6be952b3a86",
+      "E6e3c3fbf5dd28236",
+      "E71495792984092eb",
+      "E7e6970057f81e7df",
+      "E88f9f2d51bc6da9d",
+      "E9dc7a2f01d9661a2",
+      "EN-19F0B82A",
+      "EN-B516D727",
+      "EN-D1E719B2",
+      "Ea0e4c09489051d17",
+      "Ebf5fe910f3b7a01c",
+      "Ec558cd9e81399028",
+      "Ec9334602236ef9a0",
+      "Ed3dd2991a14513d2",
+      "Ee2f422843f087306",
+      "Ee4187c339557b3d0",
+      "Ef08aa8078977b2a2",
+      "Ef61bbda322e63aaa"
+    ],
+    "removed": [],
+    "revised_tags": [
+      "SPONSOR_APPROVER_COUPLING",
+      "APPROVER_CONCENTRATION"
+    ],
+    "rules": [
+      "approval_authority"
+    ]
+  },
+  {
+    "added": [
+      "TP-CA8EC4A7"
+    ],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 72,
+    "original_tags": [
+      "SPONSOR_CONCENTRATION"
+    ],
+    "reasons": [
+      "Sponsor EMP-6CE8FE81 took on 7 entities in 71 days. 1 outside the original window share a financial approver with the core."
+    ],
+    "references": [
+      "AP-1A0D8759",
+      "AP-2207C904",
+      "AP-3B7D9CEE",
+      "AP-6F73FF2E",
+      "AP-ADDA6ED3",
+      "AP-DD0551EE",
+      "AP-FF6E1244",
+      "E00bc26587d36f83b",
+      "E0251123de8892457",
+      "E1f24e754c47de76c",
+      "E25e2c1ee3da694ee",
+      "E28a844fa679cb6eb",
+      "E475eec139ec4b1a3",
+      "E63679d537d221777",
+      "E7fc2ae8576c1526a",
+      "EN-2328A4F7",
+      "EN-31EE6EFA",
+      "EN-342BB1E9",
+      "EN-48A9D0F8",
+      "EN-4F14EE6E",
+      "EN-A34F8E11",
+      "EN-BFD116FF",
+      "Ebe94e3b6fa250141",
+      "Ec3cc54e75dfe29d4",
+      "Ed108bffac8187de4",
+      "Ef5325f02adfddbdb"
+    ],
+    "removed": [],
+    "revised_tags": [
+      "SPONSOR_CONCENTRATION"
+    ],
+    "rules": [
+      "sponsor_window"
+    ]
+  },
+  {
+    "added": [
+      "TP-18EF8252",
+      "TP-A1B4200C"
+    ],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 112,
+    "original_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "2 additional EVT vendors connect to the owner group through sponsor EMP-6176DF22 and financial approver EMP-B9789E23 in HK. Ownership is unconfirmed for these additions."
+    ],
+    "references": [
+      "AP-75456EF6",
+      "AP-7F0C2264",
+      "AP-FF039E45",
+      "E6df39bae0c241b1c",
+      "E8387f45951112328",
+      "E88a263cb89913829",
+      "EN-61A437EB",
+      "EN-9A3BFC68",
+      "EN-A11A56DA",
+      "Ef970df534a3df347"
+    ],
+    "removed": [],
+    "revised_tags": [
+      "DENSE_MULTI_RELATION_CLUSTER"
+    ],
+    "rules": [
+      "owner_approval_path"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 125,
+    "original_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "4 commonly owned entities onboarded in 12 days ending 2024-01-22, with shared operational links."
+    ],
+    "references": [
+      "E1fe5efa3022a9b1d",
+      "E2d619bfadc295f2b",
+      "E3d6db132768fc297",
+      "E3e19aba8b2a96588",
+      "E67b376b7a24a8673",
+      "E76a6825637fb857c",
+      "E796478303b5be8b1",
+      "E85c96f24c3096f77",
+      "E91ffb742d21905c2",
+      "Eb0ec97582341fa48",
+      "Ee4563374e21e8412",
+      "Eff440224e50b4622"
+    ],
+    "removed": [],
+    "revised_tags": [
+      "RAPID_ONBOARDING_LINKED"
+    ],
+    "rules": [
+      "owner_onboarding"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 141,
+    "original_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "2 entities remain linked to JAMES JOHNSON after excluding 3 weaker name matches to registrations already identified by stronger evidence."
+    ],
+    "references": [
+      "E1126454a5dfc49e9",
+      "E2ea85bab22812e0e",
+      "E788b63de2243ddbe",
+      "Eb2dbad1e13f7736e",
+      "Ebc8e7ea1b5753c63",
+      "Ed0dbdc3a29629ec4",
+      "RS-2AD05C6C"
+    ],
+    "removed": [
+      "TP-4C59FCC0",
+      "TP-7B1AFA1C",
+      "TP-F63E2B38"
+    ],
+    "revised_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "rules": [
+      "registry_conflict"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 186,
+    "original_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "12 entities remain linked to Wayne Chadwick after excluding 1 weaker name matches to registrations already identified by stronger evidence."
+    ],
+    "references": [
+      "E04e4147dad11afa7",
+      "E0e43b9ab464e5840",
+      "E0f8f3e82390dc9c8",
+      "E106c99c3299ad099",
+      "E1316eaae790ee7fc",
+      "E1aeccccb1e120120",
+      "E1e156a5bf0069ffb",
+      "E24c0bd60a846b91c",
+      "E275e10905f18f0c1",
+      "E2e28f67a904e6cd5",
+      "E2ef488b5199522e0",
+      "E33754b6e4913918b",
+      "E42efa36dc277d205",
+      "E58f2fb6fe42a5055",
+      "E62b54a0183775d26",
+      "E66aa36f7dbb42c0b",
+      "E6ab2f20cea85afd3",
+      "E725bf7d4eabf9309",
+      "E7838fec8fd2f6a3f",
+      "E7ae35c0a4a331c4f",
+      "E88176e8bf7719079",
+      "E884ab919a30db023",
+      "E925c44809e0762ca",
+      "E9d7e73c82e182a16",
+      "Ebc711cb723b6daa1",
+      "Ebddd85f77f09b0e9",
+      "Ec156055668f7537a",
+      "Ec8d8abf014552a17",
+      "Ed22f2d73ced961bf",
+      "Ed62619fc04a8dd8b",
+      "Ee1758658c3c95253",
+      "Eea292f65712c712b",
+      "Ef13475336073d71b",
+      "Efead0d0eae82a1ca",
+      "Eff71d0ddafd079a2",
+      "RS-343D0998",
+      "RS-47DDB0CF",
+      "RS-72F6D1B2",
+      "RS-7CC594CE",
+      "RS-8C74C624",
+      "RS-95875990",
+      "RS-964EDEF6",
+      "RS-AF2D345A",
+      "RS-C6869607",
+      "RS-CBCFB16B",
+      "RS-CEC9CB69",
+      "RS-EE353470"
+    ],
+    "removed": [
+      "TP-59727BB3"
+    ],
+    "revised_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "rules": [
+      "registry_conflict"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": "size",
+    "blocked_rules": [
+      "registry_conflict"
+    ],
+    "case_rank": 260,
+    "original_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [],
+    "references": [],
+    "removed": [],
+    "revised_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "rules": []
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 261,
+    "original_tags": [
+      "OPAQUE_JURISDICTION_ROUTING",
+      "OWNERSHIP_CHANGE_STRUCTURAL_SHIFT"
+    ],
+    "reasons": [
+      "Ownership change on 2019-12-17 and opaque routing on 5 record(s). 4 new entities share sponsor EMP-557FDDCF and financial approver EMP-C633045B shortly afterward. Registry paths indicate a common owner across the group."
+    ],
+    "references": [
+      "AP-24B6B926",
+      "AP-5ED2752A",
+      "AP-6A46C73D",
+      "AP-7AF47DBA",
+      "AP-8980EE61",
+      "AP-91EF99A2",
+      "E225778129b0895a7",
+      "E4f1fddd0c6099342",
+      "E5a174e7f59ee3b3a",
+      "E711a6841788831a8",
+      "E74e001aa51c6d70c",
+      "E809df13f6696e0ce",
+      "E86440259659f9ea4",
+      "E8cc8012788bd2f84",
+      "E996375b563ccd276",
+      "EN-105DA5F5",
+      "EN-9961EB3D",
+      "EN-A37E556D",
+      "EN-A6A2544F",
+      "EN-A6FDC7FA",
+      "EN-EACAB27D",
+      "Ec6c7fdc385b9f7dd",
+      "Ed0ba240dc4165386"
+    ],
+    "removed": [],
+    "revised_tags": [
+      "OWNERSHIP_CHANGE_STRUCTURAL_SHIFT",
+      "OPAQUE_JURISDICTION_ROUTING",
+      "SPONSOR_APPROVER_COUPLING",
+      "RAPID_ONBOARDING_LINKED",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "rules": [
+      "ownership_event_path"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 400,
+    "original_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "4 entities remain linked to Ove Larsson after excluding 1 weaker name matches to registrations already identified by stronger evidence."
+    ],
+    "references": [
+      "E263a5c435db14a5a",
+      "E4ae323ad024be269",
+      "E5450ef8360a13288",
+      "E7d6730d6856b5b91",
+      "E91c31a91bbe9d477",
+      "E92b40a1135f12511",
+      "E9a9875b10c3639c3",
+      "E9c03b5e5c54f10cf",
+      "Ec74ec4d638e68292",
+      "Ed574260e9e5a0611",
+      "Ee302a231cb48380e",
+      "Eecabd4f466b99dcc",
+      "Ef36847f07b241991",
+      "RS-7D8C9AFE",
+      "RS-8BF03061",
+      "RS-BB958D28",
+      "RS-E23277F3"
+    ],
+    "removed": [
+      "TP-6118EE1F"
+    ],
+    "revised_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "rules": [
+      "registry_conflict"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 440,
+    "original_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "2 entities remain linked to 刘想 after excluding 2 weaker name matches to registrations already identified by stronger evidence."
+    ],
+    "references": [
+      "E2fe9e2f5ef15a1c6",
+      "E4d1fccf2fcd64dae",
+      "E82c80f0de3384468",
+      "Ea92745e96f95624d",
+      "Ee316bf513824a102",
+      "RS-BFAB1AF8"
+    ],
+    "removed": [
+      "TP-86F5B1B2",
+      "TP-8D931206"
+    ],
+    "revised_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "rules": [
+      "registry_conflict"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 469,
+    "original_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "2 entities remain linked to Mark Williams after excluding 1 weaker name matches to registrations already identified by stronger evidence."
+    ],
+    "references": [
+      "E04300c18ff1c6b16",
+      "E38918e3434a5f6e0",
+      "E9643d2f82b38d64b",
+      "Ecf0f91d7bcec48b2",
+      "RS-25499F5D"
+    ],
+    "removed": [
+      "TP-F898E09B"
+    ],
+    "revised_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "rules": [
+      "registry_conflict"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 572,
+    "original_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "2 entities remain linked to HE GANG after excluding 1 weaker name matches to registrations already identified by stronger evidence."
+    ],
+    "references": [
+      "E2ab085d7cca1d682",
+      "E3b66dd665b767403",
+      "E6f9ba5a9517ef7c7",
+      "Ed4eab8a4db39a21c",
+      "RS-D6298D72"
+    ],
+    "removed": [
+      "TP-44898B8B"
+    ],
+    "revised_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "rules": [
+      "registry_conflict"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 641,
+    "original_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "2 entities remain linked to Michael Roberts after excluding 1 weaker name matches to registrations already identified by stronger evidence."
+    ],
+    "references": [
+      "E38c14a3d31f63115",
+      "E3e6b4fc3222f7fdf",
+      "E98b068f4f68faad3",
+      "Eea3d6ecc571d5aa8",
+      "RS-309C6C57"
+    ],
+    "removed": [
+      "TP-C094A9BB"
+    ],
+    "revised_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "rules": [
+      "registry_conflict"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 657,
+    "original_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "10 entities remain linked to Tino Schleich after excluding 2 weaker name matches to registrations already identified by stronger evidence."
+    ],
+    "references": [
+      "E00e42d2aec1350ce",
+      "E01cd10191e9a7f5b",
+      "E0b3f29ca2c75e785",
+      "E14e8df9d02ce62d7",
+      "E167b80648ca0cd87",
+      "E1ad7e272d2b866d6",
+      "E2109808ba6c2d888",
+      "E27086540e47b7c0d",
+      "E39b31047a82e6bfa",
+      "E3fb7a1dc4a18d2a7",
+      "E4ca49ace2ffe9732",
+      "E629177c198932974",
+      "E7127c4f3149f784d",
+      "E78b612621691d5f8",
+      "E829edad9462e810f",
+      "E8dc195531ea61833",
+      "E8dca1d84be64702a",
+      "E8e6a56d90bbc7666",
+      "E8f01714c14d0164e",
+      "E9a806fe5a29566d1",
+      "E9d28d6dfdecccefb",
+      "Ea9f7d844577830f5",
+      "Ecd43919375e4b91b",
+      "Ed5512f3352b7e1bb",
+      "Edbc2a265f1389be6",
+      "Ee37b73183ba51733",
+      "Ee7af14e4ab5e6036",
+      "Ee942f15891665cc6",
+      "Ef27dbee0dff9ae4c",
+      "Ef46c2e1ad76c7b7a",
+      "Efd7de9170a184c24",
+      "RS-1B6DADC2",
+      "RS-3B9B630B",
+      "RS-4575868E",
+      "RS-76A63664",
+      "RS-8640ADF5",
+      "RS-8A04C09B",
+      "RS-93EBDB91",
+      "RS-D51AE76B",
+      "RS-FB5A3AED"
+    ],
+    "removed": [
+      "TP-C9F39771",
+      "TP-DAD57B52"
+    ],
+    "revised_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "rules": [
+      "registry_conflict"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 684,
+    "original_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "2 entities remain linked to Brian Jackson after excluding 1 weaker name matches to registrations already identified by stronger evidence."
+    ],
+    "references": [
+      "E09e9449e32dbebc4",
+      "E29f0c295f392f5c2",
+      "E970fd6cc9058ad77",
+      "Eba3603259065359a",
+      "RS-EFE68E47"
+    ],
+    "removed": [
+      "TP-E7FD8B07"
+    ],
+    "revised_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "rules": [
+      "registry_conflict"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 691,
+    "original_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "2 entities remain linked to 田中 知実 after excluding 1 weaker name matches to registrations already identified by stronger evidence."
+    ],
+    "references": [
+      "E0a220e02fa9a758c",
+      "E23a458f3fbbabfbc",
+      "E488bf54e17e3c417",
+      "Ea3eea93b0b9afcb2",
+      "RS-F72BCDCB"
+    ],
+    "removed": [
+      "TP-A1E1C33C"
+    ],
+    "revised_tags": [
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "rules": [
+      "registry_conflict"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 694,
+    "original_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "2 entities remain linked to 靳军 after excluding 3 weaker name matches to registrations already identified by stronger evidence."
+    ],
+    "references": [
+      "E038d77677929243b",
+      "E26c903a21ec67aad",
+      "E2e91f86e9ac1be23",
+      "E51466ace621b5c54",
+      "E77c778f6a398f0a8",
+      "RS-A797F242"
+    ],
+    "removed": [
+      "TP-60C4DDC7",
+      "TP-74CAB096",
+      "TP-C345A979"
+    ],
+    "revised_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "rules": [
+      "registry_conflict"
+    ]
+  },
+  {
+    "added": [],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 699,
+    "original_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "9 entities remain linked to Kim Landry after excluding 3 weaker name matches to registrations already identified by stronger evidence."
+    ],
+    "references": [
+      "E05d223d2b710d1b2",
+      "E0749b4984628cf98",
+      "E0aff8e34babbdda0",
+      "E2815781e2664e1c6",
+      "E3e3326f832327d55",
+      "E45b4f6d405b938c6",
+      "E460eaf736574d53d",
+      "E490fe9c928e31ed7",
+      "E4b4f9d05b1118dcd",
+      "E5c533e22cfa95362",
+      "E8c50e7d4c280e08a",
+      "E8d907fce0e17013c",
+      "E9c3f8547eb6b12ae",
+      "E9ea9b2a9af6497cb",
+      "Ebe9936fb8a51080b",
+      "Ee066726b5dac0194",
+      "Ee3d36bde0b2c9b87",
+      "Eea8479d3e7959c2b",
+      "RS-2BBFFE5E",
+      "RS-36C92D06",
+      "RS-A7708649",
+      "RS-CF6D90F7",
+      "RS-D0720617",
+      "RS-DE22BF8C"
+    ],
+    "removed": [
+      "TP-1ADDCD08",
+      "TP-C2532560",
+      "TP-E11AA97E"
+    ],
+    "revised_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "rules": [
+      "registry_conflict"
+    ]
+  },
+  {
+    "added": [
+      "TP-A37B6E78"
+    ],
+    "blocked": null,
+    "blocked_rules": [],
+    "case_rank": 848,
+    "original_tags": [
+      "OWNERSHIP_OPERATIONAL_OVERLAP",
+      "COMMON_BENEFICIAL_OWNER"
+    ],
+    "reasons": [
+      "1 additional HCP vendors connect to the owner group through sponsor EMP-C0D7EB0A and financial approver EMP-F4F190B6 in AR. Ownership is unconfirmed for these additions."
+    ],
+    "references": [
+      "AP-2E628E81",
+      "AP-6CF23C47",
+      "AP-884DFBB5",
+      "AP-BD1C3304",
+      "E8411ed062aa74c8b",
+      "EN-26C3B5CD",
+      "EN-2A0E81C5",
+      "EN-79628E58",
+      "EN-D125E6AB",
+      "Ea4fda281f6fa9da8",
+      "Ec493593e60dd8136"
+    ],
+    "removed": [],
+    "revised_tags": [
+      "DENSE_MULTI_RELATION_CLUSTER"
+    ],
+    "rules": [
+      "owner_approval_path"
+    ]
+  }
+]

@@ -1,0 +1,878 @@
+[
+  {
+    "date": "2025-03-04 00:00:00",
+    "detector": "geography",
+    "edges": [
+      "E2692548fde2f2ced",
+      "E2de874a2dff05a1a",
+      "E345b7f09e6860b62",
+      "E37650ac44daaca24",
+      "E3b5800b595ea02f0",
+      "E3e1fceb3c627bc91",
+      "E515d24160e4d787c",
+      "E8b93da16f74f6b30",
+      "E8fc4904b9b10e6e9",
+      "E99130a07175b9498",
+      "E9a3024437247e65e",
+      "E9bea6e494c5db359",
+      "Ecdd1dafb344b19e3",
+      "Ece0cf26ede9bc673",
+      "Ed44883766f7c9e63",
+      "Edaeb3dec6da87041",
+      "Edcd95603f1428036",
+      "Edf2e77efe0017313",
+      "Ee83b66cdc6103e9e",
+      "Ef560c01fae609eee",
+      "Efe4cf12bf77fc7e0"
+    ],
+    "evidence": {
+      "baseline_per_year": 1.4193614408514121,
+      "calendar_context": [
+        "business event: Biotech acquisition integration"
+      ],
+      "cpi_tier": 4,
+      "current_counts": {
+        "agency_agreement": 7,
+        "distribution_agreement": 4
+      },
+      "engagements": [
+        "EN-427D5886",
+        "EN-539DFE42",
+        "EN-5BA31890",
+        "EN-68089C0E",
+        "EN-7A1AD940",
+        "EN-852529DF",
+        "EN-8841DAC4"
+      ],
+      "market": "NG",
+      "previous_counts": {
+        "agency_agreement": 8,
+        "distribution_agreement": 5,
+        "msa": 2,
+        "sow": 4
+      },
+      "ratio_threshold": 3.0,
+      "window_start": "2024-09-05 00:00:00"
+    },
+    "members": [
+      "TP-54A4287B",
+      "TP-AD7CD3E3",
+      "TP-B0F1C6FA",
+      "TP-C867B311",
+      "TP-C9192287",
+      "TP-F3B32EC3",
+      "TP-F6AC4ED3"
+    ],
+    "reason": "7 of 11 new intermediaries in NG share agency_agreement across services and sponsors, vs 8 of 19 earlier intermediaries | check calendar: business event: Biotech acquisition integration"
+  },
+  {
+    "date": "2024-12-15 00:00:00",
+    "detector": "address_moves",
+    "edges": [
+      "E00894b71fdfef648",
+      "E3f14e20e4f1e5be9",
+      "E970b78e7359c1c92",
+      "Ec520b5527ef761c8"
+    ],
+    "evidence": {
+      "address_key": "CH:391 7069 9 roosstrasse schlieren suite",
+      "arrivals": {
+        "ENT-39FB9096": "2024-12-15 00:00:00",
+        "ENT-451C9F56": "2024-10-21 00:00:00",
+        "ENT-FA04E145": "2024-09-27 00:00:00",
+        "ENT-FB9AB95E": "2024-08-10 00:00:00"
+      }
+    },
+    "members": [
+      "TP-39FB9096",
+      "TP-451C9F56",
+      "TP-FA04E145",
+      "TP-FB9AB95E"
+    ],
+    "reason": "4 established entities converged on one virtual_office address in 127 days ending 2024-12-15 (shared-office use possible)"
+  },
+  {
+    "date": "2025-02-18 00:00:00",
+    "detector": "address_moves",
+    "edges": [
+      "E15bbad28b1575636",
+      "E84661a9d36912cf8"
+    ],
+    "evidence": {
+      "address_key": "CR:0 20353 221 55 avenida cabanillas ceuta puerta suite victorino",
+      "arrivals": {
+        "ENT-87B1503C": "2024-11-04 00:00:00",
+        "ENT-DE59831C": "2025-02-18 00:00:00"
+      }
+    },
+    "members": [
+      "TP-87B1503C",
+      "TP-DE59831C"
+    ],
+    "reason": "2 established entities converged on one commercial address in 106 days ending 2025-02-18"
+  },
+  {
+    "date": "2024-11-22 00:00:00",
+    "detector": "address_moves",
+    "edges": [
+      "E94cf2bda24f3f042",
+      "Eb736f791435302f7",
+      "Ecaa7c8eada05b21a"
+    ],
+    "evidence": {
+      "address_key": "SG:352 73255 92706 canyon daniel east jeffrey suite",
+      "arrivals": {
+        "ENT-7960E089": "2024-09-15 00:00:00",
+        "ENT-C3B8C9A7": "2024-11-22 00:00:00",
+        "ENT-D17C670D": "2024-11-07 00:00:00"
+      }
+    },
+    "members": [
+      "TP-7960E089",
+      "TP-C3B8C9A7",
+      "TP-D17C670D"
+    ],
+    "reason": "3 established entities converged on one virtual_office address in 68 days ending 2024-11-22 (shared-office use possible)"
+  },
+  {
+    "date": "2025-06-14 00:00:00",
+    "detector": "joint_contract_end",
+    "edges": [
+      "E186c3ae3b927d7d9",
+      "E2868008246d8fb0d",
+      "E5267688bc0757ed7",
+      "E637529164fc07efa",
+      "E74abd78bf3eb501b",
+      "E8e120f113b35c445",
+      "Ea308f5e9858d869e",
+      "Ea6918cdbf6e004a0",
+      "Eadc2da7280ea6700",
+      "Ed3266fe50deb5544",
+      "Ee1b8956197069f60",
+      "Ef0d6426e1b2ae562"
+    ],
+    "evidence": {
+      "engagements": [
+        "EN-225F0096",
+        "EN-46521489",
+        "EN-4C7D572B",
+        "EN-993CE4BE"
+      ],
+      "month": "2025-02-01 00:00:00",
+      "peaks": [
+        "EN-46521489",
+        "EN-4C7D572B",
+        "EN-993CE4BE"
+      ]
+    },
+    "members": [
+      "TP-42AB9819",
+      "TP-63A23C17",
+      "TP-E70AD470",
+      "TP-FDBA5945"
+    ],
+    "reason": "ZA sponsor EMP-4868BD83: 4 vendors' contracts end 2025-06-14, 3 entities peak in 2025-02 at >=1.5x median"
+  },
+  {
+    "date": "2025-05-31 00:00:00",
+    "detector": "linked_contract_end",
+    "edges": [
+      "E26e10b678ad53998",
+      "E3375ee9d44c084a4",
+      "E3c8dcdce750f9d6a",
+      "E4d762825c48d0d33",
+      "E592e81357765cea6",
+      "E753995362eca9e74",
+      "Ea75d2c0e7912dd6f",
+      "Ebe662780b8b954da",
+      "Ecf0029f95c86bb9e"
+    ],
+    "evidence": {
+      "engagements": [
+        "EN-6CD7E563",
+        "EN-7430E0E5",
+        "EN-BAA3DB60"
+      ],
+      "month": "2025-03-01 00:00:00",
+      "peaks": [
+        "EN-7430E0E5",
+        "EN-BAA3DB60"
+      ]
+    },
+    "members": [
+      "TP-14195064",
+      "TP-B13EEB5C",
+      "TP-D64B9927"
+    ],
+    "reason": "US: 2 EVT.VENUE entities across sponsors peak in 2025-03 at >=2x median, 1 related vendor(s) share sponsor and end day with the group in 2025-05"
+  },
+  {
+    "date": "2025-06-30 00:00:00",
+    "detector": "sparse_payments",
+    "edges": [
+      "E50a2b25856abd2a8",
+      "Eca197e1e6250c2b1",
+      "Ee542d18c5b82b2ab"
+    ],
+    "evidence": {
+      "engagements": [
+        "EN-2A816C0A"
+      ],
+      "last_month": "2024-09-01 00:00:00"
+    },
+    "members": [
+      "TP-D891D1E9"
+    ],
+    "reason": "EN-2A816C0A: 2 positive months vs median 9.5 across 8 active COM.TEND agency_agreement contracts, check reporting completeness"
+  },
+  {
+    "date": "2025-03-31 00:00:00",
+    "detector": "approval_gaps",
+    "edges": [
+      "E11a526be4ae42bf2",
+      "E1d5ccec703a7d41a",
+      "E31cb49ed55ef1e33",
+      "E39d9c6be952b3a86",
+      "E6e3c3fbf5dd28236",
+      "E71495792984092eb",
+      "E7e6970057f81e7df",
+      "E88f9f2d51bc6da9d",
+      "E9dc7a2f01d9661a2",
+      "Ea0e4c09489051d17",
+      "Ebf5fe910f3b7a01c",
+      "Ec558cd9e81399028",
+      "Ec9334602236ef9a0",
+      "Ed3dd2991a14513d2",
+      "Ee2f422843f087306",
+      "Ee4187c339557b3d0",
+      "Ef08aa8078977b2a2",
+      "Ef61bbda322e63aaa"
+    ],
+    "evidence": {
+      "approvals": [
+        "AP-2D43FA3F",
+        "AP-2E7E6A1F",
+        "AP-8D6948C3"
+      ],
+      "approver": "EMP-9E642D47",
+      "confirmed": [
+        "EN-19F0B82A",
+        "EN-B516D727",
+        "EN-D1E719B2"
+      ],
+      "missing": [
+        "EN-405DFE9F",
+        "EN-900E9BF1"
+      ],
+      "sponsor": "EMP-64BD7B07"
+    },
+    "members": [
+      "TP-10A9A067",
+      "TP-4D7B21D2",
+      "TP-D6CBA6D2",
+      "TP-E1F77F46",
+      "TP-E6E36657"
+    ],
+    "reason": "IN sponsor EMP-64BD7B07: 3 prior contracts routed to EMP-9E642D47, 2 recent contracts have no financial approval row (approver unknown)"
+  },
+  {
+    "date": "2025-04-27 00:00:00",
+    "detector": "contact_paths",
+    "edges": [
+      "E057910846f7d6791",
+      "E1a1f325e7dec1dfb",
+      "E2610a0c43b8be6ee",
+      "E27b0141aacd08031",
+      "E31298c02ad950f7c",
+      "E41456aa459593d94",
+      "E611fb5abf0449a56",
+      "E66aa67afd6bb730d",
+      "E67092804a4b1b5df",
+      "E6e3260e47bcf96c1",
+      "E753af67b4477a651",
+      "E7a6d599714f4c587",
+      "E7b413b3428abb104",
+      "E877fd5d170711a4d",
+      "E95bfd8d8b7b56d60",
+      "Eb4e695e6a343d361",
+      "Eddcd63a31281dbe9",
+      "Eebc1fb47b9879f84",
+      "Efca554138820cb31"
+    ],
+    "evidence": {
+      "approvals": [
+        "AP-504DCCA2",
+        "AP-90755AA5",
+        "AP-92A99C6D",
+        "AP-D7BC6B2E"
+      ],
+      "approver": "EMP-9E642D47",
+      "contact": "655161353",
+      "core": [
+        "TP-3D4872B9",
+        "TP-8316F61D",
+        "TP-BF91D098"
+      ],
+      "engagements": [
+        "EN-1C0CCA94",
+        "EN-62E6189A",
+        "EN-BAAECF68",
+        "EN-D25AFEF5"
+      ],
+      "kind": "phone"
+    },
+    "members": [
+      "TP-3D4872B9",
+      "TP-8316F61D",
+      "TP-BF91D098",
+      "TP-DCF83EA2"
+    ],
+    "reason": "IN: 3 vendors share a rare phone and financial approver EMP-9E642D47, with a repeated sponsor and 1 additional same-path vendors"
+  },
+  {
+    "date": "2025-06-01 00:00:00",
+    "detector": "contact_paths",
+    "edges": [
+      "E0dbfb17dac85dcf6",
+      "E0e766b860f38c42f",
+      "E128f36394689ba51",
+      "E1f1da77eec3dfac5",
+      "E57c15d16cf846e53",
+      "E5bca875301c35dc2",
+      "E75a91186482ef398",
+      "E8c06d408c3d5ded2",
+      "E8e6f9bdcdf96766c",
+      "E9470cb16f880b700",
+      "E9bf17f4f6d22cdee",
+      "E9f2bcf8a90fb25f4",
+      "Ea3487f0ee24f2f52",
+      "Ea48ec3fe89d1e0e5",
+      "Eb7b425940fcf8706",
+      "Ebf048cde5ff9fe58",
+      "Ec101491209c34993",
+      "Ed0110511922f2f90",
+      "Edba6631295d02fa7",
+      "Efa37e2509963c436",
+      "Efcaa8b87e926e600"
+    ],
+    "evidence": {
+      "approvals": [
+        "AP-1BD2580F",
+        "AP-60EE1B94",
+        "AP-9E59980F",
+        "AP-D4FA370D"
+      ],
+      "approver": "EMP-42D2389D",
+      "contact": "cunshang.co.jp",
+      "core": [
+        "TP-1B7DB6D4",
+        "TP-2A150D10",
+        "TP-EB87121E"
+      ],
+      "engagements": [
+        "EN-617C9AA4",
+        "EN-94234896",
+        "EN-C05429DE",
+        "EN-DFFC0BB2"
+      ],
+      "kind": "domain"
+    },
+    "members": [
+      "TP-1B7DB6D4",
+      "TP-2A150D10",
+      "TP-EB87121E"
+    ],
+    "reason": "JP: 3 vendors share a rare domain and financial approver EMP-42D2389D, with a repeated sponsor and 0 additional same-path vendors"
+  },
+  {
+    "date": "2023-05-13 00:00:00",
+    "detector": "contact_paths",
+    "edges": [
+      "E020df50742b74ad9",
+      "E090e1506c3a3a6e5",
+      "E0f9e5444a8a420d7",
+      "E17cf6ffc8b14cd09",
+      "E197bd0069ea9e5b5",
+      "E22e7fede603676d9",
+      "E23a388738dcef0a3",
+      "E248498846b3db238",
+      "E3606ff5e7a95870f",
+      "E38fd58f23b60e7b0",
+      "E4d8132148b2c14f3",
+      "E4dcee145712a07bb",
+      "E4e14a0fdeb4aa35f",
+      "E506cd3126d0cfa67",
+      "E512f68e6041ad555",
+      "E5485b81377826629",
+      "E554879eb53e970ef",
+      "E5f1c3c65c9331bdc",
+      "E66b45563b1f04bc2",
+      "E67edaa2957adad2b",
+      "E7727ab13f15f25c4",
+      "E7bc2d2637ab23fb6",
+      "E7f91c7123457d41a",
+      "E84f6f66cfafc0595",
+      "E88915572739a8d8a",
+      "E89c7f796e1d8541d",
+      "E8a6699e255af34b6",
+      "E8df3c7d632841d60",
+      "E8fc6fa33c5873f79",
+      "E8fd79eaddd4cc775",
+      "E92943d16cb3f8905",
+      "E986268741b97b503",
+      "E991586cbddc722b2",
+      "E99c7e04abba3f722",
+      "E9b6114b82e60e444",
+      "E9ce5f03118a84f07",
+      "Ea11536bb0d1e2a67",
+      "Ea3c752681864a274",
+      "Eae4ef73c0add5804",
+      "Eafc8f86dda919989",
+      "Ebae0975fc660d97a",
+      "Ebf30852334f06c50",
+      "Ebf85088b7e8e96e1",
+      "Ec0be3c9e5479bf8c",
+      "Ec5aedba98f78ae2b",
+      "Ec91c070ac452b68f",
+      "Ec9c47454a878d228",
+      "Ede4b4d5bf513b48d",
+      "Ee62dec55aba893dd",
+      "Ee786706b2494f1cb",
+      "Eed6dae11397f9e2a",
+      "Ef7374d69b339653c"
+    ],
+    "evidence": {
+      "approvals": [
+        "AP-1ED580E7",
+        "AP-308408CA",
+        "AP-31D49F2A",
+        "AP-53CEDA18",
+        "AP-8CB598CC",
+        "AP-93BA7706",
+        "AP-98F8BAC3",
+        "AP-A20C232D",
+        "AP-AC9521D9",
+        "AP-D08DD6AD",
+        "AP-DF652070"
+      ],
+      "approver": "EMP-5B8A0AB9",
+      "contact": "fenggong.cn",
+      "core": [
+        "TP-5D1CB417",
+        "TP-B0AFF144",
+        "TP-F5707433"
+      ],
+      "engagements": [
+        "EN-1834AC83",
+        "EN-18FEAD1C",
+        "EN-1B57EF1F",
+        "EN-2D77E2A0",
+        "EN-335E4EFE",
+        "EN-798AB4CA",
+        "EN-8DDD2959",
+        "EN-DD305727",
+        "EN-E3F64651",
+        "EN-EC9B0096",
+        "EN-F2D5E1A3"
+      ],
+      "kind": "domain"
+    },
+    "members": [
+      "TP-5D1CB417",
+      "TP-B0AFF144",
+      "TP-F5707433"
+    ],
+    "reason": "CN: 3 vendors share a rare domain and financial approver EMP-5B8A0AB9, with a repeated sponsor and 0 additional same-path vendors"
+  },
+  {
+    "date": "2025-01-18 00:00:00",
+    "detector": "contact_paths",
+    "edges": [
+      "E07053a200dfe645e",
+      "E134cf9916c8336c9",
+      "E16015f576d1d43ae",
+      "E1a94255d74f77870",
+      "E25ecb2319b874164",
+      "E274b9c65128f115e",
+      "E2b724e3d348e79c2",
+      "E2e0d087b6b842d4f",
+      "E2e67076a7c0eb341",
+      "E378e042dcc8b56b3",
+      "E3bfea059e9913954",
+      "E469350e7c083eb49",
+      "E46e9110c785dd2b2",
+      "E4acc1b1caf6e5ee1",
+      "E4b44df14dc02b729",
+      "E4ce8000628fecb6a",
+      "E551dd7fd3988211b",
+      "E5f32497db079b196",
+      "E626dd3ddf32faade",
+      "E62c631557ca7f09e",
+      "E64562a76229d0a53",
+      "E6db9a389f20b5631",
+      "E79a6fc5811c2e372",
+      "E7bd82a14434b5c11",
+      "E86c93a0ed31c39ea",
+      "E86f8d5213a78c66d",
+      "E8ce7ed67f2e11343",
+      "E8e81998299b3ce48",
+      "E90ac65a3be05fb99",
+      "E915d2680f2f6b3a1",
+      "E9ab93f1a6dbf6302",
+      "E9fe328f7703eb5b5",
+      "Ea246539feed6c29d",
+      "Ea51e91bfd42b2691",
+      "Ea7172f6bd7dea98c",
+      "Ea9cf423d22072335",
+      "Eb25dfa0b3c5615ee",
+      "Ebc42424a46c2935a",
+      "Ec0ae1273655c11ad",
+      "Ec325b08927698dba",
+      "Ec547e088c9b87358",
+      "Ed35be5ba583e2e29",
+      "Ed4cc4cdcb50e1185",
+      "Ee6fdb42ebaa11520",
+      "Eeb27a887426c4d9d",
+      "Eec84c3a91a3bc23d",
+      "Eed6c42a3b9d8d243",
+      "Ef1729b2932244729",
+      "Ef6b695a6f9bd513a"
+    ],
+    "evidence": {
+      "approvals": [
+        "AP-1026A36E",
+        "AP-1A88F772",
+        "AP-31BADF50",
+        "AP-3BEF9CAA",
+        "AP-4998A86B",
+        "AP-76C86A3B",
+        "AP-91391637",
+        "AP-983EE332",
+        "AP-BACD035E",
+        "AP-CA4AF4B8",
+        "AP-DA356514"
+      ],
+      "approver": "EMP-42D2389D",
+      "contact": "houteng.co.jp",
+      "core": [
+        "TP-34CB21EE",
+        "TP-4CA11D46",
+        "TP-696E5839",
+        "TP-A1750409",
+        "TP-C6680D92"
+      ],
+      "engagements": [
+        "EN-103FFCFF",
+        "EN-120A091D",
+        "EN-18477B8A",
+        "EN-228C86D4",
+        "EN-4E2D033E",
+        "EN-5809A6D8",
+        "EN-6F59935D",
+        "EN-7524E398",
+        "EN-8815B4A6",
+        "EN-A785AD13",
+        "EN-DA724036"
+      ],
+      "kind": "domain"
+    },
+    "members": [
+      "TP-34CB21EE",
+      "TP-4CA11D46",
+      "TP-696E5839",
+      "TP-A1750409",
+      "TP-C6680D92"
+    ],
+    "reason": "JP: 5 vendors share a rare domain and financial approver EMP-42D2389D, with a repeated sponsor and 0 additional same-path vendors"
+  },
+  {
+    "date": "2024-02-26 00:00:00",
+    "detector": "contact_paths",
+    "edges": [
+      "E0135af5a54aea7ef",
+      "E0aedc82cc4fbd84d",
+      "E27650e1daccee405",
+      "E3ed2c4924e8450ad",
+      "E41977e266395c5f6",
+      "E6916749d1cfa394f",
+      "E6b84313f8b7e1dc7",
+      "E6c1c6e80f2dcc2e9",
+      "E6ce36eaa1dc4f8ee",
+      "E8057e7e170385a73",
+      "E806373679ab24261",
+      "E8e6de1c069752e19",
+      "E903d9e97a4361a28",
+      "E99f149a31e0e80ad",
+      "E9bdc0f9590550339",
+      "Ea864f52be77e98b4",
+      "Eaa32941b218870eb",
+      "Ecd1203428c08fbf3",
+      "Ece7665f10adeaeb2",
+      "Ed4c91cf91a7d88f4",
+      "Ed7f1bbac2c3b3b91",
+      "Ee6d00285d06be468",
+      "Ee85adb0eaf91c4f1",
+      "Eee98ac2ac1fb1ada"
+    ],
+    "evidence": {
+      "approvals": [
+        "AP-6726CF46",
+        "AP-814F0225",
+        "AP-A7B2AA6B",
+        "AP-CECC61AB",
+        "AP-ED0509A8"
+      ],
+      "approver": "EMP-E15DFD44",
+      "contact": "salahudinevents.com",
+      "core": [
+        "TP-AC9DCB9E",
+        "TP-AF880817",
+        "TP-EDB7A910"
+      ],
+      "engagements": [
+        "EN-52AD7266",
+        "EN-721A8741",
+        "EN-88760CD4",
+        "EN-A7FDFE12",
+        "EN-D59A85A8"
+      ],
+      "kind": "domain"
+    },
+    "members": [
+      "TP-AC9DCB9E",
+      "TP-AF880817",
+      "TP-EDB7A910"
+    ],
+    "reason": "ID: 3 vendors share a rare domain and financial approver EMP-E15DFD44, with a repeated sponsor and 0 additional same-path vendors"
+  },
+  {
+    "date": "2024-10-12 00:00:00",
+    "detector": "contact_paths",
+    "edges": [
+      "E00156024060fb67c",
+      "E0cd8543e7a9a71b9",
+      "E12f88073aa48b263",
+      "E278fccf5a664667d",
+      "E32f7169b18f44631",
+      "E3504cbaf39966f59",
+      "E3e5f57bf8a28ef40",
+      "E4acf6f64bed0b9f2",
+      "E5110a07bf97d88e4",
+      "E59a465a3d30ca262",
+      "E608debf613fe843a",
+      "E7582dac1ae6a0444",
+      "E78190e7da70e023c",
+      "E8207f4066c46f437",
+      "E86151044e4f9c46d",
+      "E88b91edc1f67cd6c",
+      "E8b1fc86bffb1c7e1",
+      "E9d5e755c8d83fa23",
+      "Eacc0f1a388060a15",
+      "Eb0450ed1c8952a75",
+      "Eb3c942ccab71c7f0",
+      "Ec3563ae46575ab3d",
+      "Ec900bcc5939e7c6a",
+      "Eca6d6ec3c1924dad",
+      "Ee0860aa5d7fe9588",
+      "Eedcad25770223e3d",
+      "Ef64ca4aa35079489",
+      "Efbbab12993153cd8"
+    ],
+    "evidence": {
+      "approvals": [
+        "AP-10A66A86",
+        "AP-12FE24CA",
+        "AP-4E5135F7",
+        "AP-9FCE5EC2",
+        "AP-D2F3B0F2",
+        "AP-DE06D386"
+      ],
+      "approver": "EMP-42D2389D",
+      "contact": "shanxia.co.jp",
+      "core": [
+        "TP-4573B2F6",
+        "TP-B069AC03",
+        "TP-D8E3C807",
+        "TP-E5B7B0DD"
+      ],
+      "engagements": [
+        "EN-1C3BF2C5",
+        "EN-1C69A2F2",
+        "EN-47D474DE",
+        "EN-5BC42769",
+        "EN-648616CF",
+        "EN-649E6595"
+      ],
+      "kind": "domain"
+    },
+    "members": [
+      "TP-4573B2F6",
+      "TP-B069AC03",
+      "TP-D8E3C807",
+      "TP-E5B7B0DD"
+    ],
+    "reason": "JP: 4 vendors share a rare domain and financial approver EMP-42D2389D, with a repeated sponsor and 0 additional same-path vendors"
+  },
+  {
+    "date": "2025-04-08 00:00:00",
+    "detector": "contact_paths",
+    "edges": [
+      "E05b443d962fabf18",
+      "E149cfbfedc605efc",
+      "E1d09099d0f2c0b83",
+      "E1d3db30a76e35e98",
+      "E248a78852059e920",
+      "E2df00543e97c655e",
+      "E37f5ae0a5ddae40d",
+      "E3c5d7f8d9e4dbfc5",
+      "E4433580d969bbed3",
+      "E584541b351300643",
+      "E5ae1444f950e02c7",
+      "E5f478cbdc6ff619f",
+      "E61836a8d43e78a76",
+      "E723619c22480c530",
+      "E762f54207ade5de6",
+      "E84b6f1af44ea22b0",
+      "E8a3c47dc8be42a2b",
+      "E8f94801acb49e0a7",
+      "E93440493c6a92c72",
+      "E9e59973325230085",
+      "Ea40116be1f9be6b8",
+      "Eb01e08255387ff67",
+      "Eb3ed54f9e71ed845",
+      "Eb428340faefd2158",
+      "Eb433f1dcd856daaf",
+      "Ebf96fdfffcf8e104",
+      "Ec597f7eae32cc504",
+      "Ec6e2f840258c8535",
+      "Ec8114c22ceeab48a",
+      "Ec9688b5c7b676183",
+      "Ed0a408e5143faf80",
+      "Ed648ead3d47e4974",
+      "Eef3264cea1f32c63",
+      "Ef28f3c2efe8a1749",
+      "Ef6b770c00997c501"
+    ],
+    "evidence": {
+      "approvals": [
+        "AP-11928853",
+        "AP-68DC1CCE",
+        "AP-772D3255",
+        "AP-78E3122F",
+        "AP-8E2127FB",
+        "AP-A18BC3C3",
+        "AP-A9B311A0",
+        "AP-B3CEFE1E"
+      ],
+      "approver": "EMP-E28FF171",
+      "contact": "wangclinical.cn",
+      "core": [
+        "TP-691E4BCF",
+        "TP-DF6EA5F2",
+        "TP-F4F98578"
+      ],
+      "engagements": [
+        "EN-3915D338",
+        "EN-3C8C1403",
+        "EN-8A674E3C",
+        "EN-91230CC1",
+        "EN-A5983E6E",
+        "EN-B763B222",
+        "EN-E67E750E",
+        "EN-FD6066C7"
+      ],
+      "kind": "domain"
+    },
+    "members": [
+      "TP-691E4BCF",
+      "TP-DF6EA5F2",
+      "TP-F4F98578"
+    ],
+    "reason": "CN: 3 vendors share a rare domain and financial approver EMP-E28FF171, with a repeated sponsor and 0 additional same-path vendors"
+  },
+  {
+    "date": "2025-05-05 00:00:00",
+    "detector": "bridge_path",
+    "edges": [
+      "E2964ec12014dc360",
+      "E674c4a8735cdcfd9",
+      "E6e49bb81fa6f56b1",
+      "Ea61a4820d56947b3",
+      "Ec600a46ca0722a78",
+      "Ecd8d1555626cfa79",
+      "Ed06bb4ac30597ad1",
+      "Efac49e17e16e85d1"
+    ],
+    "evidence": {
+      "anchor": "TP-26E4B3F5",
+      "approvals": [
+        "AP-42E5A132"
+      ],
+      "engagements": [
+        "EN-9632A77A"
+      ],
+      "links": [
+        "IL-23A2223F",
+        "IL-2474BCA5",
+        "IL-4C3859E1",
+        "IL-703F1134"
+      ]
+    },
+    "members": [
+      "TP-26E4B3F5"
+    ],
+    "reason": "TP-26E4B3F5 connects domestic and foreign institutions (1 foreign links), 0 co-onboarded vendors share a sponsor, financial approver and service family"
+  },
+  {
+    "date": "2025-05-16 00:00:00",
+    "detector": "bridge_path",
+    "edges": [
+      "E0c48e8a8bd1836ad",
+      "E1bfb7d7225926f45",
+      "E1cb71a81d83983d1",
+      "E1f211271d2b750ec",
+      "E2bc78d26cc7ab1c8",
+      "E3279528dba13a8e9",
+      "E403af0fdc8dfb37b",
+      "E4281e0b90fe80144",
+      "E4bb654f0fde68d1d",
+      "E6f331928ddb0ccf9",
+      "E7bc4b90697e1a12e",
+      "E86d0959c825d44e1",
+      "E88586a63aeeb92b6",
+      "E973a810e4a19dfb7",
+      "E9d444090ccb47c26",
+      "E9edd9fc45a8a8024",
+      "Ec225c44d764c514b",
+      "Ed6327814da1bec10",
+      "Edb664d18abb3861d",
+      "Ee5195f419c3916a0"
+    ],
+    "evidence": {
+      "anchor": "TP-960DF861",
+      "approvals": [
+        "AP-19B2D37B",
+        "AP-32788FF2",
+        "AP-CA1FBA97",
+        "AP-EF8A6ED7"
+      ],
+      "engagements": [
+        "EN-10ADB9E4",
+        "EN-3D3D62DC",
+        "EN-6E3CA10D",
+        "EN-D4137E60"
+      ],
+      "links": [
+        "IL-34E0A7FA",
+        "IL-815E3465",
+        "IL-BDC6923F",
+        "IL-FFBACC8C"
+      ]
+    },
+    "members": [
+      "TP-40A75748",
+      "TP-960DF861"
+    ],
+    "reason": "TP-960DF861 connects domestic and foreign institutions (1 foreign links), 1 co-onboarded vendors share a sponsor, financial approver and service family"
+  }
+]

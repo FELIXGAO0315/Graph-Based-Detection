@@ -1,0 +1,263 @@
+{
+  "configuration": {
+    "bundle": "Full Dataset",
+    "cases": {
+      "best_match": true,
+      "evidence_union": null,
+      "max_growth": 1.5,
+      "merge_days": 365,
+      "merge_iou": 0.8,
+      "open_set_grows": false,
+      "single_into_pair": true,
+      "support_days": 365,
+      "typed_first": true,
+      "union_iou": 0.5
+    },
+    "detectors": "all",
+    "features": {
+      "open_set": true,
+      "ownership": true
+    },
+    "labels": null,
+    "params": {
+      "activity": {
+        "max_p": 0.001,
+        "min_vendors": 3,
+        "post_termination_min_months": 1,
+        "spike_quantile": 0.85
+      },
+      "approval": {
+        "min_eligible": 3,
+        "min_pair": 5,
+        "min_sponsor_share": 0.5,
+        "role_dates": "observed_role"
+      },
+      "approver_star": {
+        "max_members": 15,
+        "min_approvals": 5,
+        "min_split_records": 3,
+        "surprise_quantile": 0.95
+      },
+      "bridge": {
+        "min_communities": 3,
+        "min_foreign_links": 2,
+        "min_peers": 5,
+        "peer_quantile": 0.9
+      },
+      "common_owner": {
+        "min_entities": 2
+      },
+      "compliance": {
+        "grace_days": 30
+      },
+      "corridor": {
+        "min_entities": 3
+      },
+      "dense_cluster": {
+        "min_cover": 0.8,
+        "min_covered_types": 4,
+        "min_pair_types": 4,
+        "min_size": 4
+      },
+      "fmv": {
+        "band_map": {}
+      },
+      "geography": {
+        "min_new": 4,
+        "ratio_quantile": 0.9,
+        "window_days": 365
+      },
+      "layered": {
+        "min_layers": 4,
+        "min_peers": 5,
+        "peer_quantile": 0.95
+      },
+      "open_set": {
+        "change_window_days": 90,
+        "max_size": 15,
+        "min_change_kinds": 3,
+        "min_cover": 0.6,
+        "min_size": 3,
+        "min_types": 2,
+        "outlier_top_share": 0.02,
+        "resolution_unit": 1000,
+        "resolutions": [
+          3,
+          10,
+          30
+        ]
+      },
+      "ownership_change": {
+        "min_signals": 2,
+        "window_days": 90
+      },
+      "public_institution": {
+        "min_experts": 3,
+        "window_days": 90
+      },
+      "rapid_onboarding": {
+        "min_linked": 4,
+        "window_days": 14
+      },
+      "shared_address": {
+        "min_entities": 3,
+        "min_peers": 5,
+        "peer_quantile": 0.95
+      },
+      "sponsor": {
+        "min_new": 4,
+        "ratio_quantile": 0.95,
+        "window_days": 60
+      },
+      "sponsor_burst": {
+        "max_p": 0.001,
+        "min_new": 4,
+        "min_rate": 0.1,
+        "window_days": 14
+      }
+    },
+    "ranking": {
+      "benign_floor": 0.15,
+      "benign_per_item": 0.5,
+      "calibration": "prior",
+      "calibration_file": "artifacts/calibration.json",
+      "contained": 0.5,
+      "corroboration": 0.5,
+      "count_evidence_once": true,
+      "decay": 0.95,
+      "detector_priors": {
+        "approver_hub": 0.3,
+        "duplicate_paid": 0.3,
+        "entity_change_point": 0.3,
+        "entity_outlier": 0.3,
+        "portfolio_spikes": 0.3,
+        "rare_sharing_community": 0.3
+      },
+      "drop_duplicates": true,
+      "drop_redundant_subsets": true,
+      "dup_penalty": 0.5,
+      "folds": 3,
+      "include_policy": false,
+      "interleave": true,
+      "max_cases": null,
+      "max_size": 15,
+      "min_pool": 5,
+      "open_set_min_detectors": 2,
+      "percentile_pool": "period",
+      "policy_list": true,
+      "prior": 0.5,
+      "size_power": 1.0,
+      "tag_fit": 0.75,
+      "tag_ratio": 0.8,
+      "weak_only_detectors": [
+        "approver_hub",
+        "portfolio_spikes"
+      ]
+    },
+    "scorer": {
+      "measure": "iou",
+      "threshold": 0.5
+    },
+    "seed": 0,
+    "snapshot": "2025-06-30",
+    "window": [
+      "2024-07-01",
+      "2025-06-30"
+    ],
+    "window_finding_weight": 0.5,
+    "window_findings": 0.5,
+    "window_grown": true,
+    "window_standing": 0.1
+  },
+  "evaluation_label_hash": "f0644f8f3b2762dc86d5dce717d8dce5023de1ec3735251e8883d7237327688c",
+  "graph": {
+    "dataset_version": "487aca00c4bc",
+    "edges_by_relation": {
+      "AFFILIATED_WITH": 1343,
+      "APPROVED_BY": 65318,
+      "CONSOLIDATED_BY": 1415,
+      "CONTRACTED_UNDER": 45667,
+      "CONTROLS": 26,
+      "DECLARED_MEMBER_OF": 2041,
+      "FOR_SERVICE": 68302,
+      "HAS_CONTACT": 38264,
+      "IDENTITY_CANDIDATE": 1366,
+      "IS_PERSON": 337,
+      "LOCATED_AT": 20751,
+      "OWNS": 10587,
+      "PART_OF": 19148,
+      "PROVIDES_SERVICE": 48574,
+      "REGISTERED_AS": 7205,
+      "SAME_AS": 712,
+      "SERVES": 5723,
+      "SITE_OF": 1070,
+      "SPONSORED_BY": 42915,
+      "ULTIMATE_OWNER": 7013
+    },
+    "graph_hash": "6bd7222c73dbf214",
+    "n_activity_rows": 637548,
+    "n_edges": 387777,
+    "n_nodes": 157354,
+    "nodes_by_type": {
+      "AccountingParent": 1227,
+      "Address": 17882,
+      "ContactPoint": 31684,
+      "DeclaredGroup": 356,
+      "Employee": 4181,
+      "Engagement": 45667,
+      "HealthcareInstitution": 1789,
+      "LegalEntity": 9636,
+      "NaturalPerson": 7125,
+      "ResolvedEntity": 18616,
+      "ServiceCategory": 43,
+      "VendorRecord": 19148
+    },
+    "snapshot": "2025-06-30"
+  },
+  "input_hashes": {
+    "approval_policy_matrix.parquet": "1d9b3ad0b2dc6332",
+    "business_events.parquet": "8701b48d42571fad",
+    "country_risk_context.parquet": "95c67fb6fa32686d",
+    "employee_delegations.parquet": "4e2e0b8563664137",
+    "employee_roles.parquet": "9a99faf0b42e1f00",
+    "employees.parquet": "a68d79b98a342812",
+    "fmv_rate_cards.parquet": "a50f77b3314a9361",
+    "healthcare_institutions.parquet": "c4f76a5be165f9e7",
+    "markets.parquet": "f81cbf731861f6cf",
+    "paying_entities.parquet": "0ee7ff97122da626",
+    "registry_L_parents.csv": "82564b0f33ab3131",
+    "registry_R/statements.json": "168fd9ee796b44be",
+    "service_categories.parquet": "61a1634fd7e83810",
+    "third_parties.parquet": "30bd247c3774be64",
+    "tp_address_history.parquet": "2f69d8a359a32a4c",
+    "tp_due_diligence.parquet": "787cb804af3ed962",
+    "tp_engagement_approvals.parquet": "fcf7564f90bbbde6",
+    "tp_engagements.parquet": "72bf2034e361436d",
+    "tp_institution_links.parquet": "fea9eaa34c4e0100",
+    "tp_payments_monthly.parquet": "49c381851fe829c6",
+    "tp_services.parquet": "a0a05a4e953fe5d2"
+  },
+  "model": "b912aa02ed91b2e84f810958e71308e54d29becc14a9e3f7b0ae00e2803f52db",
+  "outputs": {
+    "ablation.csv": "e2a41f47016255504cd60d7472a71fce293509054543e136803e5faff26f8c92",
+    "additional_evidence.json": "135792ba6ff14da075b8661ecbebe25b51e417c1656c955d6639419eca8f0a9c",
+    "case_comparison.csv": "2437a68ba980384c6784c59cf230ebd4a2191f6b02a1f38bc9e053de61445e4f",
+    "ranked_cases.csv": "ca79aef024c34d952f818203a7fa3aa412a564689d16541a0284e36900400407",
+    "review_bands.csv": "dc0692018eb4713b732e291391ee2b09e0b1b43039f7854a579f49e633e3637d",
+    "sensitivity.csv": "ec7c2774a528c2b4af6ffbd5bf77e7bafa8f75e7c3e794099865c9f1e32499d3",
+    "sponsor_dates.csv": "c8b5c37a8e7266e10db4abffb4c916118b499d9cca2fa12b7e5242d46f48276c"
+  },
+  "period": "VALIDATION",
+  "priors": {
+    "address_moves": 0.6,
+    "approval_gaps": 0.55,
+    "bridge_path": 0.55,
+    "contact_paths": 0.4,
+    "joint_contract_end": 0.6,
+    "linked_contract_end": 0.6,
+    "sparse_payments": 0.55
+  },
+  "runner": "fb99a85b8eba1d4ccf9a0e831e9b5facc373b071d6581e8f37729a0f7414d823",
+  "scope": "period experiment, no submission or historical carry-forward",
+  "v21_modules": "adf475a2b526fe19012491ba07a6af334a32697567456ac79f37c400801debfb"
+}

@@ -1,0 +1,7 @@
+dataset,period,variant,candidates,standing_top100,hits@10,hits@25,hits@50,hits@100,found,n_planted,AP,mean_iou,member_recall,exact_recovery,tag_exact,tag_any,worst_tag_recall
+starter,TRAINING,v2.1,68,0,9,15,16,16,16,16,0.8926849907,0.9765625,0.984375,0.875,1,1,1
+starter,TRAINING,period,68,0,9,15,16,16,16,16,0.8981392283,0.9765625,0.984375,0.875,1,1,1
+starter,VALIDATION,v2.1,62,47,6,7,7,7,7,7,0.9340659341,1,1,1,1,1,1
+starter,VALIDATION,period,64,47,7,7,7,7,7,7,0.9821428571,1,1,1,1,1,1
+starter,TEST,v2.1,82,50,8,10,10,10,10,10,0.8812626263,0.8635775336,0.9056410256,0.3,0.7,0.9,1
+starter,TEST,period,82,50,8,10,10,10,10,10,0.8812626263,0.8635775336,0.9056410256,0.3,0.7,0.9,1

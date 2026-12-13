@@ -1,0 +1,10 @@
+# Keep the v2.2 artifact hashes stable across Windows and Unix checkouts.
+scripts/layer3/period_model.py text eol=lf
+scripts/layer3/case_refinement.py text eol=lf
+scripts/layer3/run_period.py text eol=lf
+scripts/layer3/run_refinement.py text eol=lf
+scripts/layer3/run_v22.py text eol=lf
+results/graph/period_model/** text eol=lf
+results/graph/case_refinement/** text eol=lf
+results/graph/v2.2/** text eol=lf
+output/v2.2/** text eol=lf
