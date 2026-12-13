@@ -1,0 +1,289 @@
+{
+  "base_commit": "ec797a70b8c0f86579acf0899241c2d4db45af76",
+  "base_release": "v2.2",
+  "code": {
+    "evidence_ranking.py": "b19de7c3e4685f12936f8b6793617d27aad3b516ff5ad274719d3eccd551aa33",
+    "recurring_evidence.py": "b5b84ed0f8f8af776bcf1659f6968d89df9418daa449eca6d8c2f7896025c4d2",
+    "run_rank_study.py": "c7cd5d35164c83ba1496b7e3c36c64b1814325bd7d65a94b3b98e000b969a95f",
+    "run_top100.py": "e5b3bdc193bd8b63bda2e0c6f31942ddc6beea19cdecafce9f93bd2be05d249c",
+    "run_v23.py": "822ea8557f3fdd31a83521ddc3ac5dc80b72e04d68bcff5632e53c5ffa229f28"
+  },
+  "configuration": {
+    "bundle": "Full Dataset",
+    "cases": {
+      "best_match": true,
+      "evidence_union": null,
+      "max_growth": 1.5,
+      "merge_days": 365,
+      "merge_iou": 0.8,
+      "open_set_grows": false,
+      "single_into_pair": true,
+      "support_days": 365,
+      "typed_first": true,
+      "union_iou": 0.5
+    },
+    "detectors": "all",
+    "features": {
+      "open_set": true,
+      "ownership": true
+    },
+    "labels": null,
+    "params": {
+      "activity": {
+        "max_p": 0.001,
+        "min_vendors": 3,
+        "post_termination_min_months": 1,
+        "spike_quantile": 0.85
+      },
+      "approval": {
+        "min_eligible": 3,
+        "min_pair": 5,
+        "min_sponsor_share": 0.5,
+        "role_dates": "observed_role"
+      },
+      "approver_star": {
+        "max_members": 15,
+        "min_approvals": 5,
+        "min_split_records": 3,
+        "surprise_quantile": 0.95
+      },
+      "bridge": {
+        "min_communities": 3,
+        "min_foreign_links": 2,
+        "min_peers": 5,
+        "peer_quantile": 0.9
+      },
+      "common_owner": {
+        "min_entities": 2
+      },
+      "compliance": {
+        "grace_days": 30
+      },
+      "corridor": {
+        "min_entities": 3
+      },
+      "dense_cluster": {
+        "min_cover": 0.8,
+        "min_covered_types": 4,
+        "min_pair_types": 4,
+        "min_size": 4
+      },
+      "fmv": {
+        "band_map": {}
+      },
+      "geography": {
+        "min_new": 4,
+        "ratio_quantile": 0.9,
+        "window_days": 365
+      },
+      "layered": {
+        "min_layers": 4,
+        "min_peers": 5,
+        "peer_quantile": 0.95
+      },
+      "open_set": {
+        "change_window_days": 90,
+        "max_size": 15,
+        "min_change_kinds": 3,
+        "min_cover": 0.6,
+        "min_size": 3,
+        "min_types": 2,
+        "outlier_top_share": 0.02,
+        "resolution_unit": 1000,
+        "resolutions": [
+          3,
+          10,
+          30
+        ]
+      },
+      "ownership_change": {
+        "min_signals": 2,
+        "window_days": 90
+      },
+      "public_institution": {
+        "min_experts": 3,
+        "window_days": 90
+      },
+      "rapid_onboarding": {
+        "min_linked": 4,
+        "window_days": 14
+      },
+      "shared_address": {
+        "min_entities": 3,
+        "min_peers": 5,
+        "peer_quantile": 0.95
+      },
+      "sponsor": {
+        "min_new": 4,
+        "ratio_quantile": 0.95,
+        "window_days": 60
+      },
+      "sponsor_burst": {
+        "max_p": 0.001,
+        "min_new": 4,
+        "min_rate": 0.1,
+        "window_days": 14
+      }
+    },
+    "ranking": {
+      "benign_floor": 0.15,
+      "benign_per_item": 0.5,
+      "calibration": "prior",
+      "calibration_file": "artifacts/calibration.json",
+      "contained": 0.5,
+      "corroboration": 0.5,
+      "count_evidence_once": true,
+      "decay": 0.95,
+      "detector_priors": {
+        "approver_hub": 0.3,
+        "duplicate_paid": 0.3,
+        "entity_change_point": 0.3,
+        "entity_outlier": 0.3,
+        "portfolio_spikes": 0.3,
+        "rare_sharing_community": 0.3
+      },
+      "drop_duplicates": true,
+      "drop_redundant_subsets": true,
+      "dup_penalty": 0.5,
+      "folds": 3,
+      "include_policy": false,
+      "interleave": true,
+      "max_cases": null,
+      "max_size": 15,
+      "min_pool": 5,
+      "open_set_min_detectors": 2,
+      "percentile_pool": "period",
+      "policy_list": true,
+      "prior": 0.5,
+      "size_power": 1.0,
+      "tag_fit": 0.75,
+      "tag_ratio": 0.8,
+      "weak_only_detectors": [
+        "approver_hub",
+        "portfolio_spikes"
+      ]
+    },
+    "scorer": {
+      "measure": "iou",
+      "threshold": 0.5
+    },
+    "seed": 0,
+    "snapshot": "2026-06-30",
+    "window": [
+      "2025-07-01",
+      "2026-06-30"
+    ],
+    "window_finding_weight": 0.5,
+    "window_findings": 0.5,
+    "window_grown": true,
+    "window_standing": 0.1
+  },
+  "evidence": {
+    "output/v2.2/run_manifest.json": "1769995627abe886da3a717113ac4db3bd3251367b372b497ef1ab73986973cb",
+    "results/graph/ranking_study/starter.csv": "45d044fc419a7c4bac44d6512bc9c979988f6b8de5b7f64bc01ce0ab40558275",
+    "results/graph/ranking_study/starter_ranks.csv": "b3c1cf5ec85c72d7bcc5ebb68bd210027f294ab74f75e952e0000a49935ebc5e",
+    "results/graph/ranking_study/test/manifest.json": "a4da8f4112e70c2050c94b48bd5e90866610a2371ebf890a31e3c2857185d1c7",
+    "results/graph/ranking_study/validation/manifest.json": "7e2760809eaa50753c59d4d864b9ca7ad1483af14efabc7720286eb99a52a66c",
+    "results/graph/top100_study/starter.csv": "d4b27d0048b5ff373c5801c41a83524a1498b278253b62abd40fb5b40e8d4e00",
+    "results/graph/top100_study/test/manifest.json": "61391d50f8e45263c15360226537cd95f1cddbb6763dfc670d1fe842cf7c522c",
+    "results/graph/top100_study/validation/manifest.json": "206b4b5a0f5528b8c5cbb9b44428470e5f5a4ba1ad505cc4062625b4c66a4365",
+    "results/graph/v2.2/submission_14_VALIDATION.csv": "ae770bcf00ad498bc7aee43c3d078bcf335f203df26a040c4613892f7a39dfcf"
+  },
+  "files": {
+    "policy_findings_TEST.csv": {
+      "rows": 15,
+      "sha256": "b44dc99f3dfa8aaf22699ffef2a4e6cc068a64f14c6c7797adfeaa5b5bc98d4f"
+    },
+    "submission_TEST.csv": {
+      "rows": 1443,
+      "sha256": "0fe967c9fd7725bcd5c4bf81b3c211d1ab53ce5f64c842af5d79e72db7efe247"
+    }
+  },
+  "input_hashes": {
+    "approval_policy_matrix.parquet": "1d9b3ad0b2dc6332",
+    "business_events.parquet": "8701b48d42571fad",
+    "country_risk_context.parquet": "95c67fb6fa32686d",
+    "employee_delegations.parquet": "4e2e0b8563664137",
+    "employee_roles.parquet": "9a99faf0b42e1f00",
+    "employees.parquet": "a68d79b98a342812",
+    "fmv_rate_cards.parquet": "a50f77b3314a9361",
+    "healthcare_institutions.parquet": "c4f76a5be165f9e7",
+    "markets.parquet": "f81cbf731861f6cf",
+    "paying_entities.parquet": "0ee7ff97122da626",
+    "registry_L_parents.csv": "82564b0f33ab3131",
+    "registry_R/statements.json": "168fd9ee796b44be",
+    "service_categories.parquet": "61a1634fd7e83810",
+    "third_parties.parquet": "30bd247c3774be64",
+    "tp_address_history.parquet": "2f69d8a359a32a4c",
+    "tp_due_diligence.parquet": "787cb804af3ed962",
+    "tp_engagement_approvals.parquet": "fcf7564f90bbbde6",
+    "tp_engagements.parquet": "72bf2034e361436d",
+    "tp_institution_links.parquet": "fea9eaa34c4e0100",
+    "tp_payments_monthly.parquet": "49c381851fe829c6",
+    "tp_services.parquet": "a0a05a4e953fe5d2"
+  },
+  "local_scorer": {
+    "matching": "greedy one-to-one",
+    "measure": "IoU",
+    "membership": "full",
+    "threshold": 0.5
+  },
+  "ranking": {
+    "conditional_prefix": 10,
+    "months": 3,
+    "open_ranking": "open_120",
+    "prior_months": 12,
+    "strength": 0.5,
+    "variant": "recurring"
+  },
+  "test_candidate_composition_inspected": true,
+  "test_graph": {
+    "dataset_version": "487aca00c4bc",
+    "edges_by_relation": {
+      "AFFILIATED_WITH": 1462,
+      "APPROVED_BY": 81419,
+      "CONSOLIDATED_BY": 1584,
+      "CONTRACTED_UNDER": 56086,
+      "CONTROLS": 26,
+      "DECLARED_MEMBER_OF": 2269,
+      "FOR_SERVICE": 78730,
+      "HAS_CONTACT": 42486,
+      "IDENTITY_CANDIDATE": 1679,
+      "IS_PERSON": 369,
+      "LOCATED_AT": 23258,
+      "OWNS": 10607,
+      "PART_OF": 21260,
+      "PROVIDES_SERVICE": 51444,
+      "REGISTERED_AS": 7969,
+      "SAME_AS": 806,
+      "SERVES": 6480,
+      "SITE_OF": 1185,
+      "SPONSORED_BY": 53000,
+      "ULTIMATE_OWNER": 7791
+    },
+    "graph_hash": "4582cf6636846303",
+    "n_activity_rows": 755740,
+    "n_edges": 449910,
+    "n_nodes": 177397,
+    "nodes_by_type": {
+      "AccountingParent": 1227,
+      "Address": 19990,
+      "ContactPoint": 35037,
+      "DeclaredGroup": 363,
+      "Employee": 4181,
+      "Engagement": 56086,
+      "HealthcareInstitution": 1789,
+      "LegalEntity": 9643,
+      "NaturalPerson": 7125,
+      "ResolvedEntity": 20653,
+      "ServiceCategory": 43,
+      "VendorRecord": 21260
+    },
+    "snapshot": "2026-06-30"
+  },
+  "test_labels_used": false,
+  "v21_modules": "adf475a2b526fe19012491ba07a6af334a32697567456ac79f37c400801debfb",
+  "validation_labels_sha256": "f0644f8f3b2762dc86d5dce717d8dce5023de1ec3735251e8883d7237327688c",
+  "validation_used_for_development": true,
+  "version": "v2.3"
+}

@@ -1,0 +1,43 @@
+{
+  "code": {
+    "evidence_ranking.py": "b19de7c3e4685f12936f8b6793617d27aad3b516ff5ad274719d3eccd551aa33",
+    "recurring_evidence.py": "b5b84ed0f8f8af776bcf1659f6968d89df9418daa449eca6d8c2f7896025c4d2",
+    "run_rank_study.py": "c7cd5d35164c83ba1496b7e3c36c64b1814325bd7d65a94b3b98e000b969a95f",
+    "run_top100.py": "e5b3bdc193bd8b63bda2e0c6f31942ddc6beea19cdecafce9f93bd2be05d249c"
+  },
+  "evaluation_label_hash": null,
+  "inputs": {
+    "approval_policy_matrix.parquet": "1d9b3ad0b2dc6332",
+    "business_events.parquet": "8701b48d42571fad",
+    "country_risk_context.parquet": "95c67fb6fa32686d",
+    "employee_delegations.parquet": "4e2e0b8563664137",
+    "employee_roles.parquet": "9a99faf0b42e1f00",
+    "employees.parquet": "a68d79b98a342812",
+    "fmv_rate_cards.parquet": "a50f77b3314a9361",
+    "healthcare_institutions.parquet": "c4f76a5be165f9e7",
+    "markets.parquet": "f81cbf731861f6cf",
+    "paying_entities.parquet": "0ee7ff97122da626",
+    "registry_L_parents.csv": "82564b0f33ab3131",
+    "registry_R/statements.json": "168fd9ee796b44be",
+    "service_categories.parquet": "61a1634fd7e83810",
+    "third_parties.parquet": "30bd247c3774be64",
+    "tp_address_history.parquet": "2f69d8a359a32a4c",
+    "tp_due_diligence.parquet": "787cb804af3ed962",
+    "tp_engagement_approvals.parquet": "fcf7564f90bbbde6",
+    "tp_engagements.parquet": "72bf2034e361436d",
+    "tp_institution_links.parquet": "fea9eaa34c4e0100",
+    "tp_payments_monthly.parquet": "49c381851fe829c6",
+    "tp_services.parquet": "a0a05a4e953fe5d2"
+  },
+  "outputs": {
+    "activity.csv": "0f0ab41072172885a518144b91240461cdf5252df58f225e8f18dccc5b51e2f7",
+    "conditional.csv": "ad0768d380eacd0fc83578dde408e221d26aa038a3c0d7f83abb8f74bfc44abc",
+    "cutoff_review.csv": "aa947b6fc457e7295f122fe7978cd3005c9d22574f7c46f39017aff14218ab11",
+    "recurring.csv": "98d4b5d0313d220a638b07be1f5b3dd0d9298d8655a2b8fbbbf7bec17be203f2",
+    "sensitivity.csv": "8c2c174d898a9e43d69c5053750637112fb0c30555154265a18bd284ae13edd5",
+    "turnover.csv": "412d99f7145bcdfac32b7b611b9bab042ea8d3195c8cf60a77f4a60a3fed0ee7"
+  },
+  "period": "TEST",
+  "release_file": "a46b47e296f1f5b31e2bde4ae7d2aa0d4ea3d49c79b51fde2bb082e599e0130f",
+  "snapshot": "2026-06-30"
+}

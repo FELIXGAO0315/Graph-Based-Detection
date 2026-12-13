@@ -1,0 +1,45 @@
+{
+  "code": {
+    "evidence_ranking.py": "b19de7c3e4685f12936f8b6793617d27aad3b516ff5ad274719d3eccd551aa33",
+    "recurring_evidence.py": "b5b84ed0f8f8af776bcf1659f6968d89df9418daa449eca6d8c2f7896025c4d2",
+    "run_rank_study.py": "c7cd5d35164c83ba1496b7e3c36c64b1814325bd7d65a94b3b98e000b969a95f",
+    "run_top100.py": "e5b3bdc193bd8b63bda2e0c6f31942ddc6beea19cdecafce9f93bd2be05d249c"
+  },
+  "evaluation_label_hash": "f0644f8f3b2762dc86d5dce717d8dce5023de1ec3735251e8883d7237327688c",
+  "inputs": {
+    "approval_policy_matrix.parquet": "1d9b3ad0b2dc6332",
+    "business_events.parquet": "8701b48d42571fad",
+    "country_risk_context.parquet": "95c67fb6fa32686d",
+    "employee_delegations.parquet": "4e2e0b8563664137",
+    "employee_roles.parquet": "9a99faf0b42e1f00",
+    "employees.parquet": "a68d79b98a342812",
+    "fmv_rate_cards.parquet": "a50f77b3314a9361",
+    "healthcare_institutions.parquet": "c4f76a5be165f9e7",
+    "markets.parquet": "f81cbf731861f6cf",
+    "paying_entities.parquet": "0ee7ff97122da626",
+    "registry_L_parents.csv": "82564b0f33ab3131",
+    "registry_R/statements.json": "168fd9ee796b44be",
+    "service_categories.parquet": "61a1634fd7e83810",
+    "third_parties.parquet": "30bd247c3774be64",
+    "tp_address_history.parquet": "2f69d8a359a32a4c",
+    "tp_due_diligence.parquet": "787cb804af3ed962",
+    "tp_engagement_approvals.parquet": "fcf7564f90bbbde6",
+    "tp_engagements.parquet": "72bf2034e361436d",
+    "tp_institution_links.parquet": "fea9eaa34c4e0100",
+    "tp_payments_monthly.parquet": "49c381851fe829c6",
+    "tp_services.parquet": "a0a05a4e953fe5d2"
+  },
+  "outputs": {
+    "activity.csv": "2ab59beb324d556fff96c07d985172e2eb9b18c9c67fa139d6cca618147c1d84",
+    "conditional.csv": "9a9571e01a0d6c0b1731881276b2567e6c92448e42c79170c12c3dd0cd4a471c",
+    "cutoff_review.csv": "46b4619ab54dd105a55dadb8e21b82493f94dd9274fa8348dbe5c5557ef291c3",
+    "matched_ranks.csv": "2d6dcaac9414195802c499dba820fa7dc707cef9771a184214075efb164d3df7",
+    "metrics.csv": "077e497fba96270584ad5953ebfb73d04f38d64120c54998420c4667081da4ed",
+    "recurring.csv": "7cd79cc33c104701fa8c4f7a06e0500fbe791572944e141db075cfda75718658",
+    "sensitivity.csv": "73f682fc47f3d8dd04b381d35a4a7a7fcf3e6027ae3e3da99c1b9b22d9794399",
+    "turnover.csv": "8b468ca49654d2afb9bca9f08a546547176002a847a1ffbf6b08c6e3a11a0f1d"
+  },
+  "period": "VALIDATION",
+  "release_file": "ae770bcf00ad498bc7aee43c3d078bcf335f203df26a040c4613892f7a39dfcf",
+  "snapshot": "2025-06-30"
+}

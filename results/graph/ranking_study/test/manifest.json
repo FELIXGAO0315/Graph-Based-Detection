@@ -1,0 +1,60 @@
+{
+  "evaluation_label_hash": null,
+  "graph": {
+    "dataset_version": "487aca00c4bc",
+    "edges_by_relation": {
+      "AFFILIATED_WITH": 1462,
+      "APPROVED_BY": 81419,
+      "CONSOLIDATED_BY": 1584,
+      "CONTRACTED_UNDER": 56086,
+      "CONTROLS": 26,
+      "DECLARED_MEMBER_OF": 2269,
+      "FOR_SERVICE": 78730,
+      "HAS_CONTACT": 42486,
+      "IDENTITY_CANDIDATE": 1679,
+      "IS_PERSON": 369,
+      "LOCATED_AT": 23258,
+      "OWNS": 10607,
+      "PART_OF": 21260,
+      "PROVIDES_SERVICE": 51444,
+      "REGISTERED_AS": 7969,
+      "SAME_AS": 806,
+      "SERVES": 6480,
+      "SITE_OF": 1185,
+      "SPONSORED_BY": 53000,
+      "ULTIMATE_OWNER": 7791
+    },
+    "graph_hash": "4582cf6636846303",
+    "n_activity_rows": 755740,
+    "n_edges": 449910,
+    "n_nodes": 177397,
+    "nodes_by_type": {
+      "AccountingParent": 1227,
+      "Address": 19990,
+      "ContactPoint": 35037,
+      "DeclaredGroup": 363,
+      "Employee": 4181,
+      "Engagement": 56086,
+      "HealthcareInstitution": 1789,
+      "LegalEntity": 9643,
+      "NaturalPerson": 7125,
+      "ResolvedEntity": 20653,
+      "ServiceCategory": 43,
+      "VendorRecord": 21260
+    },
+    "snapshot": "2026-06-30"
+  },
+  "outputs": {
+    "cutoff_review.csv": "c1082f54a099d80415698f1ef38e8b388cb815b55caa26929252bf9fc060a165",
+    "evidence.csv": "db993dd5a62dd5dad630422fc83d6d680f95bbd4885c8b4cdd53e829a075534d",
+    "guarded.csv": "5041442362abf63d3f37be5cd95e06a39ec9c03efd4969c00c1783aeca301fea",
+    "guarded_120.csv": "731ae8afda3119828816e441ce8cf8546ea30c7b7e7b0434b62b1a54a0826dd1",
+    "open.csv": "1fc27db8afa93e1c9ff47d17a5fbd1d243d84b01895041baffd71e80497c5d0e",
+    "open_120.csv": "2da91dd58da05d5b44c33d3b086bc7aba94cb58e20e008b5268c51cd2593a3b1",
+    "turnover.csv": "aca6aea3182dad9f477fbc55a8380d420eba99dc43e53c769deac46f03ef9b01"
+  },
+  "release_file": "a46b47e296f1f5b31e2bde4ae7d2aa0d4ea3d49c79b51fde2bb082e599e0130f",
+  "runner": "c7cd5d35164c83ba1496b7e3c36c64b1814325bd7d65a94b3b98e000b969a95f",
+  "scorer": "b19de7c3e4685f12936f8b6793617d27aad3b516ff5ad274719d3eccd551aa33",
+  "version": "local ranking study on v2.2"
+}

@@ -8,3 +8,14 @@ results/graph/period_model/** text eol=lf
 results/graph/case_refinement/** text eol=lf
 results/graph/v2.2/** text eol=lf
 output/v2.2/** text eol=lf
+
+# The v2.3 study manifests also hash the checked-out scripts and result tables.
+scripts/layer3/evidence_ranking.py text eol=lf
+scripts/layer3/recurring_evidence.py text eol=lf
+scripts/layer3/run_rank_study.py text eol=lf
+scripts/layer3/run_top100.py text eol=lf
+scripts/layer3/run_v23.py text eol=lf
+results/graph/ranking_study/** text eol=lf
+results/graph/top100_study/** text eol=lf
+results/graph/v2.3/** text eol=lf
+output/v2.3/** text eol=lf

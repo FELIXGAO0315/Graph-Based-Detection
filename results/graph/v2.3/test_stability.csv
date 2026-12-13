@@ -1,0 +1,5 @@
+k,common_groups,same_member_order,same_five_columns
+10,10,True,True
+25,21,False,False
+50,41,False,False
+100,88,False,False

@@ -17,12 +17,13 @@ direct email screenshots from older email-derived archives and separates client 
 |---|---|---|---|
 | 1 | `layer1_baseline.ipynb` | vendor-level baseline: each vendor's own records only | done, frozen in `results/layer1/frozen/` |
 | 2 | `layer2_relationship_logic.ipynb` | relationship features per typology, new candidate typologies, case queue | done, frozen in `results/layer2/frozen/` |
-| 3 | [v2.2 notebook](layer3_v2_2.ipynb) and [release runner](scripts/layer3/run_v22.py) | Heterogeneous graph, detection, ranking, case boundaries and typologies | **v2.2** prepared for blind scoring |
+| 3 | [v2.3 notebook](layer3_v2_3.ipynb) and [release runner](scripts/layer3/run_v23.py) | Heterogeneous graph, detection, ranking, case boundaries and typologies | **v2.3** prepared for blind scoring |
 
-**Current release · [Layer 3 v2.2](#layer-3-v22)** uses the graph modules embedded in the
-v2.1 notebook. The v2.2 runner adds evidence from the review period and a second pass over
-case membership and labels. [TEST cases](output/v2.2/submission_TEST.csv) and
-[policy findings](output/v2.2/policy_findings_TEST.csv) remain separate.
+**Current release · [Layer 3 v2.3](#layer-3-v23)** ranks the v2.2 cases using distinct
+relationship evidence and payments on the contracts behind each finding. On the 43 development
+cases, the top 25 contains 25 matches, the top 50 contains 38 and the top 100 contains 41.
+Blind TEST precision is unknown. Download the [1,443 TEST cases](output/v2.3/submission_TEST.csv)
+and the [15 separate policy findings](output/v2.3/policy_findings_TEST.csv).
 
 | version | code | what changed | starter AP (TRAINING / VALIDATION / TEST) | deliverable | status |
 |---|---|---|---|---|---|
@@ -31,7 +32,8 @@ case membership and labels. [TEST cases](output/v2.2/submission_TEST.csv) and
 | v1.2 | commit `1b276d6` | public-institution expert clusters detected, tags that fit the case, weak and duplicate cases left out | 0.864 / 0.929 / 0.856 | `output/v1.2/` | submitted; client score 2026-11 (P@10 0.70, tag accuracy 0.79) |
 | v2.0 | commit `c5f6bb6` | developed on the main-data validation labels; historical trimmed-membership validation AP 0.308 → 0.419; full-membership AP 0.289 → 0.392 | 0.893 / 0.934 / 0.881 | `output/v2.0/` | Submission 4 scored: P@10 0.90, P@25 0.68, P@50 0.50, typology accuracy 0.87 |
 | v2.1 | commit `596313b` | Full-member scoring, observed role events and independent corroboration | see `results/graph/v2.1/metrics_by_period.csv` | `output/v2.1/` | Submission 5 scored. P@10 0.90, P@25 0.68, P@50 0.50, typology accuracy 0.89 |
-| **v2.2** | `scripts/layer3/run_v22.py` | Period evidence, case boundaries and multi-label classification | 0.898 / 0.982 / 0.881 | [output/v2.2/](output/v2.2/) | Prepared locally. Blind TEST score pending |
+| v2.2 | `scripts/layer3/run_v22.py` | Period evidence, case boundaries and multi-label classification | 0.898 / 0.982 / 0.881 | [output/v2.2/](output/v2.2/) | Archived. No blind TEST score recorded |
+| **v2.3** | [run_v23.py](scripts/layer3/run_v23.py) | Evidence by source, conditional retention of leading cases and contract-level payment checks | 0.901 / 1.000 / 0.868 | [output/v2.3/](output/v2.3/) | Prepared for blind scoring |
 
 ---
 
@@ -44,6 +46,7 @@ Graph-Based-Detection/
 ├── layer2_relationship_logic.ipynb    Layer 2
 ├── layer3_graph_detection.ipynb       Layer 3 v2.1 and shared graph modules
 ├── layer3_v2_2.ipynb                  Layer 3 v2.2 release and verification
+├── layer3_v2_3.ipynb                  Layer 3 v2.3 release and verification
 ├── student_bundle/                    starter data: 1,002 vendor records + 33 labelled cases (labelled_cases_TRAINING_SET)
 ├── Full Dataset/                      main data: 21,260 vendor records; validation_student_safe.csv: the 43 labelled
 │                                      VALIDATION cases (released 2026-11); TRAINING and TEST are scored blind by the sponsor
@@ -51,7 +54,7 @@ Graph-Based-Detection/
 │   ├── layer1/layer1_models.py        Layer 1 models
 │   ├── layer2/                        graph_build.py, layer2_features.py, peer_groups.py
 │   └── layer3/                        layer3_cases.py, layer3_detectors.py, layer3_stability.py,
-│                                      run_feedback.py, run_period.py, run_refinement.py, run_v22.py and tests
+│                                      period and refinement models, ranking studies, release runners and tests
 ├── features/                          Layer 1 feature tables as of each period end
 ├── results/
 │   ├── layer1/                        Layer 1 result tables and figures
@@ -66,14 +69,18 @@ Graph-Based-Detection/
 │       ├── v2.1/                      feedback revision, coverage and date audits
 │       ├── period_model/              v2.2 first pass, candidate generation and ranking
 │       ├── case_refinement/           v2.2 second pass, decision audit and metrics
-│       └── v2.2/                      release comparison and validation queue
+│       ├── v2.2/                      release comparison and validation queue
+│       ├── ranking_study/             source evidence, rank changes and ablations
+│       ├── top100_study/              contract evidence, matched ranks and sensitivity checks
+│       └── v2.3/                      validation comparison, validation queue and TEST overlap
 └── output/                            the deliverables, one folder per version, with the client's score once it is back
     ├── v1.0/submission_TEST.csv       first submission, scored 2026-11
     ├── v1.1/submission_TEST.csv       second submission, with policy_findings_TEST.csv and client_score_2026-11.csv
     ├── v1.2/submission_TEST.csv       third submission, with policy_findings_TEST.csv and client_score_2026-11.csv
     ├── v2.0/submission_TEST.csv       Submission 4, with policy_findings_TEST.csv
     ├── v2.1/                          Submission 5 and policy findings
-    └── v2.2/                          TEST submission, policy findings and run manifest
+    ├── v2.2/                          TEST submission, policy findings and run manifest
+    └── v2.3/                          current TEST submission, policy findings and run manifest
 ```
 
 ## What to keep in results
@@ -92,6 +99,8 @@ and for the comparisons in the current evaluation; being old does not make a res
 | `results/graph/v2.1/` | Submission 5 metrics, selected configuration, coverage diagnostics and data checks |
 | [results/graph/v2.2/](results/graph/v2.2/) | Full-member validation comparison, validation submission and blind queue stability |
 | [Period model](results/graph/period_model/) and [case refinement](results/graph/case_refinement/) | Per-pass ablations, ranked cases, supporting evidence, rule decisions and manifests for v2.2 |
+| [results/graph/v2.3/](results/graph/v2.3/) | Rescored five-column validation queues and TEST membership overlap against v2.2 |
+| [Ranking study](results/graph/ranking_study/) and [Top 100 study](results/graph/top100_study/) | Source and contract evidence, experimental queues, sensitivity checks and selection of the v2.3 ranking |
 
 Layer 1 and Layer 2 reports now live in their respective folders; their `frozen/` subdirectories
 hold the reusable inputs. The notebooks write and read these paths directly. The duplicate
@@ -1215,6 +1224,75 @@ re-export. The last command recomputes both passes and replaces only their local
 v2.2 release artifacts. With no flags the runner packages previously verified passes. The
 [release manifest](output/v2.2/run_manifest.json) records input, method and file hashes.
 The [v2.2 notebook](layer3_v2_2.ipynb) provides the same entry point and result tables.
+
+## Layer 3 v2.3
+
+v2.3 changes the order and scores of the cases produced by [v2.2](#layer-3-v22).
+Each group's membership, typologies and reason text stay fixed. The [release manifest](output/v2.3/run_manifest.json)
+identifies the selected ranking, input files, code and exported files.
+
+### How the ranking works
+
+1. [Group the evidence by source](scripts/layer3/evidence_ranking.py). A shared sponsor and
+   financial approver can describe one workflow. Count it once, then check for support from
+   ownership, contact, onboarding, institutional and other records. Reduce scores for gaps
+   such as weak registry coverage or growth that disappeared during membership review.
+2. Keep the v2.2 top ten cases that pass those checks in their original order. The rest
+   compete in the [open ranking](results/graph/ranking_study/validation/metrics.csv) at
+   strength 1.2. This retained nine validation cases and all ten TEST cases at the front.
+3. [Reassess older relationships](scripts/layer3/recurring_evidence.py) with a low time
+   weight. A new contract under an existing sponsor and owner, a rare contact linked to
+   a repeated approval workflow, or a qualifying offshore ownership route with activity
+   in two markets can earn additional weight. The contracts must show at least three
+   distinct paid months in the review year. At least one must have started in that year
+   or the preceding year. The selected `recurring` variant moves a qualifying score halfway
+   toward the neutral prior of 0.5, once per case.
+
+### Development results and limits
+
+The [validation comparison](results/graph/v2.3/validation_compare.csv) uses the same 43 cases
+and full-member IoU threshold of 0.5 as v2.2. Cells show cumulative matches divided by review
+capacity. The full-queue column measures coverage of the 43 supplied labels.
+
+| Model | Top 10 | Top 25 | Top 50 | Top 100 | Full queue | AP |
+|---|---:|---:|---:|---:|---:|---:|
+| v2.2 | 9/10 | 19/25 | 30/50 | 36/100 | 41/43 | 0.685 |
+| Conditional ranking before contract checks | 10/10 | 25/25 | 38/50 | 38/100 | 41/43 | 0.866 |
+| **v2.3** | **10/10** | **25/25** | **38/50** | **41/100** | **41/43** | **0.896** |
+
+The [three cases promoted by the contract checks](results/graph/top100_study/validation/cutoff_review.csv)
+rank 70th, 73rd and 74th. All 41 matches are now within the first 74 reviews. Among them,
+31 have exact membership and 37 have exact tag sets. Mean IoU remains 0.922.
+[VAL-11 and VAL-22](results/graph/top100_study/validation/matched_ranks.csv) remain unmatched.
+VAL-11 reaches 5/11 overlap. Only two of VAL-22's five members are visible at the cutoff.
+
+Repeated tuning on these labels makes the local results optimistic. Across
+[27 parameter combinations](results/graph/top100_study/validation/sensitivity.csv),
+the top 100 contained 39 to 41 matches. An additional [0.65 weight trial](results/graph/top100_study/validation/metrics.csv)
+placed one more match exactly at rank 50. The release uses 0.50 because the extra hit
+depended on that cutoff. On the [starter splits](results/graph/top100_study/starter.csv),
+all 33 cases still match. Starter TEST AP decreased from 0.881 to 0.868.
+
+### TEST and reproduction
+
+The [unlabelled TEST comparison](results/graph/v2.3/test_stability.csv) covers July 2025
+through June 2026. The first ten rows are identical to v2.2. The first 25, 50 and 100
+retain 21, 41 and 88 of the previous groups. We inspected TEST candidate composition
+during development. Only the sponsor can measure blind precision.
+
+Use the [v2.3 notebook](layer3_v2_3.ipynb) or run these commands from the project root.
+
+```powershell
+python -B scripts/layer3/run_v23.py --check
+python -B -m unittest discover -s scripts/layer3 -p "test*.py"
+```
+
+The check verifies the archived evidence, replays the contract adjustments, rescores the
+validation queues and compares a temporary export byte for byte with the release.
+Running `python -B scripts/layer3/run_v23.py` exports the verified studies.
+Add `--rebuild` to recompute both studies from the as-of graphs before export. The runner
+keeps the archived v2.2 release intact. Use only the two CSVs under [output/v2.3/](output/v2.3/)
+for blind review. Study files include extra columns for auditing.
 
 ## Running the v2.1 notebook
 
