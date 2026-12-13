@@ -1,10 +1,10 @@
 # Feedback on Models
 
-Jimmy's feedback on model versions v1.0–v2.0, with the actions the team needs to take.
+Jimmy's feedback on model versions v1.0–v2.1, with the actions the team needs to take.
 
 ## Scope and sources
 
-The four scored submissions correspond to **v1.0, v1.1, v1.2 and v2.0**, respectively. The internal
+The five scored submissions correspond to **v1.0, v1.1, v1.2, v2.0 and v2.1**, respectively. The internal
 development version later renamed v2.0 was called v1.3; it is not an additional feedback round.
 
 This document separates the client's feedback from the team's implementation choices:
@@ -17,30 +17,32 @@ This document separates the client's feedback from the team's implementation cho
   email's exact sending date.
 - **Expert-session follow-up:** summarized from Jimmy's separate email dated December 1, 2026,
   also supplied as a screenshot.
+- **v2.1 / Submission 5:** summarized directly from Jimmy's email screenshot dated December 7, 2026.
+  The accompanying repository analysis is identified separately from his feedback.
 
 “What we need to do” translates the feedback into team actions. It does not imply that Jimmy prescribed
 a particular algorithm, threshold or implementation. Local validation experiments are not client TEST scores.
 
 ## Client-reported results across submissions
 
-The figures below use Jimmy's Submission 4 retrospective comparison, which gives more precise values
-than some of the earlier archived emails' approximate descriptions.
+The figures below use Jimmy's Submission 5 retrospective comparison. Its first four columns agree
+with the Submission 4 comparison and give more precise values than some earlier archived descriptions.
 
-| Client metric | v1.0 / Submission 1 | v1.1 / Submission 2 | v1.2 / Submission 3 | v2.0 / Submission 4 |
-|---|---:|---:|---:|---:|
-| Precision at top 10 | 50% | 80% | 70% | **90%** |
-| Precision at top 25 | 48% | 60% | 56% | **68%** |
-| Precision at top 50 | 38% | 48% | 42% | **50%** |
-| Mean case IoU | 83% | 81% | 81% | **84%** |
-| Mean member recall | 91% | 90% | 89% | **92%** |
-| Exact case recovery | 52% | 50% | 52% | **58%** |
-| Typology accuracy | 79% | 74% | 79% | **87%** |
+| Client metric | v1.0 / Submission 1 | v1.1 / Submission 2 | v1.2 / Submission 3 | v2.0 / Submission 4 | v2.1 / Submission 5 |
+|---|---:|---:|---:|---:|---:|
+| Precision at top 10 | 50% | 80% | 70% | 90% | **90%** |
+| Precision at top 25 | 48% | 60% | 56% | 68% | **68%** |
+| Precision at top 50 | 38% | 48% | 42% | 50% | **50%** |
+| Mean case IoU | 83% | 81% | 81% | 84% | **86%** |
+| Mean member recall | 91% | 90% | 89% | 92% | **93%** |
+| Exact case recovery | 52% | 50% | 52% | 58% | **59%** |
+| Typology accuracy | 79% | 74% | 79% | 87% | **89%** |
 
 The last four rows describe **matched-case quality**, as presented in Jimmy's email. Member recall
 within matched cases is not overall case-detection recall. The earlier score archives state that
 overall recall was withheld to preserve the blind evaluation.
 
-At least one typology remained at zero recall through Submission 4. Earlier archived feedback says
+At least one typology remained at zero recall through Submission 5. Earlier archived feedback says
 the blind spot also existed in v1.0. Jimmy did not identify the typology; its identity must not be inferred
 as a confirmed client finding from our own experiments.
 
@@ -182,16 +184,90 @@ proposal for that discussion, not a confirmed diagnosis from Jimmy.
 Source: the supplied screenshot of Jimmy's email, “Model Update, Winter Break Plans and Rescheduling
 Thursday's Meeting,” dated December 1, 2026.
 
+## v2.1 — Fifth submission, December 7, 2026
+
+**Jimmy's overall assessment:** Submission 5 largely maintained Submission 4's strong performance,
+with further improvements in case construction and typology accuracy. The model became better at
+reconstructing and explaining the cases it identifies, but precision at the operational review cutoffs
+did not improve. Expanding detection coverage remains the biggest opportunity.
+
+### Key feedback and team actions
+
+| What Jimmy reported or emphasized | What we need to do |
+|---|---|
+| Precision stayed at 90% / 68% / 50% for the top 10 / 25 / 50. | Improve the yield of the ranked review queue, especially beyond the first ten, while preserving existing gains. Candidate reduction alone is insufficient. |
+| Mean case IoU increased from 84% to 86%, member recall from 92% to 93%, and exact case recovery from 58% to 59%. | Preserve better reconstruction, while measuring overall case coverage separately from membership quality among matched cases. |
+| Typology accuracy increased from 87% to 89%. Jimmy particularly valued explaining the relationship pattern responsible for a flag. | Keep explanations tied to evidence supporting the submitted group and typology. |
+| Total candidates fell from approximately 1,900 to 1,400. He regarded this as positive but secondary to the quality of the top recommendations. | Treat volume reduction as a secondary objective; demonstrate additional valid cases within practical review budgets. |
+| At least one typology still has zero recall, with its identity withheld to preserve blind evaluation. | Audit missing detection mechanisms, incomplete groups and filtering losses without claiming to know the withheld typology. |
+| Broader detection coverage should preserve the strong ranking and case-construction results. | Compare changes against v2.1 on coverage, precision, membership and typology quality together. |
+
+Source: Jimmy's December 7, 2026 email screenshot supplied in the project conversation. The gains
+above are percentage-point changes, not evidence of statistical significance. Overall blind TEST
+case recall and the denominator/rank scope of the matched-case metrics were not disclosed here.
+
+### Team analysis: why the output plateaued
+
+The following findings come from the repository and arithmetic on the reported precision values;
+they are **not additional statements from Jimmy**.
+
+- **The submitted top 50 did not change.** Comparing the archived v2.0 and v2.1 TEST CSVs shows
+  identical first 50 rows across members, ranks, tags, scores and reasons. The first changed member
+  set occurs at rank 74. This directly explains unchanged top-50 precision under unchanged scoring.
+- **Cleanup mainly affected the rest of the list.** Exact submission counts fell from 1,897 to
+  1,427, a reduction of 470 (24.8%). Removing lower-ranked candidates cannot improve precision at
+  cutoffs whose contents remain unchanged.
+- **Local validation coverage did not increase.** Both versions match the same 31 of 43 cases
+  under the full-membership local IoU >= 0.5 scorer. The 12 misses comprise eight partial candidates,
+  two cases with no overlapping candidate, and two adequate candidates removed by ranking/filtering.
+  Eleven of the 31 matched cases remain below rank 50. Detection and prioritization both need work.
+- **Most local ranking improvement came from an existing case moving upward.** The event-supported
+  role date moved VAL-09 from rank 513 to rank 16. That revision increased validation average
+  precision from 0.392003 to 0.414948; subsequent cleanup brought it to 0.418529, without adding
+  matched cases. This local improvement did not change the blind TEST top 50.
+- **Review yield deteriorates after the first ten.** The reported cumulative precision implies
+  9/10 matches at ranks 1–10, 8/15 (53.3%) at ranks 11–25, and 8/25 (32%) at ranks 26–50.
+  At top 25, one additional match would raise precision from 68% to 72%; three would reach 80%.
+  These are arithmetic development targets, not client requirements or promised results.
+
+**Interpretation limits:** 10/10 correct recommendations would mean 100% precision at ten, not
+recovery of all true cases. Likewise, 93% member recall is conditional on matched cases and does not
+establish 93% overall case recall. The plateau is v2.0 to v2.1; v2.0 substantially improved precision
+over v1.2. Because the submitted top 50 is unchanged, the reported matched-case quality gains cannot
+be attributed to changes within those rows under identical scoring. Confirm whether those metrics
+include deeper ranks or a different evaluation scope before assigning a specific cause.
+
+**Next development priorities:** examine non-matching validation cases at ranks 11–50; inspect the
+filters that remove VAL-40 and VAL-43; improve partial and missing candidates; and report coverage
+before filtering, after filtering, and at the review cutoffs separately. Evaluate general rules rather
+than case-specific overrides, and account for repeated tuning on the same 43 validation cases.
+
+Repository sources: [v2.0 submission](output/v2.0/submission_TEST.csv),
+[v2.1 submission](output/v2.1/submission_TEST.csv),
+[TEST stability](results/graph/v2.1/full_dataset/test_stability.csv),
+[controlled comparisons](results/graph/v2.1/ablation_metrics_full_membership.csv),
+[validation comparison](results/graph/v2.1/full_dataset/validation_compare.csv), and
+[case diagnostics](results/graph/v2.1/full_dataset/validation_case_diagnostics.csv).
+
+### Meeting and documentation follow-up
+
+Jimmy referred to the Wednesday expert call with Chris (December 9, 2026) and asked whether the team
+was also available Thursday (December 10) to discuss 2027 next steps and documentation. He had
+canceled the December 24 and December 31 calls for the GSK shutdown and asked whether additional
+calls should be canceled. These are scheduling requests, not confirmed team availability. The earlier
+request for a documentation draft by the end of 2026 remains part of the project action list.
+
 ## Consolidated action list
 
 | Priority | Action | Basis in feedback | What completion should demonstrate |
 |---|---|---|---|
 | Immediate | Use complete keyed membership for primary evaluation. | Submission 4 scoring clarification. | Full membership is retained, including late members; as-of analysis is clearly supplemental. |
-| High | Preserve ranking and explanation quality. | Submissions 1–4, especially the gains in Submissions 2 and 4 and the regression in Submission 3. | Comparable precision, case-quality and typology metrics accompany proposed changes. |
-| High | Reduce weak and redundant candidate volume. | Archived feedback on Submissions 1–2 and explicit Submission 4 priorities. | Fewer unnecessary review items, with documented exclusion reasons and checks for lost matches. |
-| High | Broaden detection coverage and improve case boundaries. | Missed cases and the persistent unnamed zero-recall typology. | Coverage diagnostics show where cases are lost; claims of improvement require evaluation evidence. |
+| High | Improve review-queue precision while preserving case and explanation quality. | Earlier ranking gains and regressions; Submission 5's unchanged top-10/25/50 precision despite better matched-case quality. | Additional valid cases enter practical review cutoffs, with comparable membership and typology metrics. |
+| High | Broaden detection coverage and improve case boundaries. | Submission 5 identifies coverage as the biggest remaining opportunity; an unnamed typology still has zero recall. | Coverage diagnostics distinguish missing candidates, partial groups and filtering losses; improvements require evaluation evidence. |
+| Secondary | Reduce weak and redundant candidate volume. | Submissions 1–4 requested cleanup; Submission 5 explicitly places it below top-recommendation quality. | Fewer unnecessary review items, with exclusion reasons and checks that coverage and review-queue precision are preserved. |
 | High | Consolidate the development history and reproduction instructions. | Submission 3 change-documentation requirements and Submission 4's detailed documentation request. | A draft covering Layer 1 onward, including unsuccessful experiments, limitations and remaining gaps, by the end of 2026. |
 | Before the expert session | Share questions/topics and full-group availability. | December 1 planning email. | The expert receives useful context in advance; proposed times are before noon EST. |
+| Follow-up | Confirm December 10 availability and any further call cancellations. | December 7 email; December 9 expert call and December 24/31 cancellations noted. | Team availability and the remaining meeting schedule are agreed, including discussion of 2027 priorities and documentation. |
 
 This is an action summary, not a declaration that every item is complete. In particular, cleaner
 candidate lists and better validation ranking do not by themselves establish broader blind TEST coverage.
